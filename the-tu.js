@@ -1,4 +1,4 @@
-// Thẻ từ: hình nhớ (ghép từ Twemoji) và thứ tự nét (dữ liệu Make Me a Hanzi, hoạt hình bằng Hanzi Writer).
+// Thẻ từ: tranh cảnh nhớ vẽ riêng (dự phòng: hình ghép từ Twemoji) và thứ tự nét (dữ liệu Make Me a Hanzi, hoạt hình bằng Hanzi Writer).
 (function () {
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   // Nền màu đậm, đổi theo từ, để mỗi hình có "khí chất" riêng
@@ -9,6 +9,7 @@
 
   // Hình nhớ: emoji chính to ở giữa, emoji phụ nhỏ hơn, xoay nghiêng ở góc
   TheTu.hinh = (t, lop = '') => {
+    if (t.tranh) return `<div class="hinh tranh ${lop}" aria-hidden="true"><img src="tranh/${encodeURIComponent(t.w)}.svg" alt="" loading="lazy" draggable="false"></div>`;
     const [a, b] = NEN[bam(t.w) % NEN.length], h = t.hinh || [];
     return `<div class="hinh n${h.length} ${lop}" style="background:linear-gradient(135deg,${a},${b})" aria-hidden="true">${h.map((m, i) => `<img class="e${i}" src="hinh/${m}.svg" alt="" loading="lazy" draggable="false">`).join('')}</div>`;
   };

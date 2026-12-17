@@ -12,7 +12,7 @@ const goc = {};
 for (const l of doc('hsk1-tu.tsv').trim().split('\n')) { const c = l.split('\t'); goc[c[1].replace(/\d/g, '')] = { py: c[2].split('/')[0].trim(), loai: c[3] }; }
 
 // Nghĩa và bài
-const HV_SUA = { 儿: 'nhi', 喝: 'hát', 听: 'thính', 冷: 'lãnh', 觉: 'giác', 姐: 'tỷ', 几: 'kỷ', 去: 'khứ', 哪: 'na', 读: 'độc', 子: 'tử', 正: 'chính', 司: 'ti' };
+const HV_SUA = { 妈: 'ma', 儿: 'nhi', 喝: 'hát', 听: 'thính', 冷: 'lãnh', 觉: 'giác', 姐: 'tỷ', 几: 'kỷ', 去: 'khứ', 哪: 'na', 读: 'độc', 子: 'tử', 正: 'chính', 司: 'ti' };
 const UON = /^(哪儿|这儿|那儿|一点儿|有点儿|面条儿|好玩儿)$/;
 const BAI = [], TU = [];
 let bai = 0;
@@ -25,7 +25,7 @@ for (const l of doc('nghia.txt').split('\n')) {
   if (!h) throw new Error('Chưa có hình nhớ trong hinh.txt: ' + w);
   const hinh = h.e.map(maHinh);
   for (const m of hinh) if (!fs.existsSync(path.join(__dirname, '../hinh', m + '.svg'))) throw new Error('Thiếu hinh/' + m + '.svg (chạy chep-tai-nguyen.js): ' + w);
-  TU.push({ w, py: goc[w].py, nghia, bai, hv: hanViet(w, goc[w].py), sy: amTiet(w, goc[w].py), hinh, canh: h.canh });
+  TU.push({ w, py: goc[w].py, nghia, bai, hv: hanViet(w, goc[w].py), sy: amTiet(w, goc[w].py), hinh, canh: h.canh, tranh: fs.existsSync(path.join(__dirname, '../tranh', w + '.svg')) ? 1 : 0 });
 }
 if (TU.length !== 300) throw new Error('Số từ ' + TU.length);
 

@@ -31,7 +31,7 @@
 谁|🕵️ ❓|Thám tử dí kính lúp sát mặt bạn: "Ai đấy?"
 哪|🔍 🗺️|Kính lúp lướt trên tấm bản đồ: "Cái nào? Chỗ nào?"
 国|🏰 💎|Bức tường thành (囗) bao quanh viên ngọc (玉): một đất nước giữ báu vật.
-中国|🏮 🐉|Con rồng đỏ quấn quanh chiếc đèn lồng. Chữ 中 như mũi tên cắm đúng giữa hồng tâm: ở giữa.
+中国|🏮 🎯|Chiếc đèn lồng đỏ có mũi tên cắm đúng giữa hồng tâm: 中 là ở giữa, 中国 là "nước ở giữa".
 人|🚶|Một người sải bước dài: hai nét 人 chính là hai cái chân.
 认识|🤝 💡|Vừa bắt tay xong, bóng đèn trên đầu bật sáng: "À, quen nhau rồi!"
 高兴|🥳 🎈|Vui quá bay lơ lửng lên trời cùng chùm bóng bay.
@@ -120,7 +120,7 @@
 天|🌌 🧍|Một người dang tay chân (大), trên đầu là một nét trời (一): trời, ngày.
 一半|🌗|Mặt trăng nửa sáng nửa tối: một nửa.
 吃|😋 🍗|Cái miệng (口) há to ngoạm nguyên cái đùi gà.
-喝|🥤 😮|Cắm ống hút, hút cạn cả xô nước trong một hơi. Bộ 口 (miệng).
+喝|🥤 😮|Cắm ống hút, hút cạn ly nước to trong một hơi "ực!". Bộ 口 (miệng).
 饭|🍚|Bát cơm nóng bốc khói nghi ngút. Bộ 饣 (ăn).
 米饭|🌾 🍚|Bông lúa rơi xuống thành bát cơm trắng.
 面条儿|🍜|Sợi mì dài vô tận, kéo mãi không hết khỏi bát.
@@ -179,7 +179,7 @@
 那儿|🚩 👉|Lá cờ cắm trên đồi xa: ở kia.
 这里|🏠 👇|Chỉ vào căn nhà mình đang đứng: ở đây.
 那里|🏝️ 👉|Chỉ ra hòn đảo ngoài khơi: ở kia.
-学校|🏫|Ngôi trường có chuông reo vang cả xóm.
+学校|🏫|Ngôi trường mái đỏ có đồng hồ to và lá cờ trên nóc.
 医院|🏥 🚑|Xe cấp cứu hú còi lao vào bệnh viện.
 书店|📚 🏪|Cửa hàng xếp sách cao tới mây.
 店|🏪 🏮|Quán treo đèn lồng đỏ. Bộ 广 (mái che) phủ lên trên.
@@ -268,7 +268,7 @@
 真|💎 🔍|Soi kính lúp vào viên kim cương: thật 100%!
 有点儿|🤏 😕|Ngón tay nhón một chút, mặt hơi nhăn: hơi, có chút (thường điều không vui).
 大|🐘 🧍|Người dang hết tay chân ra cho thật to, như con voi: to, lớn.
-小|🐜 🔬|Con kiến tí hon dưới kính hiển vi: nhỏ.
+小|🐜 🔍|Con kiến tí hon phải soi kính lúp mới thấy: nhỏ.
 少|🍪 🤏|Hộp bánh chỉ còn một mẩu vụn: ít. 少 là 小 thêm một nét phẩy.
 新|✨ 📦|Hộp quà mới tinh lấp lánh. Bên phải chữ 新 là cây rìu (斤) vừa đẽo xong.
 早|🐓 🌅|Gà gáy khi mặt trời (日) vừa nhô lên: sớm; chào buổi sáng.

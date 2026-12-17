@@ -31,7 +31,7 @@
   #toc { font-size: 13px; padding: 0 10px; min-height: 36px; border: 1px solid var(--line); background: var(--card); border-radius: 18px; }
   #toc[aria-pressed="true"] { background: var(--acc); color: var(--on-acc); border-color: var(--acc); }
   main { flex: 1; padding: 12px 14px 90px; display: flex; flex-direction: column; gap: 10px; }
-  nav#tab { position: fixed; bottom: 0; left: 0; right: 0; z-index: 5; background: var(--card); border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(3, 1fr); padding: 4px max(8px, env(safe-area-inset-right)) max(6px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left)); }
+  nav#tab { position: fixed; bottom: 0; left: 0; right: 0; z-index: 5; background: var(--card); border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, 1fr); padding: 4px max(8px, env(safe-area-inset-right)) max(6px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left)); }
   nav#tab button { background: transparent; color: var(--dim); font-size: 13px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0; min-height: 52px; position: relative; }
   nav#tab button b { font-size: 20px; line-height: 1.1; }
   nav#tab button[aria-current] { color: var(--acc); }
@@ -144,6 +144,17 @@
   #canhBao { font-size: 13px; color: var(--warn); } #canhBao:empty { display: none; }
   .trong { text-align: center; color: var(--dim); padding: 30px 10px; }
   .an { display: none !important; }
+  /* Phát âm */
+  .pa { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; }
+  .pa .ben { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pa .mot { flex: 1 1 140px; display: flex; align-items: center; gap: 8px; cursor: pointer; border: 1px solid var(--line); border-radius: var(--r); padding: 6px 6px 6px 10px; }
+  .pa .ben .mot:only-child { border: 0; padding: 0; }
+  .pa .mot.dangdoc { border-color: var(--acc); background: var(--acc-soft); }
+  .pa .mot .nd { flex: 1; } .pa .c { font-size: 28px; line-height: 1.15; } .pa .py { color: var(--acc); font-weight: 600; }
+  .pa .gan { font-weight: 600; } .pa .meoNho { font-size: 14px; color: var(--dim); }
+  #tuDoc input { flex: 1; font: inherit; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 0 12px; min-height: 44px; }
+  #buoc.paBuoc { display: flex; overflow-x: auto; scrollbar-width: none; } #buoc.paBuoc::-webkit-scrollbar { display: none; }
+  #buoc.paBuoc button { flex: 1 0 auto; padding: 0 10px; white-space: nowrap; }
 </style>
 <script src="lib/nhat-ky.js"></script>
 <script src="lib/loi-mic.js"></script>
@@ -152,6 +163,7 @@
 <script src="noi.js"></script>
 <script src="lib/hanzi-writer.min.js"></script>
 <script src="the-tu.js"></script>
+<script src="phat-am.js"></script>
 </head>
 <body>
 <div id="app">
@@ -164,6 +176,7 @@
   <nav id="tab">
     <button data-t="bai"><b>📘</b>Bài học</button>
     <button data-t="on"><b>🗣️</b>Ôn tập<span class="so" id="soOn"></span></button>
+    <button data-t="phat"><b>ā</b>Phát âm</button>
     <button data-t="chu"><b>字</b>Chữ dễ nhầm</button>
   </nav>
 </div>

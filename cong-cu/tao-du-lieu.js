@@ -4,6 +4,8 @@ const fs = require('fs'), path = require('path');
 const pinyinPro = require('../lib/pinyin-pro.js');
 const HV = JSON.parse(fs.readFileSync(path.join(__dirname, '../lib/han-viet.json'), 'utf8'));
 const doc = f => fs.readFileSync(path.join(__dirname, f), 'utf8');
+const { maHinh, docHinh } = require('./hinh.js');
+const HINH = docHinh();
 
 // Từ chính thức: type, word, pinyin, từ loại, thứ tự, cấp
 const goc = {};
@@ -19,7 +21,11 @@ for (const l of doc('nghia.txt').split('\n')) {
   if (l.startsWith('# ')) { const [so, ten] = l.slice(2).split('|'); bai = +so; BAI.push({ so: bai, ten }); continue; }
   const [w, nghia] = l.split('|');
   if (!goc[w]) throw new Error('Không có trong HSK1: ' + w);
-  TU.push({ w, py: goc[w].py, nghia, bai, hv: hanViet(w, goc[w].py), sy: amTiet(w, goc[w].py) });
+  const h = HINH[w];
+  if (!h) throw new Error('Chưa có hình nhớ trong hinh.txt: ' + w);
+  const hinh = h.e.map(maHinh);
+  for (const m of hinh) if (!fs.existsSync(path.join(__dirname, '../hinh', m + '.svg'))) throw new Error('Thiếu hinh/' + m + '.svg (chạy chep-tai-nguyen.js): ' + w);
+  TU.push({ w, py: goc[w].py, nghia, bai, hv: hanViet(w, goc[w].py), sy: amTiet(w, goc[w].py), hinh, canh: h.canh });
 }
 if (TU.length !== 300) throw new Error('Số từ ' + TU.length);
 

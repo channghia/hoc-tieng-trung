@@ -112,9 +112,9 @@ function veBai(nd) {
   tieuDe('Bài ' + b.so + ': ' + b.ten, ts.length + ' từ · ' + npCuaBai(b.so).length + ' mẫu câu');
   let h = `<div id="buoc">${BUOC.map(([k, t]) => `<button data-b="${k}"${man.buoc === k ? ' aria-current' : ''}>${t}</button>`).join('')}</div>`;
   if (man.buoc === 'tu') {
-    h += `<div class="meo">Chạm vào từ để nghe. Bấm micro để <b>nói theo</b>: máy chấm đúng âm và đúng thanh điệu. Âm <b style="color:var(--warn)">Hán Việt</b> giúp đoán nghĩa và nhớ mặt chữ.</div>`;
-    h += ts.map(t => `<div class="the tu" data-w="${esc(t.w)}"><div class="c zh" lang="zh-CN">${esc(t.w)}</div>
-      <div class="nd"><div><span class="py">${esc(t.py)}</span><span class="hv">${esc(t.hv)}</span></div><div class="ng">${esc(t.nghia)}</div></div>${nutMic('t:' + t.w)}</div>`).join('');
+    h += `<div class="meo">Chạm vào từ để mở <b>thẻ từ</b>: hình nhớ, cảnh tưởng tượng và thứ tự nét. Bấm micro để <b>nói theo</b>: máy chấm đúng âm và đúng thanh điệu. Âm <b style="color:var(--warn)">Hán Việt</b> giúp đoán nghĩa và nhớ mặt chữ.</div>`;
+    h += ts.map(t => `<div class="the tu" data-w="${esc(t.w)}">${TheTu.hinh(t)}
+      <div class="nd"><div class="c zh" lang="zh-CN">${esc(t.w)}</div><div><span class="py">${esc(t.py)}</span><span class="hv">${esc(t.hv)}</span></div><div class="ng">${esc(t.nghia)}</div></div>${nutMic('t:' + t.w)}</div>`).join('');
     h += `<button class="chinh nutLon" data-b="nho">Tiếp: tự nói từ theo nghĩa ›</button>`;
   } else if (man.buoc === 'nho') {
     const hoc = ts.filter(t => daHoc('n:' + t.w)).length;
@@ -139,7 +139,9 @@ function veBai(nd) {
   nd.querySelectorAll('[data-b]').forEach(el => el.onclick = () => { man.buoc = el.dataset.b; ve(); scrollTo(0, 0); });
   nd.querySelectorAll('.tu').forEach(el => el.onclick = e => {
     const t = TU[el.dataset.w];
-    if (e.target.closest('.mic')) noiTheo(mucTu(t), 't:' + t.w, t.w, t.py + ' · ' + t.nghia); else Noi.doc(t.w, el);
+    const theo = t => noiTheo(mucTu(t), 't:' + t.w, t.w, t.py + ' · ' + t.nghia);
+    if (e.target.closest('.mic')) theo(t);
+    else TheTu.mo(t, ts, { noiTheo: theo, dong: () => { const y = scrollY; ve(); scrollTo(0, y); } });
   });
   nd.querySelectorAll('.cau').forEach(el => el.onclick = e => {
     const c = CAU[el.dataset.z];
@@ -237,8 +239,8 @@ function veLuyen(nd) {
   const id = L.ds[L.i], d = deBai(id), the = THE[id];
   let hoi, goi = [];
   if (d.loai === 'n') {
-    hoi = `<div class="hoi vi">${esc(d.ng)}</div><div class="phu">Nói từ tiếng Trung có nghĩa này (${d.muc.sy.length} âm tiết)</div>`;
-    goi = ['Hán Việt: ' + d.t.hv, d.py];
+    hoi = `${TheTu.hinh(d.t, 'vua')}<div class="hoi vi" style="padding-top:8px">${esc(d.ng)}</div><div class="phu">Nói từ tiếng Trung có nghĩa này (${d.muc.sy.length} âm tiết)</div>`;
+    goi = ['Cảnh: ' + d.t.canh, 'Hán Việt: ' + d.t.hv, d.py];
   } else if (d.loai === 'm') {
     hoi = `<div class="hoi zh" lang="zh-CN">${esc(d.zh)}</div><div class="phu">Đọc to chữ này</div>`;
     goi = ['Nghĩa: ' + d.ng, d.py];

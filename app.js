@@ -70,6 +70,7 @@ function ve() {
   else if (man.t === 'chu') veChu(nd);
   else if (man.t === 'luyen') veLuyen(nd);
   else if (man.t === 'chon') veChon(nd);
+  else if (man.t === 'phat') vePhatAm(nd);
 }
 
 function canhBao() {
@@ -161,7 +162,7 @@ function noiTheo(muc, id, chu, phu) {
     <div class="hoi zh" lang="zh-CN" style="font-size:${[...chu].length > 4 ? 30 : 52}px;padding-top:6px">${esc(chu)}</div><div class="phu">${esc(phu)}</div>
     <div id="vungNoi"></div><button class="nhat" id="dong">Đóng</button></div>`;
   document.body.appendChild(lop);
-  const dong = () => { if (Noi.dangNghe()) Noi.dung(); lop.remove(); if (man.t === 'hoc') { const y = scrollY; ve(); scrollTo(0, y); } };
+  const dong = () => { if (Noi.dangNghe()) Noi.dung(); lop.remove(); if (man.t === 'hoc' || man.t === 'phat') { const y = scrollY; ve(); scrollTo(0, y); } };
   lop.onclick = e => { if (e.target === lop) dong(); };
   lop.querySelector('#dong').onclick = dong;
   const chay = async () => {

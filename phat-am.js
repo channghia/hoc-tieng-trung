@@ -76,6 +76,32 @@ const PHAT_AM = {
   ],
 };
 
+// Khẩu hình cho từng chữ trong phần Phụ âm và Vần (tên âm theo khau-hinh.js). Mảng là chuỗi khẩu hình nối nhau khi đọc vần ghép.
+const KHAU_HINH = {
+  'Phụ âm': { 爸: 'b', 怕: 'p', 大: 'd', 他: 't', 哥: 'g', 可: 'k', 好: 'h', 知: 'zh', 吃: 'ch', 是: 'sh', 日: 'r', 人: 'r',
+    在: 'z', 菜: 'c', 三: 's', 家: 'j', 去: 'q', 心: 'x', 风: 'f', 四: 's', 十: 'sh' },
+  'Vần': { 雨: 'ü', 绿: 'ü', 是: 'i-cong', 字: 'i-phang', 歌: 'e', 人: ['ơ', 'n'], 风: ['ơ', 'ng'], 天: ['i', 'ê', 'n'],
+    心: ['i', 'n'], 星: ['i', 'ng'], 我: ['u', 'o'], 走: ['o', 'u'], 美: ['ê', 'i'], 对: ['u', 'ê', 'i'], 六: ['i', 'o', 'u'],
+    春: ['u', 'ơ', 'n'], 远: ['ü', 'ê', 'n'], 儿: 'er' },
+};
+const TEN_AM = { 'i-cong': '-i (lưỡi cong)', 'i-phang': '-i (lưỡi phẳng)', ơ: 'e (ơ)', ê: 'e (ê)', e: 'e' };
+function veKhauHinh(sec, ben) {
+  const bang = KHAU_HINH[sec]; if (!bang) return '';
+  const co = ben.filter(b => bang[b.zh]); if (!co.length) return '';
+  return `<div class="kh">${co.map(b => {
+    const ds = [].concat(bang[b.zh]);
+    return `<figure${ds.length > 1 ? ' class="chuoi"' : ''}>${ds.map(k => `<div class="khMot">${KhauHinh.ve(k)}<b>${esc(TEN_AM[k] || k)}</b></div>`).join('<span class="khTen">→</span>')}
+      <figcaption>${co.length > 1 || ben.length > 1 ? `<span class="zh" lang="zh-CN">${esc(b.zh)}</span> ` : ''}${ds.length > 1 ? 'Khẩu hình đổi dần khi đọc liền' : esc(KhauHinh.moTa(ds[0]))}</figcaption></figure>`;
+  }).join('')}</div>`;
+}
+const CACH_XEM = `<details class="the khChu"><summary>Cách xem hình khẩu hình</summary>
+  <div class="khMau">${KhauHinh.ve('mau', true)}</div>
+  <ul><li>Hình là <b>mặt cắt dọc</b> đầu, mặt quay sang trái. Ô nhỏ góc phải là <b>môi nhìn thẳng</b>.</li>
+  <li><b style="color:#D92D20">Chấm đỏ</b>: chỗ chạm, chặn hơi rồi mở ra. <b style="color:#D92D20">Vòng nét đứt</b>: khe hẹp, hơi xát qua.</li>
+  <li><b style="color:#1E78C8">Ba tia xanh</b> trước môi: bật hơi mạnh. Nét đứt ngắn: hơi nhẹ, không bật. Mũi tên qua mũi: hơi ra mũi (âm mũi n, ng).</li>
+  <li><b style="color:#1E78C8">Răng cưa ở họng</b>: dây thanh rung. b d g không có răng cưa, khác b đ g tiếng Việt.</li>
+  <li>Chạm vào hình để phóng to.</li></ul></details>`;
+
 /* ============ Giao diện tab Phát âm (dùng chung noiTheo, DIEM, esc, $ của app.js) ============ */
 const tachCap = x => {
   const sp = v => (v || '').split('·').map(t => t.trim()), w = sp(x[0]), p = sp(x[4] || x[1]), hien = sp(x[1]);
@@ -91,11 +117,11 @@ function vePhatAm(nd) {
   const ds = PHAT_AM[man.sec], nhom = nhomNgheChon(man.sec);
   let h = `<div id="buoc" class="paBuoc">${ten.map(k => `<button data-s="${esc(k)}"${man.sec === k ? ' aria-current' : ''}>${esc(k)}</button>`).join('')}</div>`;
   h += ds.map((x, i) => {
-    if (typeof x === 'string') return `<div class="meo">${x.slice(1)}</div>`;
+    if (typeof x === 'string') return `<div class="meo">${x.slice(1)}</div>` + (i === 0 && KHAU_HINH[man.sec] ? CACH_XEM : '');
     const ben = tachCap(x);
     return `<div class="the pa" data-i="${i}">
       <div class="ben">${ben.map((b, j) => `<div class="mot" data-j="${j}"><div class="nd"><div class="c zh" lang="zh-CN">${esc(b.zh)}</div><div class="py">${esc(b.hien)}</div></div>${nutMic('p:' + b.zh)}</div>`).join('')}</div>
-      <div class="gan">${esc(x[2])}</div>${x[3] ? `<div class="meoNho">${esc(x[3])}</div>` : ''}</div>`;
+      <div class="gan">${esc(x[2])}</div>${x[3] ? `<div class="meoNho">${esc(x[3])}</div>` : ''}${veKhauHinh(man.sec, ben)}</div>`;
   }).join('');
   if (nhom.length) h += `<button class="chinh nutLon" id="ngheChon">Nghe và chọn: phân biệt ${man.sec === 'Thanh điệu' ? '4 thanh' : 'các cặp âm'} ›</button>`;
   h += `<form id="tuDoc" class="hang" autocomplete="off"><input id="tuDocChu" lang="zh-CN" placeholder="Gõ chữ Hán bất kỳ để nghe, ví dụ 我爱你" enterkeyhint="go"><button class="vien" type="submit">🔊 Nghe</button></form>`;
@@ -106,6 +132,7 @@ function vePhatAm(nd) {
     if (e.target.closest('.mic')) noiTheo(mucPhatAm(b), 'p:' + b.zh, b.zh, b.hien + ' · ' + x[2]);
     else Noi.doc(b.zh, el);
   });
+  nd.querySelectorAll('.kh figure').forEach(el => el.onclick = () => el.classList.toggle('to'));
   const nc = $('ngheChon'); if (nc) nc.onclick = () => { man.quiz = { ds: taoCauNgheChon(nhom), i: 0, dung: 0 }; ve(); scrollTo(0, 0); };
   $('tuDoc').onsubmit = e => { e.preventDefault(); const v = $('tuDocChu').value.trim(); if (v) Noi.doc(v); };
 }

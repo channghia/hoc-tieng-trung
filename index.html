@@ -152,6 +152,17 @@
   .pa .mot.dangdoc { border-color: var(--acc); background: var(--acc-soft); }
   .pa .mot .nd { flex: 1; } .pa .c { font-size: 28px; line-height: 1.15; } .pa .py { color: var(--acc); font-weight: 600; }
   .pa .gan { font-weight: 600; } .pa .meoNho { font-size: 14px; color: var(--dim); }
+  /* Khẩu hình */
+  .kh { display: flex; flex-wrap: wrap; gap: 8px; }
+  .kh figure { margin: 0; flex: 1 1 150px; background: var(--bg); border: 1px solid var(--line); border-radius: var(--r); padding: 6px; cursor: zoom-in; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2px; }
+  .kh .khMot { flex: 1 1 0; max-width: 200px; text-align: center; } .kh .khMot svg { display: block; width: 100%; height: auto; }
+  .kh .khMot b { font-size: 13px; color: var(--acc); } .kh .khTen { color: var(--dim); font-weight: 700; }
+  .kh figure.chuoi { flex-basis: 100%; }
+  .kh figcaption { flex-basis: 100%; font-size: 13px; color: var(--dim); text-align: center; }
+  .kh figure.to { flex-basis: 100%; cursor: zoom-out; } .kh figure.to .khMot { max-width: 340px; flex-basis: 200px; }
+  .khChu summary { cursor: pointer; font-weight: 600; color: var(--acc); }
+  .khChu .khMau svg { display: block; width: 100%; max-width: 380px; margin: 6px auto; }
+  .khChu ul { margin: 4px 0 0; padding-left: 18px; font-size: 14px; color: var(--dim); }
   #tuDoc input { flex: 1; font: inherit; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 0 12px; min-height: 44px; }
   #buoc.paBuoc { display: flex; overflow-x: auto; scrollbar-width: none; } #buoc.paBuoc::-webkit-scrollbar { display: none; }
   #buoc.paBuoc button { flex: 1 0 auto; padding: 0 10px; white-space: nowrap; }
@@ -163,6 +174,7 @@
 <script src="noi.js"></script>
 <script src="lib/hanzi-writer.min.js"></script>
 <script src="the-tu.js"></script>
+<script src="khau-hinh.js"></script>
 <script src="phat-am.js"></script>
 </head>
 <body>

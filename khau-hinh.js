@@ -10,8 +10,8 @@ const KhauHinh = (() => {
     rangKhe: [[52,108],[49,97],[49,90],[51,85],[58,83],[74,84],[96,84],[116,85],[130,93],[138,108],[141,128],[142,158]],
     cong: [[57,108],[56,96],[57,83],[59,71],[61,64],[66,63],[71,69],[84,79],[104,84],[120,86],[132,95],[138,110],[141,128],[142,158]],
     congKhe: [[57,108],[56,96],[57,84],[59,74],[62,68],[67,67],[72,73],[86,81],[104,85],[120,87],[132,95],[138,110],[141,128],[142,158]],
-    vom: [[52,108],[49,99],[51,92],[57,80],[66,65],[78,57],[92,56],[107,60],[121,73],[133,92],[139,110],[141,128],[142,158]],
-    vomKhe: [[52,108],[49,99],[51,93],[57,83],[66,70],[78,62],[92,61],[107,65],[121,76],[133,93],[139,110],[141,128],[142,158]],
+    vom: [[52,108],[49,100],[50,93],[53,83],[57,70],[63,62],[72,58],[84,57],[100,61],[115,70],[127,84],[135,99],[139,114],[141,128],[142,158]],
+    vomKhe: [[52,108],[49,100],[50,94],[53,85],[57,74],[63,66],[72,62],[84,61],[100,64],[115,72],[127,85],[135,99],[139,114],[141,128],[142,158]],
     mem: [[52,108],[49,99],[55,92],[70,88],[90,84],[106,75],[117,64],[127,59],[136,63],[140,80],[141,110],[142,158]],
     memKhe: [[52,108],[49,99],[55,92],[70,88],[90,85],[106,78],[117,69],[127,65],[136,68],[140,82],[141,110],[142,158]],
     memMui: [[52,108],[49,99],[55,92],[72,88],[92,84],[108,79],[119,72],[128,70],[136,76],[140,92],[141,115],[142,158]],
@@ -40,21 +40,22 @@ const KhauHinh = (() => {
     f: { luoi: 'nghi', moi: 'rangMoi', khe: [43, 87], hoi: 'xat', ta: 'Răng trên chạm nhẹ môi dưới, hơi xát qua khe' },
     d: { luoi: 'loi', moi: 'thuong', cham: [55, 68], hoi: 'nhe', ta: 'Đầu lưỡi chạm lợi trên rồi bật ra, không bật hơi' },
     t: { luoi: 'loi', moi: 'thuong', cham: [55, 68], hoi: 'manh', ta: 'Đầu lưỡi chạm lợi trên, bật mạnh hơi ra' },
+    l: { luoi: 'loi', moi: 'thuong', cham: [55, 68], hoi: 'ben', rung: 1, ta: 'Đầu lưỡi chạm lợi trên, hơi thoát ra hai bên mép lưỡi, có rung' },
     n: { luoi: 'loi', moi: 'thuong', cham: [55, 68], hoi: 'mui', rung: 1, mui: 1, ta: 'Đầu lưỡi chạm lợi trên, hơi ra mũi' },
     g: { luoi: 'mem', moi: 'thuong', cham: [127, 58], hoi: 'nhe', ta: 'Cuống lưỡi chạm vòm mềm rồi bật ra, không bật hơi' },
     k: { luoi: 'mem', moi: 'thuong', cham: [127, 58], hoi: 'manh', ta: 'Cuống lưỡi chạm vòm mềm, bật mạnh hơi ra' },
     ng: { luoi: 'memMui', moi: 'thuong', cham: [127, 69], hoi: 'mui', rung: 1, mui: 1, ta: 'Cuống lưỡi áp vòm mềm (hạ xuống), hơi ra mũi' },
-    h: { luoi: 'memKhe', moi: 'thuong', khe: [126, 61], hoi: 'xat', ta: 'Cuống lưỡi nâng gần vòm mềm, hơi xát ở cuống họng' },
-    zh: { luoi: 'cong', moi: 'thuong', cham: [63, 62], hoi: 'nhe', ta: 'Đầu lưỡi cong lên chạm vòm cứng, không bật hơi' },
-    ch: { luoi: 'cong', moi: 'thuong', cham: [63, 62], hoi: 'manh', ta: 'Đầu lưỡi cong chạm vòm cứng, bật mạnh hơi ra' },
-    sh: { luoi: 'congKhe', moi: 'thuong', khe: [63, 65], hoi: 'xat', ta: 'Đầu lưỡi cong gần vòm cứng, hơi xát qua khe' },
-    r: { luoi: 'congKhe', moi: 'thuong', khe: [63, 65], hoi: 'xat', rung: 1, ta: 'Lưỡi cong như sh, có rung dây thanh' },
+    h: { luoi: 'memKhe', moi: 'thuong', khe: [126, 61], hoi: 'xat', ta: 'Cuống lưỡi nâng sát vòm mềm, hơi xát ở đó (không phải h ở cổ họng như tiếng Việt)' },
+    zh: { luoi: 'cong', moi: 'thuong', cham: [63, 62], hoi: 'nhe', ta: 'Đầu lưỡi uốn lên chạm ngay sau lợi (đầu vòm cứng), không bật hơi' },
+    ch: { luoi: 'cong', moi: 'thuong', cham: [63, 62], hoi: 'manh', ta: 'Đầu lưỡi uốn lên chạm ngay sau lợi, bật mạnh hơi ra' },
+    sh: { luoi: 'congKhe', moi: 'thuong', khe: [63, 65], hoi: 'xat', ta: 'Đầu lưỡi uốn lên gần sát chỗ sau lợi, hơi xát qua khe' },
+    r: { luoi: 'congKhe', moi: 'thuong', khe: [63, 65], hoi: 'xat', rung: 1, ta: 'Lưỡi như sh nhưng hở hơn, xát nhẹ, có rung dây thanh' },
     z: { luoi: 'rang', moi: 'det', cham: [48, 80], hoi: 'nhe', ta: 'Đầu lưỡi phẳng chạm sau răng trên, không bật hơi' },
     c: { luoi: 'rang', moi: 'det', cham: [48, 80], hoi: 'manh', ta: 'Đầu lưỡi phẳng chạm sau răng trên, bật mạnh hơi ra' },
     s: { luoi: 'rangKhe', moi: 'det', khe: [48, 83], hoi: 'xat', ta: 'Đầu lưỡi phẳng gần sau răng trên, hơi xát qua khe' },
-    j: { luoi: 'vom', moi: 'det', cham: [84, 55], hoi: 'nhe', ta: 'Mặt lưỡi áp vòm cứng, đầu lưỡi tì răng dưới, không bật hơi' },
-    q: { luoi: 'vom', moi: 'det', cham: [84, 55], hoi: 'manh', ta: 'Mặt lưỡi áp vòm cứng, bật mạnh hơi ra' },
-    x: { luoi: 'vomKhe', moi: 'det', khe: [84, 58], hoi: 'xat', ta: 'Mặt lưỡi gần vòm cứng, hơi xát qua khe, môi dẹt' },
+    j: { luoi: 'vom', moi: 'det', cham: [66, 59], hoi: 'nhe', ta: 'Đầu lưỡi tì sau răng dưới, phần trước mặt lưỡi áp chỗ sau lợi và đầu vòm cứng, không bật hơi' },
+    q: { luoi: 'vom', moi: 'det', cham: [66, 59], hoi: 'manh', ta: 'Lưỡi như j (đầu lưỡi tì răng dưới), bật mạnh hơi ra' },
+    x: { luoi: 'vomKhe', moi: 'det', khe: [66, 61], hoi: 'xat', ta: 'Đầu lưỡi tì răng dưới, mặt lưỡi gần sát chỗ sau lợi, hơi xát qua khe' },
     i: { luoi: 'i', moi: 'det', hoi: 'thuong', rung: 1, ta: 'Lưỡi nâng cao phía trước, môi dẹt' },
     ü: { luoi: 'i', moi: 'tron', hoi: 'thuong', rung: 1, ta: 'Lưỡi như "i", môi chúm tròn như "u"' },
     u: { luoi: 'u', moi: 'tron', hoi: 'thuong', rung: 1, ta: 'Cuống lưỡi nâng cao, môi chúm tròn' },
@@ -123,6 +124,8 @@ const KhauHinh = (() => {
     } else if (a.hoi === 'xat' && a.khe) {
       const [kx, ky] = a.khe;
       s += `<path d="M${kx},${ky} L${Math.max(36, kx - 6)},${ky + (giua - ky) * .2} L34,${giua} L-10,${giua}" stroke="${HOI}" stroke-width="1.6" stroke-dasharray="4 2.5" fill="none"/>${muiTen(-12, giua, 1)}`;
+    } else if (a.hoi === 'ben') {
+      s += `<path d="M${xL - 3},${giua} L-8,${giua}" stroke="${HOI}" stroke-width="1.4" stroke-dasharray="4 2.5" fill="none"/>${muiTen(-10, giua, 1)}`;
     } else if (a.hoi === 'mui') {
       s += `<path d="M144,64 C144,52 136,44 110,41 C80,38 40,40 14,52 L-6,60" stroke="${HOI}" stroke-width="1.6" stroke-dasharray="4 2.5" fill="none"/>${muiTen(-8, 61, 1)}`;
     } else if (a.hoi === 'thuong') {
@@ -154,11 +157,52 @@ const KhauHinh = (() => {
     return s + `<text y="30" text-anchor="middle" font-size="7" fill="#556D7E" font-family="system-ui,sans-serif">môi nhìn thẳng</text></g>`;
   }
 
+  // Hình vòm miệng (palatogram): nhìn vòm miệng từ dưới lên, răng cửa ở trên, tô đỏ chỗ lưỡi chạm.
+  // Vùng chạm là dải bám mép trong cung răng, đi từ răng hàm (góc 0°) tới phía trước (90° là giữa răng cửa); w = bề rộng dải.
+  // Theo Ladefoged & Wu (1984), Lee & Zee (2003): s đầu lưỡi sau răng cửa, rãnh hẹp; sh đầu lưỡi sau lợi, rãnh rộng hơn, phía trước trống;
+  // x mặt lưỡi áp vùng rộng, rãnh hẹp dài ở sau lợi – đầu vòm cứng; l chặn giữa lợi, hai bên hở.
+  const VOM = {
+    s: { tu: 0, den: 84, w: () => 8, hoi: 'giua', ta: 'Hai mép lưỡi áp răng hàm, chừa một rãnh rất hẹp ngay sau răng cửa' },
+    sh: { tu: 0, den: 54, w: g => g < 38 ? 8 : 8 + (g - 38) * 0.9, hoi: 'giua', ta: 'Mép lưỡi áp hai bên, đầu lưỡi chặn ngay sau lợi; rãnh rộng hơn s, phía trước để trống' },
+    x: { tu: 0, den: 78, w: g => g < 28 ? 10 : Math.min(26, 10 + (g - 28) * 0.45), hoi: 'giua', ta: 'Mặt lưỡi áp thành vùng rộng, rãnh hẹp và dài ở chỗ sau lợi, đầu vòm cứng' },
+    l: { tu: 60, den: 90, w: () => 12, hoi: 'ben', ta: 'Đầu lưỡi chặn giữa lợi, hai bên hở, hơi thoát ra hai mép lưỡi' },
+  };
+  const CX = 60, CY = 112, RX = 34, RY = 92; // mép trong cung răng: nửa elip
+  const diem = (g, rx, ry, ben) => { const r = g * Math.PI / 180; return [+(CX + ben * rx * Math.cos(r)).toFixed(1), +(CY - ry * Math.sin(r)).toFixed(1)]; };
+  function vom(ten) {
+    const v = VOM[ten]; if (!v) return '';
+    let s = `<rect x="0" y="0" width="120" height="132" rx="8" fill="#FFF7F1"/>
+      <path d="M${CX - 46},${CY} C${CX - 46},40 ${CX - 30},6 ${CX},6 C${CX + 30},6 ${CX + 46},40 ${CX + 46},${CY} Z" fill="#E9A99B" stroke="${VIEN}" stroke-width="1"/>
+      <path d="M${CX - RX},${CY} A${RX},${RY} 0 0 1 ${CX + RX},${CY} Z" fill="${DA}" stroke="${VIEN}" stroke-width=".8"/>
+      <rect x="${CX - RX}" y="${CY}" width="${RX * 2}" height="14" fill="#EBC3AE"/>
+      <path d="M${CX - RX},${CY} L${CX + RX},${CY}" stroke="${VIEN}" stroke-width=".7" stroke-dasharray="2 2"/>`;
+    // Răng: bảy cái mỗi bên dọc cung răng.
+    for (const ben of [-1, 1]) for (let i = 0; i < 7; i++) {
+      const g = 8 + i * 12.3, [x, y] = diem(g, RX + 6, RY + 7, ben);
+      s += `<ellipse cx="${x}" cy="${y}" rx="${i > 4 ? 3.2 : 4.2}" ry="${i > 4 ? 4 : 4.6}" fill="#fff" stroke="#8C99A3" stroke-width=".6" transform="rotate(${(ben * (90 - g)).toFixed(0)} ${x} ${y})"/>`;
+    }
+    // Đường lợi (sau răng cửa).
+    s += `<path d="${muot(Array.from({ length: 7 }, (_, i) => diem(30 + i * 20, RX - 6, RY - 12, -1)))}" fill="none" stroke="${VIEN}" stroke-width=".6" stroke-dasharray="2 2"/>`;
+    // Vùng lưỡi chạm.
+    for (const ben of [-1, 1]) {
+      const ngoai = [], trong = [];
+      for (let g = v.tu; g <= v.den + .01; g += 3) { ngoai.push(diem(g, RX, RY, ben)); const w = v.w(g); trong.unshift(diem(g, RX - w, RY - w, ben)); }
+      if (v.tu === 0) { ngoai.unshift([CX + ben * RX, CY + 6]); trong.push([CX + ben * (RX - v.w(0)), CY + 6]); }
+      s += `<path d="M${ngoai.concat(trong).join('L')}Z" fill="${DO}" fill-opacity=".78" stroke="#A3201A" stroke-width=".6" stroke-linejoin="round"/>`;
+    }
+    const mt = (x, y, dx, dy) => { const l = Math.hypot(dx, dy), ux = dx / l, uy = dy / l; return `<path d="M${x},${y} l${(-ux * 5 - uy * 3).toFixed(1)},${(-uy * 5 + ux * 3).toFixed(1)} M${x},${y} l${(-ux * 5 + uy * 3).toFixed(1)},${(-uy * 5 - ux * 3).toFixed(1)}" stroke="${HOI}" stroke-width="1.6" fill="none" stroke-linecap="round"/>`; };
+    if (v.hoi === 'giua') s += `<path d="M${CX},${CY + 10} L${CX},3" stroke="${HOI}" stroke-width="1.6" stroke-dasharray="4 2.5" fill="none"/>${mt(CX, 2, 0, -1)}`;
+    else s += [-1, 1].map(b => `<path d="M${CX},${CY + 10} C${CX},80 ${CX + b * 22},66 ${CX + b * 30},48 L${CX + b * 52},40" stroke="${HOI}" stroke-width="1.6" stroke-dasharray="4 2.5" fill="none"/>${mt(CX + b * 53, 39.6, b, -.35)}`).join('');
+    s += `<g font-size="6.5" fill="#163C56" font-family="system-ui,sans-serif" text-anchor="middle">
+      <text x="${CX}" y="130">vòm mềm</text><text x="${CX}" y="${ten === 'l' ? 74 : 92}" fill="#556D7E">vòm cứng</text></g>`;
+    return `<svg viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vòm miệng nhìn từ dưới lên, âm ${ten}: ${v.ta}">${s}</svg>`;
+  }
+
   // Vẽ một âm: trả về chuỗi <svg>. nhan = true thì ghi tên các bộ phận.
   function ve(ten, nhan) {
     const a = AM[ten]; if (!a) return '';
     return `<svg viewBox="${nhan ? '0 -16 200 206' : '0 0 236 172'}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Khẩu hình ${ten}: ${a.ta}">
       ${matCat(a, nhan)}${nhan ? '' : moiThang(a, 208, 28)}</svg>`;
   }
-  return { ve, AM, CAC: Object.keys(AM).filter(k => k !== 'mau'), moTa: ten => (AM[ten] || {}).ta || '' };
+  return { ve, vom, coVom: ten => !!VOM[ten], moTaVom: ten => (VOM[ten] || {}).ta || '', AM, CAC: Object.keys(AM).filter(k => k !== 'mau'), moTa: ten => (AM[ten] || {}).ta || '' };
 })();

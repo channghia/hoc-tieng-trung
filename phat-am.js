@@ -16,8 +16,9 @@ const PHAT_AM = {
     '!Phụ âm đầu (thanh mẫu). Lỗi hay gặp nhất của người Việt: đọc b, d, g có rung như tiếng Việt. Trong tiếng Trung <b>b d g không rung</b>, còn <b>p t k bật hơi mạnh</b>.',
     ['爸 · 怕', 'bà · pà', '"p" nhẹ · "p" bật hơi', 'Đặt tay trước miệng: 怕 phải thấy luồng hơi, 爸 thì không.'],
     ['大 · 他', 'dà · tā', '"t" · "th"', 'd giống "t" tiếng Việt, t giống "th" tiếng Việt.'],
+    ['来 · 那', 'lái · nà', '"l" · "n"', 'l: hơi thoát hai bên lưỡi, không qua mũi. n: hơi ra mũi. Bịt mũi đọc 来 vẫn ra tiếng, 那 thì nghẹt. Người miền Bắc hay lẫn hai âm này.'],
     ['哥 · 可', 'gē · kě', '"c" · "c" bật hơi', 'k là "c" kèm hơi, không phải "kh".'],
-    ['好', 'hǎo', 'gần "khảo"', 'h đọc ở cuống họng, gần "kh" tiếng Việt.'],
+    ['好', 'hǎo', 'gần "khảo"', 'h xát ở cuống lưỡi (gần "kh" tiếng Việt), không phải h ở cổ họng.'],
     ['知', 'zhī', 'gần "trư" cong lưỡi', 'Cong đầu lưỡi lên chạm vòm, không bật hơi.'],
     ['吃', 'chī', 'gần "trư" + hơi', 'Như zh nhưng bật hơi mạnh.'],
     ['是', 'shì', 'gần "sư" cong lưỡi', 'Cong lưỡi như zh, cho hơi thoát ra.'],
@@ -78,7 +79,7 @@ const PHAT_AM = {
 
 // Khẩu hình cho từng chữ trong phần Phụ âm và Vần (tên âm theo khau-hinh.js). Mảng là chuỗi khẩu hình nối nhau khi đọc vần ghép.
 const KHAU_HINH = {
-  'Phụ âm': { 爸: 'b', 怕: 'p', 大: 'd', 他: 't', 哥: 'g', 可: 'k', 好: 'h', 知: 'zh', 吃: 'ch', 是: 'sh', 日: 'r', 人: 'r',
+  'Phụ âm': { 爸: 'b', 怕: 'p', 大: 'd', 他: 't', 来: 'l', 那: 'n', 哥: 'g', 可: 'k', 好: 'h', 知: 'zh', 吃: 'ch', 是: 'sh', 日: 'r', 人: 'r',
     在: 'z', 菜: 'c', 三: 's', 家: 'j', 去: 'q', 心: 'x', 风: 'f', 四: 's', 十: 'sh' },
   'Vần': { 雨: 'ü', 绿: 'ü', 是: 'i-cong', 字: 'i-phang', 歌: 'e', 人: ['ơ', 'n'], 风: ['ơ', 'ng'], 天: ['i', 'ê', 'n'],
     心: ['i', 'n'], 星: ['i', 'ng'], 我: ['u', 'o'], 走: ['o', 'u'], 美: ['ê', 'i'], 对: ['u', 'ê', 'i'], 六: ['i', 'o', 'u'],
@@ -90,8 +91,9 @@ function veKhauHinh(sec, ben) {
   const co = ben.filter(b => bang[b.zh]); if (!co.length) return '';
   return `<div class="kh">${co.map(b => {
     const ds = [].concat(bang[b.zh]);
-    return `<figure${ds.length > 1 ? ' class="chuoi"' : ''}>${ds.map(k => `<div class="khMot">${KhauHinh.ve(k)}<b>${esc(TEN_AM[k] || k)}</b></div>`).join('<span class="khTen">→</span>')}
-      <figcaption>${co.length > 1 || ben.length > 1 ? `<span class="zh" lang="zh-CN">${esc(b.zh)}</span> ` : ''}${ds.length > 1 ? 'Khẩu hình đổi dần khi đọc liền' : esc(KhauHinh.moTa(ds[0]))}</figcaption></figure>`;
+    const vom = sec === 'Phụ âm' && ds.length === 1 && KhauHinh.coVom(ds[0]);
+    return `<figure${ds.length > 1 || vom ? ' class="chuoi"' : ''}>${ds.map(k => `<div class="khMot">${KhauHinh.ve(k)}<b>${esc(TEN_AM[k] || k)}</b></div>`).join('<span class="khTen">→</span>')}${vom ? `<div class="khMot khVom">${KhauHinh.vom(ds[0])}<b>nhìn từ dưới</b></div>` : ''}
+      <figcaption>${co.length > 1 || ben.length > 1 ? `<span class="zh" lang="zh-CN">${esc(b.zh)}</span> ` : ''}${ds.length > 1 ? 'Khẩu hình đổi dần khi đọc liền' : esc(KhauHinh.moTa(ds[0]))}${vom ? '. Nhìn từ dưới: ' + esc(KhauHinh.moTaVom(ds[0]).toLowerCase()) : ''}</figcaption></figure>`;
   }).join('')}</div>`;
 }
 const CACH_XEM = `<details class="the khChu"><summary>Cách xem hình khẩu hình</summary>
@@ -99,6 +101,7 @@ const CACH_XEM = `<details class="the khChu"><summary>Cách xem hình khẩu hì
   <ul><li>Hình là <b>mặt cắt dọc</b> đầu, mặt quay sang trái. Ô nhỏ góc phải là <b>môi nhìn thẳng</b>.</li>
   <li><b style="color:#D92D20">Chấm đỏ</b>: chỗ chạm, chặn hơi rồi mở ra. <b style="color:#D92D20">Vòng nét đứt</b>: khe hẹp, hơi xát qua.</li>
   <li><b style="color:#1E78C8">Ba tia xanh</b> trước môi: bật hơi mạnh. Nét đứt ngắn: hơi nhẹ, không bật. Mũi tên qua mũi: hơi ra mũi (âm mũi n, ng).</li>
+  <li>Âm l, s, sh, x có thêm <b>hình vòm miệng nhìn từ dưới lên</b> (răng cửa ở trên): <b style="color:#D92D20">vùng đỏ</b> là chỗ lưỡi chạm, nét đứt xanh là đường hơi đi. Hình này cho thấy điều mặt cắt dọc không thấy được: l cho hơi thoát hai bên, còn s, sh, x khác nhau ở độ rộng rãnh và vị trí chỗ chạm.</li>
   <li><b style="color:#1E78C8">Răng cưa ở họng</b>: dây thanh rung. b d g không có răng cưa, khác b đ g tiếng Việt.</li>
   <li>Chạm vào hình để phóng to.</li></ul></details>`;
 

@@ -102,6 +102,26 @@ const CACH_XEM = `<details class="the khChu"><summary>Cách xem hình khẩu hì
   <li><b style="color:#1E78C8">Răng cưa ở họng</b>: dây thanh rung. b d g không có răng cưa, khác b đ g tiếng Việt.</li>
   <li>Chạm vào hình để phóng to.</li></ul></details>`;
 
+// Bản đồ vị trí cấu âm (đầu phần Phụ âm). Hình xuất bằng cong-cu/ve-ban-do-cau-am.js, dựng trên hình đầu người của app học hát.
+// Mỗi vùng: [màu, tên vùng, các phụ âm, lưỡi làm gì]. Số thứ tự và màu khớp với số trên hình.
+const VUNG_CAU_AM = [
+  ['#8e6bbf', 'Môi', 'b p m f', 'Không dùng lưỡi. Hai môi khép rồi mở; f thì răng trên chạm môi dưới.'],
+  ['#2f7fd1', 'Mặt sau răng cửa trên', 'z c s', 'Đầu lưỡi để phẳng, đưa ra sát sau răng.'],
+  ['#1f9d55', 'Lợi (gờ cứng ngay sau răng)', 'd t n l', 'Đầu lưỡi chạm lên gờ lợi.'],
+  ['#f08c00', 'Sau lợi', 'zh ch sh r', 'Đầu lưỡi cong lên, lùi ra sau gờ lợi.'],
+  ['#d6336c', 'Ngạc cứng (phần trước)', 'j q x', 'Mặt lưỡi áp lên; đầu lưỡi hạ xuống sau răng dưới.'],
+  ['#7048e8', 'Ngạc mềm', 'g k h', 'Phần sau của lưỡi nâng lên; đầu lưỡi nằm thấp.'],
+];
+const LUOI_CAU_AM = [['s', 's', 'Đầu lưỡi phẳng, sát sau răng', 'gần giống "x" tiếng Việt'], ['l', 'l', 'Đầu lưỡi chạm gờ lợi', 'giống "l" tiếng Việt'],
+  ['sh', 'sh', 'Đầu lưỡi cong lên, sát sau lợi', 'giọng Bắc không có âm này'], ['x', 'x', 'Mặt lưỡi áp lên, đầu lưỡi hạ', 'tiếng Việt không có'],
+  ['gkh', 'g k h', 'Phần sau lưỡi nâng lên', 'gần "c", "kh" tiếng Việt']];
+const BAN_DO_CAU_AM = `<details class="the khChu cauAm" open><summary>Bản đồ vị trí cấu âm: lưỡi đặt ở đâu</summary>
+  <p>Mỗi phụ âm khác nhau ở <b>chỗ lưỡi (hoặc môi) chạm tới hay tiến sát</b>, gọi là vị trí cấu âm. Hình là mặt cắt dọc giữa đầu, mặt quay sang trái; mỗi màu là một vùng.</p>
+  <img src="hinh/cau-am/ban-do.webp" width="800" height="690" loading="lazy" alt="Mặt cắt dọc đầu người, vòm miệng tô 6 vùng màu đánh số 0 đến 5 từ môi vào ngạc mềm">
+  <ol class="caVung">${VUNG_CAU_AM.map((v, i) => `<li style="--m:${v[0]}"><i>${i}</i><div><b>${v[1]}</b><span>${v[3]}</span></div><strong>${v[2]}</strong></li>`).join('')}</ol>
+  <p><b>Cùng một cái lưỡi, đặt vào 5 chỗ khác nhau.</b> Vòng tròn là chỗ lưỡi chạm hoặc tiến sát.</p>
+  <div class="caLuoi">${LUOI_CAU_AM.map(l => `<figure><img src="hinh/cau-am/${l[0]}.webp" width="268" height="190" loading="lazy" alt="Tư thế lưỡi khi đọc ${l[1]}"><figcaption><b>${l[2]}</b><br>${l[3]}</figcaption></figure>`).join('')}</div></details>`;
+
 /* ============ Giao diện tab Phát âm (dùng chung noiTheo, DIEM, esc, $ của app.js) ============ */
 const tachCap = x => {
   const sp = v => (v || '').split('·').map(t => t.trim()), w = sp(x[0]), p = sp(x[4] || x[1]), hien = sp(x[1]);
@@ -117,7 +137,7 @@ function vePhatAm(nd) {
   const ds = PHAT_AM[man.sec], nhom = nhomNgheChon(man.sec);
   let h = `<div id="buoc" class="paBuoc">${ten.map(k => `<button data-s="${esc(k)}"${man.sec === k ? ' aria-current' : ''}>${esc(k)}</button>`).join('')}</div>`;
   h += ds.map((x, i) => {
-    if (typeof x === 'string') return `<div class="meo">${x.slice(1)}</div>` + (i === 0 && KHAU_HINH[man.sec] ? CACH_XEM : '');
+    if (typeof x === 'string') return `<div class="meo">${x.slice(1)}</div>` + (i === 0 && man.sec === 'Phụ âm' ? BAN_DO_CAU_AM : '') + (i === 0 && KHAU_HINH[man.sec] ? CACH_XEM : '');
     const ben = tachCap(x);
     return `<div class="the pa" data-i="${i}">
       <div class="ben">${ben.map((b, j) => `<div class="mot" data-j="${j}"><div class="nd"><div class="c zh" lang="zh-CN">${esc(b.zh)}</div><div class="py">${esc(b.hien)}</div></div>${nutMic('p:' + b.zh)}</div>`).join('')}</div>

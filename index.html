@@ -166,13 +166,13 @@
   .cauAm p { margin: 8px 0; font-size: 14px; color: var(--dim); } .cauAm p b { color: var(--text); }
   .cauAm img { display: block; width: 100%; height: auto; border-radius: var(--r); border: 1px solid var(--line); }
   .cauAm > img { max-width: 560px; margin: 0 auto; }
-  .caVung { list-style: none; margin: 8px 0; padding: 0; display: grid; gap: 6px; }
-  .caVung li { display: flex; align-items: center; gap: 10px; padding: 6px 10px; border-radius: var(--r); border: 1px solid color-mix(in srgb, var(--m) 45%, transparent); background: color-mix(in srgb, var(--m) 9%, transparent); }
+  .caVung { display: flex; align-items: center; gap: 10px; margin: 12px 0 6px; padding: 6px 10px; border-radius: var(--r); border: 1px solid color-mix(in srgb, var(--m) 45%, transparent); background: color-mix(in srgb, var(--m) 9%, transparent); }
   .caVung i { flex: 0 0 26px; height: 26px; border-radius: 50%; background: var(--m); color: #fff; font-style: normal; font-weight: 700; display: grid; place-items: center; }
   .caVung div { flex: 1; min-width: 0; } .caVung div b { display: block; } .caVung span { font-size: 13px; color: var(--dim); }
   .caVung strong { color: var(--m); font-size: 19px; white-space: nowrap; word-spacing: 3px; }
-  .caLuoi { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
-  .caLuoi figure { margin: 0; } .caLuoi figcaption { font-size: 13px; color: var(--dim); text-align: center; padding-top: 4px; } .caLuoi figcaption b { color: var(--text); }
+  .caLuoi { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+  .caLuoi figure { margin: 0; cursor: zoom-in; } .caLuoi figure.to { grid-column: 1 / -1; cursor: zoom-out; }
+  .caLuoi figcaption { font-size: 13px; color: var(--dim); padding-top: 4px; } .caLuoi figcaption b { font-size: 16px; }
   #tuDoc input { flex: 1; font: inherit; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 0 12px; min-height: 44px; }
   #buoc.paBuoc { display: flex; overflow-x: auto; scrollbar-width: none; } #buoc.paBuoc::-webkit-scrollbar { display: none; }
   #buoc.paBuoc button { flex: 1 0 auto; padding: 0 10px; white-space: nowrap; }

@@ -112,15 +112,21 @@ const VUNG_CAU_AM = [
   ['#d6336c', 'Ngạc cứng (phần trước)', 'j q x', 'Mặt lưỡi áp lên; đầu lưỡi hạ xuống sau răng dưới.'],
   ['#7048e8', 'Ngạc mềm', 'g k h', 'Phần sau của lưỡi nâng lên; đầu lưỡi nằm thấp.'],
 ];
-const LUOI_CAU_AM = [['s', 's', 'Đầu lưỡi phẳng, sát sau răng', 'gần giống "x" tiếng Việt'], ['l', 'l', 'Đầu lưỡi chạm gờ lợi', 'giống "l" tiếng Việt'],
-  ['sh', 'sh', 'Đầu lưỡi cong lên, sát sau lợi', 'giọng Bắc không có âm này'], ['x', 'x', 'Mặt lưỡi áp lên, đầu lưỡi hạ', 'tiếng Việt không có'],
-  ['gkh', 'g k h', 'Phần sau lưỡi nâng lên', 'gần "c", "kh" tiếng Việt']];
+// Mỗi phụ âm một hình (hinh/cau-am/<chữ>.webp), xếp theo vùng ở trên: [chữ, cách phát âm].
+const PHU_AM_HINH = [
+  [['b', 'Hai môi khép rồi mở nhẹ, không bật hơi'], ['p', 'Như b nhưng bật hơi mạnh'], ['m', 'Hai môi khép, hơi ra đường mũi'], ['f', 'Răng trên chạm môi dưới, hơi xát qua khe']],
+  [['z', 'Đầu lưỡi chạm sau răng rồi hé ra, không bật hơi'], ['c', 'Như z nhưng bật hơi mạnh'], ['s', 'Đầu lưỡi sát sau răng, hơi xát qua khe hẹp']],
+  [['d', 'Đầu lưỡi chạm lợi rồi mở, không bật hơi'], ['t', 'Như d nhưng bật hơi mạnh'], ['n', 'Đầu lưỡi chạm lợi, hơi ra đường mũi'], ['l', 'Đầu lưỡi chạm lợi, hơi ra hai bên lưỡi']],
+  [['zh', 'Đầu lưỡi cong lên chạm sau lợi rồi hé ra'], ['ch', 'Như zh nhưng bật hơi mạnh'], ['sh', 'Đầu lưỡi cong lên sát sau lợi, để khe hẹp'], ['r', 'Như sh nhưng dây thanh rung']],
+  [['j', 'Mặt lưỡi chạm ngạc cứng rồi hé ra, không bật hơi'], ['q', 'Như j nhưng bật hơi mạnh'], ['x', 'Mặt lưỡi sát ngạc cứng, để khe hẹp']],
+  [['g', 'Phần sau lưỡi chạm ngạc mềm rồi mở, không bật hơi'], ['k', 'Như g nhưng bật hơi mạnh'], ['h', 'Phần sau lưỡi sát ngạc mềm, để khe hẹp']],
+];
 const BAN_DO_CAU_AM = `<details class="the khChu cauAm" open><summary>Bản đồ vị trí cấu âm: lưỡi đặt ở đâu</summary>
   <p>Mỗi phụ âm khác nhau ở <b>chỗ lưỡi (hoặc môi) chạm tới hay tiến sát</b>, gọi là vị trí cấu âm. Hình là mặt cắt dọc giữa đầu, mặt quay sang trái; mỗi màu là một vùng.</p>
   <img src="hinh/cau-am/ban-do.webp" width="800" height="690" loading="lazy" alt="Mặt cắt dọc đầu người, vòm miệng tô 6 vùng màu đánh số 0 đến 5 từ môi vào ngạc mềm">
-  <ol class="caVung">${VUNG_CAU_AM.map((v, i) => `<li style="--m:${v[0]}"><i>${i}</i><div><b>${v[1]}</b><span>${v[3]}</span></div><strong>${v[2]}</strong></li>`).join('')}</ol>
-  <p><b>Cùng một cái lưỡi, đặt vào 5 chỗ khác nhau.</b> Vòng tròn là chỗ lưỡi chạm hoặc tiến sát.</p>
-  <div class="caLuoi">${LUOI_CAU_AM.map(l => `<figure><img src="hinh/cau-am/${l[0]}.webp" width="268" height="190" loading="lazy" alt="Tư thế lưỡi khi đọc ${l[1]}"><figcaption><b>${l[2]}</b><br>${l[3]}</figcaption></figure>`).join('')}</div></details>`;
+  <p><b>Mỗi phụ âm một hình</b>, xếp theo vùng. <b>Vòng liền</b>: chạm kín rồi mở. <b>Vòng nét đứt</b>: chỉ tiến sát, để khe hẹp cho hơi xát qua. <b style="color:#1E78C8">Ba tia xanh</b>: bật hơi mạnh. <b style="color:#1E78C8">Mũi tên ở mũi</b>: hơi ra đường mũi. Chạm vào hình để phóng to.</p>
+  ${VUNG_CAU_AM.map((v, i) => `<div class="caVung" style="--m:${v[0]}"><i>${i}</i><div><b>${v[1]}</b><span>${v[3]}</span></div><strong>${v[2]}</strong></div>
+  <div class="caLuoi">${PHU_AM_HINH[i].map(a => `<figure><img src="hinh/cau-am/${a[0]}.webp" width="188" height="124" loading="lazy" alt="Mặt cắt miệng khi đọc ${a[0]}"><figcaption><b style="color:${v[0]}">${a[0]}</b> ${a[1]}</figcaption></figure>`).join('')}</div>`).join('')}</details>`;
 
 /* ============ Giao diện tab Phát âm (dùng chung noiTheo, DIEM, esc, $ của app.js) ============ */
 const tachCap = x => {
@@ -152,7 +158,7 @@ function vePhatAm(nd) {
     if (e.target.closest('.mic')) noiTheo(mucPhatAm(b), 'p:' + b.zh, b.zh, b.hien + ' · ' + x[2]);
     else Noi.doc(b.zh, el);
   });
-  nd.querySelectorAll('.kh figure').forEach(el => el.onclick = () => el.classList.toggle('to'));
+  nd.querySelectorAll('.kh figure, .caLuoi figure').forEach(el => el.onclick = () => el.classList.toggle('to'));
   const nc = $('ngheChon'); if (nc) nc.onclick = () => { man.quiz = { ds: taoCauNgheChon(nhom), i: 0, dung: 0 }; ve(); scrollTo(0, 0); };
   $('tuDoc').onsubmit = e => { e.preventDefault(); const v = $('tuDocChu').value.trim(); if (v) Noi.doc(v); };
 }

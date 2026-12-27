@@ -45,7 +45,7 @@
     .replace(/(\d{4})年/g, (_, y) => y.split('').map(d => SO[d]).join('') + '年')
     .replace(/(^|\D)2(?=[个本口块件只杯点岁天年位])/g, '$1两')   // 2个 → 两个
     .replace(/\d+/g, soRaChu)
-    .replace(/([哪这那点条玩])儿/g, '$1')            // 哪儿 = 哪, máy có thể nghe ra có hay không có 儿
+    .replace(/([哪这那点条玩孩会块天活伙偷特棍盹头哨伴谱准闷远缘意眼劲法事])儿(?![子童女科])/g, '$1')   // 儿 uốn lưỡi: 哪儿 = 哪, máy có thể nghe ra có hay không có 儿 (giống UON trong cong-cu/tao-cap.js)
     .replace(/[^一-鿿]/g, '');
   Noi.chuanHoa = chuanHoa;
   const khongDau = s => pinyinPro.pinyin(s, { toneType: 'none', type: 'array' }).map(x => x.replace(/v/g, 'ü'));

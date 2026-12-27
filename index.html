@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FFFFFF">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>HSK1 · Luyện nói tiếng Trung</title>
+<title>Luyện nói tiếng Trung HSK1 đến HSK9</title>
 <style>
   :root {
     --bg:#F7F9FB; --card:#FFFFFF; --line:#D5DEE7; --panel:#EDF1F5;
@@ -50,6 +50,20 @@
   .bai .so.xong { background: var(--ok); color: #fff; }
   .bai .nd { flex: 1; } .bai .nd b { display: block; } .bai .nd small { color: var(--dim); font-size: 13px; display: block; margin-bottom: 4px; }
   .bai .vd { font-size: 18px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* Chọn cấp */
+  #chonCap { display: grid; grid-template-columns: repeat(auto-fit, minmax(82px, 1fr)); gap: 6px; }
+  #chonCap button { background: var(--card); border: 1px solid var(--line); padding: 8px 4px 6px; display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 64px; }
+  #chonCap button small { font-weight: 500; font-size: 12px; color: var(--dim); }
+  #chonCap button .thanh { width: calc(100% - 12px); height: 4px; }
+  #chonCap button[aria-current] { background: var(--acc); border-color: var(--acc); color: var(--on-acc); } #chonCap button[aria-current] small { color: var(--on-acc); }
+  .nhomBai summary { cursor: pointer; font-weight: 700; padding: 12px 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); }
+  .nhomBai summary small { font-weight: 500; color: var(--dim); margin-left: 6px; }
+  .nhomBai[open] summary { margin-bottom: 10px; } .nhomBai .bai { margin-bottom: 10px; }
+  /* Ghép nghĩa từng chữ */
+  .ghep { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .ghep > div { flex: 1 1 120px; max-width: 200px; border: 1px solid var(--line); border-radius: var(--r); padding: 10px 6px; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+  .ghep b { width: 72px; height: 72px; border-radius: 14px; display: grid; place-items: center; font-size: 44px; font-weight: 500; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.45); }
+  .ghep .hv { color: var(--warn); font-weight: 600; } .ghep .gn { font-size: 14px; } .ghep small { font-size: 13px; color: var(--dim); }
   /* Các bước trong bài */
   #buoc { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; background: var(--panel); padding: 3px; border-radius: var(--r); position: sticky; top: 57px; z-index: 4; }
   #buoc button { min-height: 40px; background: transparent; font-size: 13px; color: var(--dim); padding: 0 4px; border-radius: 6px; }
@@ -181,7 +195,9 @@
 <script src="lib/loi-mic.js"></script>
 <script src="lib/pinyin-pro.js"></script>
 <script src="du-lieu.js"></script>
+<script src="cap/muc-luc.js"></script>
 <script src="noi.js"></script>
+<script src="cap.js"></script>
 <script src="lib/hanzi-writer.min.js"></script>
 <script src="the-tu.js"></script>
 <script src="khau-hinh.js"></script>
@@ -191,7 +207,7 @@
 <div id="app">
   <header>
     <button class="lui an" id="lui" aria-label="Quay lại">‹</button>
-    <h1 id="tieuDe">HSK1 · Luyện nói<small>Nói to để nhớ từ và ngữ pháp</small></h1>
+    <h1 id="tieuDe">Luyện nói tiếng Trung<small>Nói to để nhớ từ và ngữ pháp</small></h1>
     <button id="toc" aria-pressed="false" title="Đọc mẫu chậm">🐢 Chậm</button>
   </header>
   <main id="noiDung"></main>

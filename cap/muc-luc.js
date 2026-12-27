@@ -1,0 +1,2 @@
+// Tạo tự động bởi cong-cu/tao-cap.js. Đừng sửa tay: sửa tệp nguồn trong cong-cu/ rồi chạy lại.
+window.CAP_HSK = [{"ma":"1","ten":"HSK1","tu":300,"bai":14,"chu":248,"cau":121},{"ma":"2","ten":"HSK2","tu":200,"bai":12,"chu":124,"cau":142},{"ma":"3","ten":"HSK3","tu":500,"bai":25,"chu":283,"cau":182},{"ma":"4","ten":"HSK4","tu":1000,"bai":50,"chu":441,"cau":204},{"ma":"5","ten":"HSK5","tu":1600,"bai":80,"chu":431,"cau":144},{"ma":"6","ten":"HSK6","tu":1800,"bai":90,"chu":413,"cau":104},{"ma":"7-9","ten":"HSK7–9","tu":5600,"bai":280,"chu":1148,"cau":187}];

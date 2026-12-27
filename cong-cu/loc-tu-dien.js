@@ -28,7 +28,7 @@ function rutGon(nghia, loai) {
   // Từ chỉ là động từ/tính từ thì bỏ các nghĩa danh từ hóa "sự …", "việc …"
   const loc = /名/.test(loai) ? ra : ra.filter((s, i) => !/^(sự|việc) /.test(s) || !ra.some((x, j) => j !== i && !/^(sự|việc) /.test(x)));
   const out = []; let dai = 0;
-  for (const s of loc) { if (out.length && (out.length >= 3 || dai + s.length > 46)) break; out.push(s); dai += s.length + 2; }
+  for (const s of loc) { if (out.length && (out.length >= 2 || dai + s.length > 34)) break; out.push(s); dai += s.length + 2; }
   return out.join('; ');
 }
 

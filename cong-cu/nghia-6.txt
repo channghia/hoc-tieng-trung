@@ -850,7 +850,7 @@
 晾|phơi, hong
 料1|nguyên liệu
 料2|đoán, liệu
-淋|dầm, xối
+淋|dầm, xối| 露1=lộ, để lộ
 凌晨|rạng sáng
 流程|quy trình
 流动|lưu động, chảy
@@ -859,9 +859,9 @@
 流入|chảy vào
 流通|lưu thông
 楼道|hành lang tòa nhà
-露|thể hiện; tiết lộ; phản bội
+露|lộ ra (khẩu ngữ, đọc lòu)
 漏洞|lỗ hổng
-露1|lộ, để lộ
+露1|lộ ra (khẩu ngữ, đọc lòu)
 路程|quãng đường
 路况|tình trạng đường
 路面|mặt đường

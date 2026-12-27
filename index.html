@@ -158,6 +158,27 @@
   #canhBao { font-size: 13px; color: var(--warn); } #canhBao:empty { display: none; }
   .trong { text-align: center; color: var(--dim); padding: 30px 10px; }
   .an { display: none !important; }
+  /* Bài tốt nghiệp */
+  .tenKinh { font-size: 24px; }
+  .dsDoan { padding: 4px 8px; display: flex; flex-direction: column; }
+  .doanKinh { display: flex; align-items: center; gap: 10px; background: transparent; border-radius: 0; border-top: 1px solid var(--line); padding: 8px 4px; text-align: left; font-weight: 500; width: 100%; }
+  .doanKinh:first-child { border-top: 0; }
+  .doanKinh .so { flex: 0 0 48px; text-align: center; color: var(--acc); font-size: 14px; font-weight: 700; } .doanKinh .so.xong { color: var(--ok); }
+  .doanKinh .tenDoan { flex: 0 0 auto; max-width: 55%; font-size: 13px; color: var(--dim); }
+  .doanKinh .zh { flex: 1; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #hienKinh { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; position: sticky; top: 57px; z-index: 4; background: var(--bg); padding: 4px 0; }
+  #hienKinh button { font-size: 13px; padding: 0 4px; border: 1px solid var(--line); background: var(--card); color: var(--dim); }
+  #hienKinh button[aria-pressed="true"] { background: var(--acc); border-color: var(--acc); color: var(--on-acc); }
+  .cauKinh:first-child { border-top: 0; margin-top: 0; } .cauKinh .z { font-size: 25px; line-height: 1.5; } .cauKinh .p { font-size: 15px; }
+  .chuKinh { cursor: pointer; border-radius: 4px; } .chuKinh:active { background: var(--acc-soft); }
+  .hvKinh { font-size: 14px; color: var(--warn); }
+  .nghe1 { flex: 0 0 44px; padding: 0; background: transparent; font-size: 20px; }
+  .cg { padding: 5px 0; font-size: 15px; } .cg b { font-size: 19px; font-weight: 600; } .cg .py { color: var(--acc); font-weight: 600; }
+  .chuGiaiThe { text-align: left; background: var(--warn-soft); border-radius: 10px; padding: 6px 12px; }
+  .deThi { font-size: 24px; line-height: 1.6; text-align: left; } .deThi mark { background: var(--acc-soft); color: var(--acc); border-bottom: 2px solid var(--acc); }
+  .chonNghia { display: flex; flex-direction: column; gap: 8px; }
+  .chonNghia button { text-align: left; font-weight: 500; font-size: 15px; line-height: 1.4; padding: 10px 12px; background: var(--card); border: 2px solid var(--line); }
+  .chonNghia button.dung { border-color: var(--ok); background: var(--ok-soft); } .chonNghia button.sai { border-color: var(--bad); background: var(--bad-soft); }
   /* Phát âm */
   .pa { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; }
   .pa .ben { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -202,6 +223,8 @@
 <script src="the-tu.js"></script>
 <script src="khau-hinh.js"></script>
 <script src="phat-am.js"></script>
+<script src="kinh/muc-luc.js"></script>
+<script src="kinh.js"></script>
 </head>
 <body>
 <div id="app">

@@ -53,7 +53,7 @@ $('toc').setAttribute('aria-pressed', Noi.cham());
 function tieuDe(chinh, phu) { $('tieuDe').innerHTML = esc(chinh) + (phu ? `<small>${esc(phu)}</small>` : ''); }
 
 function ve() {
-  const tab = man.t === 'hoc' || man.t === 'luyen' || man.t === 'chon' ? (man.tu || 'bai') : man.t;
+  const tab = man.t.startsWith('kinh') ? 'bai' : man.t === 'hoc' || man.t === 'luyen' || man.t === 'chon' ? (man.tu || 'bai') : man.t;
   [...$('tab').children].forEach(b => b.toggleAttribute('aria-current', b.dataset.t === tab));
   $('lui').classList.toggle('an', !lichSu.length);
   capNhatSoOn();
@@ -65,6 +65,7 @@ function ve() {
   else if (man.t === 'luyen') veLuyen(nd);
   else if (man.t === 'chon') veChon(nd);
   else if (man.t === 'phat') vePhatAm(nd);
+  else if (man.t.startsWith('kinh')) Kinh.ve(nd);
 }
 
 function canhBao() {
@@ -109,7 +110,7 @@ function veDanhSachBai(nd) {
     }
   }
   nd.innerHTML = canhBao() + `
-    <div id="chonCap" role="group" aria-label="Chọn cấp HSK">${Cap.DS.map(c => { const h = soTuHoc(c.ma); return `<button data-cap="${c.ma}"${c.ma === D.ma ? ' aria-current="true"' : ''}>${c.ten}<small>${h}/${c.tu.toLocaleString('vi-VN')} từ</small><div class="thanh"><i style="width:${100 * h / c.tu}%"></i></div></button>`; }).join('')}</div>
+    <div id="chonCap" role="group" aria-label="Chọn cấp HSK">${Cap.DS.map(c => { const h = soTuHoc(c.ma); return `<button data-cap="${c.ma}"${c.ma === D.ma ? ' aria-current="true"' : ''}>${c.ten}<small>${h}/${c.tu.toLocaleString('vi-VN')} từ</small><div class="thanh"><i style="width:${100 * h / c.tu}%"></i></div></button>`; }).join('')}<button id="vaoKinh">🎓 Tốt nghiệp<small>${Kinh.daDoc()}/${Kinh.tongDoan} đoạn</small><div class="thanh"><i style="width:${100 * Kinh.daDoc() / Kinh.tongDoan}%"></i></div></button></div>
     <div class="tong">
       <div><b>${tuHoc}<small>/${D.TU.length}</small></b><small>từ đã nói được</small></div>
       <div><b>${cauHoc}<small>/${cau.size}</small></b><small>câu mẫu đã nói</small></div>
@@ -120,6 +121,7 @@ function veDanhSachBai(nd) {
     ${ds}
     <p class="trong" style="padding:10px;font-size:13px">Danh sách ${D.TU.length.toLocaleString('vi-VN')} từ, chữ và câu ví dụ theo đề cương HSK 3.0 ${D.ma === '7-9' ? 'cấp 7 đến 9 (đề cương gộp chung ba cấp này)' : 'cấp ' + D.ma} (2025) của Trung tâm Hợp tác Giáo dục Ngôn ngữ Trung Quốc. Tiến độ lưu trên máy này.</p>`;
   nd.querySelectorAll('[data-cap]').forEach(el => el.onclick = () => chonCap(el.dataset.cap));
+  $('vaoKinh').onclick = () => di({ t: 'kinh' });
   nd.querySelectorAll('.nhomBai').forEach(el => el.ontoggle = () => nhomMo[D.ma][el.open ? 'add' : 'delete'](+el.dataset.n));
   nd.querySelectorAll('.bai').forEach(el => el.onclick = () => di({ t: 'hoc', so: +el.dataset.so, buoc: 'tu' }));
 }
@@ -182,7 +184,7 @@ function noiTheo(muc, id, chu, phu) {
     <div class="hoi zh" lang="zh-CN" style="font-size:${[...chu].length > 4 ? 30 : 52}px;padding-top:6px">${esc(chu)}</div><div class="phu">${esc(phu)}</div>
     <div id="vungNoi"></div><button class="nhat" id="dong">Đóng</button></div>`;
   document.body.appendChild(lop);
-  const dong = () => { if (Noi.dangNghe()) Noi.dung(); lop.remove(); if (man.t === 'hoc' || man.t === 'phat') { const y = scrollY; ve(); scrollTo(0, y); } };
+  const dong = () => { if (Noi.dangNghe()) Noi.dung(); lop.remove(); if (man.t === 'hoc' || man.t === 'phat' || man.t === 'kinhDoan') { const y = scrollY; ve(); scrollTo(0, y); } };
   lop.onclick = e => { if (e.target === lop) dong(); };
   lop.querySelector('#dong').onclick = dong;
   const chay = async () => {

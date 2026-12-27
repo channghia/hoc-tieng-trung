@@ -48,7 +48,7 @@
     el.innerHTML = `<div class="netDau"><div class="khung"></div><div class="netTT"><b class="zh" lang="zh-CN">${esc(c)}</b><span class="soNet">…</span>
       <button class="vien vietLai">▶ Xem viết</button></div></div><div class="cacBuoc"></div>`;
     let d;
-    try { d = await taiNet(c); } catch (_) { el.querySelector('.soNet').textContent = 'Chưa tải được dữ liệu nét'; return; }
+    try { d = await taiNet(c); } catch (_) { el.querySelector('.soNet').textContent = 'Chữ này chưa có dữ liệu nét, hoặc mạng đang lỗi'; return; }
     el.querySelector('.soNet').textContent = d.strokes.length + ' nét';
     el.querySelector('.cacBuoc').innerHTML = buocNet(d);
     const khung = el.querySelector('.khung');

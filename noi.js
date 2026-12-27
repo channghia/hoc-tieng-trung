@@ -29,6 +29,8 @@
     speechSynthesis.speak(u);
   });
 
+  Noi.dungDoc = () => { if (Noi.coDoc) speechSynthesis.cancel(); };
+
   /* ============ Chuẩn hóa chữ, phiên âm ============ */
   const SO = '零一二三四五六七八九';
   // Máy nhận dạng hay trả số Ả Rập (3块, 8:20). Đổi về chữ Hán để so với câu mẫu.

@@ -5,14 +5,11 @@ const fs = require('fs'), path = require('path'), vm = require('vm');
 const pinyinPro = require('../lib/pinyin-pro.js');
 const { maHinh } = require('./hinh.js');
 const { doc, CAP, docTuGoc, docChuGoc } = require('./cap.js');
-const HV = JSON.parse(fs.readFileSync(path.join(__dirname, '../lib/han-viet.json'), 'utf8'));
+const { bo, thanhCua, hanViet1 } = require('./han-viet.js');
 const RA = path.join(__dirname, '../cap');
 fs.mkdirSync(RA, { recursive: true });
 
 const laHan = c => /[\u4e00-\u9fff]/.test(c);
-const bo = p => p.normalize('NFD').replace(/[\u0300\u0301\u0304\u030c]/g, '').normalize('NFC');
-const DAU = { '\u0304': 1, '\u0301': 2, '\u030c': 3, '\u0300': 4 };
-const thanhCua = s => { for (const c of s.normalize('NFD')) if (DAU[c]) return DAU[c]; return 5; };
 // 儿 uốn lưỡi nhập vào âm trước. Phải giống chỗ bỏ 儿 trong Noi.chuanHoa (noi.js).
 const UON = /([哪这那点条玩孩会块天活伙偷特棍盹头哨伴谱准闷远缘意眼劲法事])儿(?![子童女科])/g;
 const boUon = w => w.replace(UON, '$1');
@@ -38,14 +35,6 @@ function amTiet(w, py) {
   a.forEach((s, i) => { if (cs[i] === '儿' && s === 'r') out[out.length - 1] += 'r'; else out.push(s); });
   if (out.length !== [...boUon(w)].length) throw new Error('Lệch âm tiết, xem lại UON: ' + w + ' ' + py);
   return out;
-}
-// Âm Hán Việt theo đúng âm đọc của từ
-const HV_SUA = { 离: 'ly', 着: 'trước', 痹: 'tý', 妈: 'ma', 儿: 'nhi', 喝: 'hát', 听: 'thính', 冷: 'lãnh', 觉: 'giác', 姐: 'tỷ', 几: 'kỷ', 去: 'khứ', 哪: 'na', 读: 'độc', 子: 'tử', 正: 'chính', 司: 'ti' };
-function hanViet1(c, sy) {
-  if (HV_SUA[c]) return HV_SUA[c];
-  const e = HV[c]; if (!e) return '';
-  const k = bo(sy || '').replace(/ü/g, 'u:') + thanhCua(sy || '');
-  return (e[k] || e['*'] || Object.values(e)[0] || '').split('/')[0];
 }
 function hanViet(w, sy) { let i = -1; const b = boUon(w); return [...b].map(c => hanViet1(c, sy[++i])).join(' ').replace(/\s+/g, ' ').trim(); }
 

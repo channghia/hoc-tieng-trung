@@ -145,13 +145,15 @@
     const tatCa = Object.values(DL).flatMap(D => D.doan);
     return tron([...chon, ...con]).map(d => {
       // Phương án nhiễu: ưu tiên đoạn cùng cuốn, nghĩa dài gần bằng nhau để không đoán được theo độ dài
-      const nhieu = DL[d.ma].doan.filter(x => x !== d && !giongNhau(x, d)).sort((a, b) => Math.abs(a.nghia.length - d.nghia.length) - Math.abs(b.nghia.length - d.nghia.length)).slice(0, 8);
+      const nhieu = DL[d.ma].doan.filter((x, i, ds) => x !== d && !giongNhau(x, d) && ds.findIndex(y => y.nghia === x.nghia) === i).sort((a, b) => Math.abs(a.nghia.length - d.nghia.length) - Math.abs(b.nghia.length - d.nghia.length)).slice(0, 8);
       const g = lay(chuHoi(d), 1)[0];
-      const gNhieu = tatCa.flatMap(x => x.cg).filter(x => x[0] && x[0] !== g[0] && x[2] !== g[2] && x[0].length === g[0].length).map(x => x[2]);
+      const cgKhac = tatCa.flatMap(x => x.cg).filter(x => x[0] && x[0] !== g[0] && x[2] !== g[2]), nghiaChu = a => [...new Set(a.map(x => x[2]))];
+      let gNhieu = nghiaChu(cgKhac.filter(x => x[0].length === g[0].length));
+      if (gNhieu.length < 3) gNhieu = nghiaChu(cgKhac);   // cụm dài hiếm, không đủ cụm cùng độ dài
       return {
         d, j: lay(d.cau.map((c, j) => j).filter(j => d.cau[j].sy.length >= 4), 1)[0] ?? 0,
         nghia: tron([d.nghia, ...lay(nhieu, 3).map(x => x.nghia)]), g,
-        chu: tron([g[2], ...lay([...new Set(gNhieu)].sort((a, b) => Math.abs(a.length - g[2].length) - Math.abs(b.length - g[2].length)).slice(0, 60), 3)])
+        chu: tron([g[2], ...lay(gNhieu.sort((a, b) => Math.abs(a.length - g[2].length) - Math.abs(b.length - g[2].length)).slice(0, 60), 3)])
       };
     });
   }

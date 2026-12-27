@@ -1,0 +1,214 @@
+# Từ HSK2 (200 từ) xếp theo chủ đề. Dòng "# bài|tên", rồi "từ|nghĩa|emoji|cảnh tưởng tượng".
+# Từ viết giống nhau trong cùng cấp thì ghi thêm phiên âm trong ngoặc: 过(guò). Chỉ nói đến bộ thủ có thật trong chữ.
+# 1|Gia đình, bạn nhỏ
+爷爷|ông nội|👴 👑|Ông nội đội vương miện ngồi trên ghế cao, cả nhà gọi "yé yé" như hô khẩu hiệu. Phía trên chữ có 父 (cha).
+奶奶|bà nội|👵 🥛|Bà nội vắt sữa đầy cả bồn tắm rồi gọi cháu vào uống. Bên trái chữ là 女 (nữ).
+丈夫|chồng|🤵 📏|Người chồng cầm cây thước dài một trượng (丈) đo xem mình cao bao nhiêu trước khi cưới.
+妻子|vợ|👰 🧹|Cô dâu cầm chổi quét bay cả đám khách ồn ào. Phía dưới chữ 妻 là 女 (nữ).
+男孩儿|bé trai|👦 🌾|Bé trai khỏe đến mức vác cả thửa ruộng lên vai: 男 là 田 (ruộng) trên 力 (sức).
+女孩儿|bé gái|👧 🎀|Bé gái buộc chiếc nơ to hơn cả người, gió thổi là bay lên trời.
+小孩儿|trẻ con, em bé|👶 🍼|Em bé tí hon trượt cầu tuột trên bình sữa khổng lồ.
+小时候|hồi nhỏ|🧸 ⏳|Chiếc đồng hồ cát chảy ngược, bạn bé lại dần và ôm con gấu bông ngày xưa.
+从小|từ nhỏ|👶 🎻|Đứa bé mới đẻ đã cầm đàn kéo: học từ nhỏ mà!
+名|tên; lượng từ chỉ người (một học sinh...)|📛 🌙|Buổi tối (夕) không nhìn thấy nhau nên phải mở miệng (口) gọi tên: đó là chữ 名.
+姓|họ; mang họ|👩 🌱|Người phụ nữ (女) sinh (生) con, đứa bé mọc lên như mầm cây và mang theo họ của dòng tộc.
+姓名|họ và tên|📛 🖋️|Cây bút tự chạy trên đơn, viết họ trước, tên sau, chữ to như cái nhà.
+个子|vóc dáng, chiều cao|🦒 📏|Bạn đứng cạnh hươu cao cổ để đo chiều cao, thước dài không đủ.
+自己|tự mình, bản thân|🪞 👃|Bạn soi gương rồi chỉ vào mũi mình: chữ 自 vốn vẽ cái mũi, người Trung chỉ mũi để nói "chính tôi".
+生日|sinh nhật|🎂 ☀️|Mặt trời đội mũ sinh nhật, thổi một hơi tắt cả rừng nến. 生 (sinh) + 日 (ngày).
+爱好|sở thích|💖 🎨|Trái tim tự cầm cọ vẽ, vẽ mãi không chịu ăn cơm. 好 ở đây đọc hào, thanh 4: ham thích.
+# 2|Cơ thể và sức khỏe
+身体|cơ thể, sức khỏe|💪 🌳|Cơ thể bạn mọc rễ như cây: chữ 体 là người (亻) cạnh gốc (本).
+头|đầu|🗿 💥|Cái đầu đá khổng lồ gật một cái làm rung cả đảo.
+眼睛|mắt|👀 🔦|Đôi mắt phát sáng như đèn pin giữa đêm. Cả hai chữ đều có 目 (mắt) bên trái.
+手|tay|✋ 🐙|Bạn tỉnh dậy thấy mình mọc tám cánh tay, tay nào cũng đòi bắt.
+手表|đồng hồ đeo tay|⌚ 🦾|Chiếc đồng hồ nặng như bánh xe, đeo vào là tay chạm đất.
+疼|đau|🤕 ❄️|Vết thương gặp mùa đông thì buốt nhói: 疼 có 疒 (bệnh) ôm lấy 冬 (đông).
+舒服|dễ chịu, thoải mái|🛀 ☁️|Bạn ngâm mình trong bồn tắm bằng mây, thở "shūuu" một hơi dài.
+累|mệt|😩 🌾|Bạn vác cả thửa ruộng (田) buộc bằng sợi tơ (糸) trên lưng, mệt đến lè lưỡi.
+药|thuốc|💊 🌿|Viên thuốc mọc lá xanh um: đầu chữ là bộ 艹 (cỏ), thuốc xưa làm từ cây cỏ.
+药店|hiệu thuốc|🏪 💊|Cửa hàng có mái nhà là viên thuốc khổng lồ, mưa xuống là sủi bọt.
+洗|rửa, giặt|🧼 💦|Nước (氵) xối ào ào, bong bóng xà phòng nuốt luôn cả bạn.
+洗手间|nhà vệ sinh|🚻 🧼|Gian phòng (间) chỉ để rửa (洗) tay (手), vòi nước cao như thác.
+运动|vận động, thể thao|🏋️ ⚡|Cả tòa nhà đứng dậy tập thể dục, cửa sổ rung bần bật.
+跑|chạy|🏃 🔥|Bạn chạy nhanh đến mức đế giày bốc cháy. Bên trái chữ là 足 (chân).
+跑步|chạy bộ|👟 👣|Đôi giày tự chạy bộ quanh hồ, bạn phải đuổi theo sau.
+# 3|Thể thao và vui chơi
+球|quả bóng|🔴 👑|Quả bóng làm bằng ngọc lăn lóc: bên trái chữ là 王 (bộ ngọc).
+篮球|bóng rổ|🏀 🧺|Bạn ném bóng vào cái giỏ đi chợ của mẹ, trứng bay tung tóe. 篮 có 竹 (tre) trên đầu: giỏ tre.
+足球|bóng đá|⚽ 🦶|Bàn chân (足) khổng lồ sút quả bóng bay lên thành mặt trăng.
+踢|đá|🦵 🥅|Bạn đá một phát, khung thành bay sang nước khác. Bên trái chữ là 足 (chân).
+游|bơi|🏊 🌊|Bạn bơi giữa sóng lớn, cờ cắm trên mũ bơi. Bên trái chữ là 氵 (nước).
+游泳|bơi lội|🏊 🐬|Bạn thi bơi với cá heo, cả hai đều đội mũ bơi. Cả hai chữ đều có nước 氵.
+跳舞|nhảy múa|💃 🕺|Đôi giày đỏ bắt bạn nhảy suốt đêm không dừng được. 跳 có 足 (chân).
+旅游|du lịch|🧳 🗺️|Vali mọc chân tự đi du lịch, để bạn ở nhà vẫy tay.
+画|vẽ; bức tranh|🖼️ 🌾|Bạn vẽ một thửa ruộng (田) trong khung, lúa mọc ra khỏi tranh.
+有意思|thú vị, hay|🤩 💡|Cuốn sách kể chuyện cười đến nỗi bóng đèn cũng rung lên vì cười.
+没意思|chán, vô vị|🥱 🐌|Bạn xem ốc sên chạy đua, ngáp to nuốt luôn con ốc.
+意思|ý nghĩa, ý|💭 ❤️|Suy nghĩ trồi lên từ trái tim: cả hai chữ đều có 心 (tim) ở dưới.
+笑|cười|😂 🎋|Bụi tre bị gió cù, cười nghiêng ngả: đầu chữ là bộ 竹 (tre).
+快乐|vui vẻ|🥳 🎈|Bạn vui đến mức phồng lên như bóng bay rồi bay khỏi mặt đất.
+过年|ăn Tết, đón năm mới|🧧 🧨|Con quái vật Niên chạy qua (过) cửa, cả xóm đốt pháo đuổi nó.
+# 4|Đi lại
+路|con đường|🛣️ 🦶|Con đường dán đầy dấu chân, mỗi bước là một viên gạch. Bên trái chữ là 足 (chân).
+路上|trên đường|🛣️ 🐄|Trên đường đi học bạn gặp con bò đang chỉ huy giao thông.
+走|đi, đi bộ; rời đi|🚶 🌍|Bạn bước một bước dài qua cả đại dương.
+走路|đi bộ|🚶 🛣️|Con đường mọc chân, tự đứng dậy đi bộ cùng bạn.
+公交车|xe buýt|🚌 🐘|Xe buýt chở toàn voi, mỗi lần voi lên xe lại nghiêng.
+地铁|tàu điện ngầm|🚇 🐛|Con sâu sắt (铁) khổng lồ chui dưới đất (地), trong bụng đầy người.
+车站|bến xe, nhà ga|🚉 🧍|Xe (车) nào đến cũng phải đứng (站) nghiêm chào hành khách.
+站1|bến, trạm, ga|🚏 🧍|Bạn đứng thẳng như cột ở bến, chim đậu lên đầu. Bên trái chữ là 立 (đứng).
+打车|gọi taxi, bắt taxi|🚕 👋|Bạn vẫy một cái, chục chiếc taxi từ trên trời đáp xuống.
+机场|sân bay|🛫 🏟️|Máy bay đá bóng trên sân (场), trọng tài là cô tiếp viên.
+机票|vé máy bay|🎫 ✈️|Tấm vé gấp thành máy bay giấy và chở bạn đi thật.
+票|vé|🎟️ 💸|Tấm vé to như cái chăn, bạn phải cuộn lại mới qua được cửa.
+门票|vé vào cửa|🎟️ 🚪|Cánh cửa há miệng nhai tấm vé rồi mới chịu mở.
+飞|bay|🦅 💨|Chữ 飞 như con chim xòe cánh, chớp mắt bay khỏi trang giấy.
+远|xa|🔭 🏔️|Phải dùng kính viễn vọng mới thấy ngôi nhà ở tít cuối đường.
+近|gần|🤏 🏠|Nhà bạn thân gần đến mức mở cửa sổ là đụng mũi nhau.
+往|về phía, hướng tới|➡️ 🧭|Chiếc la bàn kéo tay bạn chạy về một phía. Bên trái chữ là 彳 (bước đi).
+从|từ (nơi, lúc)|👥 🏁|Hai người (人人) nối đuôi nhau xuất phát từ vạch: đó là chữ 从.
+离|cách (bao xa)|↔️ 💔|Hai trái tim cách nhau một sợi dây thun, càng xa càng căng.
+# 5|Ra vào, lên xuống
+出|ra|🚪 🏃|Bạn bật ra khỏi cửa như nút chai: chữ 出 như mầm cây đội đất chui ra.
+出来|ra đây|🐹 🕳️|Con chuột thò đầu khỏi hang: "Ra đây!", nó ra kéo theo cả họ hàng.
+出去|đi ra ngoài|🚪 👉|Con mèo chỉ tay ra cửa đuổi ông chủ ra ngoài.
+出门|ra khỏi nhà|🚪 🧳|Bạn ra khỏi nhà mà cánh cửa cứ bám theo đòi đi cùng.
+出国|ra nước ngoài|🛂 🌏|Bạn nhảy một bước qua đường biên giới, dấu hộ chiếu đóng ngay lên trán.
+外国|nước ngoài|🌍 🗽|Bức tượng khổng lồ ở nước ngoài thò tay qua biển bắt tay bạn.
+进|vào|🚪 ➡️|Bạn vừa thò mũi vào, cánh cửa hút cả người như máy hút bụi.
+进来|vào đây|🏠 🤗|Ngôi nhà dang tay kéo bạn vào lòng: "Vào đây!"
+进去|đi vào trong|🕳️ 🏃|Bạn nhảy vào miệng cá voi, trong đó bật sẵn đèn.
+回来|quay về đây|🪃 🏠|Bạn ném cái boomerang, nó mang bố về ăn cơm.
+回去|quay về đó|🔙 🐢|Con rùa quên đồ, thở dài quay về tận đáy biển lấy.
+上来|lên đây|🧗 👋|Bạn đứng trên đỉnh núi vẫy, con dê leo dây lên với bạn.
+上去|đi lên trên|🪜 ☁️|Bạn leo cái thang dựng thẳng lên mây.
+下来|xuống đây|🐱 🌳|Con mèo kẹt trên cây, cả phố giơ chăn gọi: "Xuống đây!"
+下去|đi xuống dưới|🛝 🕳️|Bạn trượt cầu tuột dài xuống tận tâm Trái Đất.
+过来|qua đây|👋 🐶|Con chó béo bơi qua sông chỉ vì bạn gọi "qua đây".
+过去1|đi qua đó|🌉 🚶|Cây cầu cong lưng đẩy bạn sang bờ bên kia.
+起来|dậy, đứng lên|⏰ 🛏️|Chiếc giường hất bạn lên trần nhà để đánh thức.
+过(guò)|đi qua, trải qua|🚸 🦆|Đàn vịt nắm tay nhau qua đường, xe tải cũng phải dừng.
+过(guo)|từng (đặt sau động từ: đã từng làm)|✅ 👣|Mỗi nơi từng đến, bàn chân bạn đóng một con dấu "đã qua".
+# 6|Vị trí, phương hướng
+左|bên trái|👈 🔨|Tay trái cầm dụng cụ thợ: trong chữ 左 có 工 (thợ).
+左边|phía bên trái|⬅️ 🐘|Bên trái bạn là con voi, thuyền nghiêng hẳn về bên đó.
+右|bên phải|👉 👄|Tay phải đưa cơm vào miệng: trong chữ 右 có 口 (miệng).
+右边|phía bên phải|➡️ 🍚|Bên phải là núi cơm, bạn chỉ việc quay đầu là ăn.
+前面|phía trước|⏩ 🦁|Phía trước là sư tử phát kẹo, cả hàng người vẫn dũng cảm tiến lên.
+后面|phía sau|⏪ 👻|Phía sau có con ma nhát gan nắm áo bạn đi theo.
+里面|bên trong|📦 🐱|Mở hộp ra, bên trong là hộp nhỏ, trong nữa là con mèo đang ngủ.
+外面|bên ngoài|🪟 🌧️|Bên ngoài trời mưa cá, bạn đứng trong nhà giơ chảo hứng.
+上面|phía trên|⬆️ 🦇|Phía trên trần có con dơi treo ngược đọc báo.
+下面|phía dưới|⬇️ 🐊|Phía dưới giường là con cá sấu đang tìm dép giúp bạn.
+旁边|bên cạnh|🧍 🐧|Bạn ngồi xe buýt, bên cạnh là chú chim cánh cụt đeo cà vạt.
+面1|đuôi chỉ phía, mặt (前面, 外面)|🎭 🧭|Chiếc mặt nạ xoay bốn phía, quay mặt về đâu thì chỉ hướng đó.
+门|cửa|🚪 🥋|Cánh cửa biết võ, ai gõ mạnh là nó đá lại. Chữ 门 vẽ đúng khung cửa.
+门口|cửa ra vào, trước cửa|🚪 👄|Cánh cửa (门) có cái miệng (口) chào từng người bước qua.
+楼|tòa nhà; tầng, lầu|🏢 🪵|Tòa nhà xếp bằng gỗ, mỗi tầng một điệu nhạc. Bên trái chữ là 木 (gỗ).
+床|giường|🛏️ 🌳|Chiếc giường gỗ mọc rễ xuống sàn: trong chữ 床 có 木 (gỗ).
+# 7|Ăn uống, quán xá
+饭馆|quán ăn|🍜 🏮|Quán ăn có bát mì bốc khói thành con rồng mời khách. Cả hai chữ có bộ 饣 (ăn).
+酒店|khách sạn|🏨 🍶|Khách sạn có vòi rượu (酒) ở quầy lễ tân, khách ngủ trong bình rượu.
+肉|thịt|🥩 🦖|Con khủng long ngồi xiên thịt nướng, miếng nào cũng to bằng ô tô.
+鱼|cá|🐟 🌾|Con cá mặc áo ô ruộng (田) nhảy lên bờ (一): chữ 鱼 có 田 ở giữa.
+咖啡|cà phê|☕ ⚡|Uống một ngụm, tóc bạn dựng đứng như dây điện. Hai chữ đều có 口 (miệng).
+奶茶|trà sữa|🧋 🐄|Con bò ngâm mình trong ly trà, trân châu bơi quanh.
+红茶|hồng trà, trà đen|🍵 🔴|Tách trà đỏ rực như mặt trời lặn, uống xong má cũng đỏ.
+绿茶|trà xanh|🍵 🍃|Cả rừng lá xanh chui vào một tách trà.
+拿|cầm, lấy|🤲 📦|Bàn tay khép lại (合) trên tay (手) là cầm chặt: chữ 拿 là 合 trên 手.
+送|tặng; tiễn; giao|🎁 🚚|Món quà mọc chân (辶) tự chạy đến nhà người nhận.
+点2|gọi (món); bấm; điểm|👆 🍽️|Bạn chấm ngón tay vào thực đơn, món ăn bật ra nóng hổi. Bốn chấm dưới chữ là 灬 (lửa).
+花1|tiêu (tiền, thời gian)|💸 🌬️|Tiền trong ví hóa cánh hoa bay sạch theo gió.
+商场|trung tâm thương mại|🏬 🛍️|Tòa nhà nuốt người vào, nhả ra toàn túi mua sắm.
+裤子|quần|👖 🦵|Chiếc quần tự đi dạo, không cần ai mặc. Bên trái chữ 裤 là 衤 (áo).
+条|lượng từ cho vật dài (quần, cá, đường)|🐍 👖|Con rắn dài mặc quần dài bò trên con đường dài: cả ba đều đếm bằng 条.
+# 8|Trường học
+高中|trường cấp ba|🏫 🎓|Ngôi trường cao chọc trời, học sinh cấp ba đến lớp bằng dù.
+教室|phòng học|🏫 🪑|Bàn ghế trong phòng tự xếp hàng điểm danh.
+教|dạy|👩‍🏫 🦜|Cô giáo dạy con vẹt đọc pinyin, nó sửa lại cho cô.
+开学|khai giảng|🎒 🔔|Tiếng chuông mở toang cổng, cặp sách ùa vào như đàn ong.
+考|thi, kiểm tra|📝 🔥|Tờ đề thi nướng bạn trên than: "Kǎo!", chín mới được ra.
+考试|kỳ thi; đi thi|📝 😱|Tờ đề dài như thảm đỏ lăn từ bàn ra đến cổng trường.
+题|câu hỏi, đề bài|❓ 🧩|Câu hỏi có móc câu, móc áo bạn không cho về.
+次|lần|🔁 🔢|Con ếch nhảy hụt, đếm "lần một, lần hai…" đến khi qua ao.
+词|từ (từ vựng)|🔤 💬|Bạn mở miệng, các từ rơi ra lạch cạch như gạch đồ chơi. Bên trái chữ là 讠 (lời nói).
+笔|bút|🖊️ 🎋|Cây bút mọc từ bụi tre: 竹 (tre) ở trên, 毛 (lông) ở dưới, đúng là bút lông.
+本子|quyển vở|📓 🌳|Quyển vở mọc trên cây (本 có 木), chín thì rụng xuống bàn.
+书包|cặp sách|🎒 📚|Chiếc cặp ăn hết cả tủ sách rồi ợ một tiếng.
+包|túi; gói; bọc|👜 🥟|Cái túi gói bạn lại như gói bánh bao.
+懂|hiểu|💡 🧠|"Đoong!" (dǒng), chuông trong đầu kêu, bóng đèn sáng. Bên trái chữ là 忄 (tim).
+记得|nhớ, còn nhớ|🐘 📌|Con voi ghim từng mẩu giấy nhớ lên tai để không quên.
+忘|quên|🫥 ❤️|Con tim (心) làm mất (亡) đồ: 忘 là 亡 (mất) trên 心 (tim).
+# 9|Công việc và hoạt động
+准备|chuẩn bị|🎒 🧯|Đi chợ thôi mà bạn chuẩn bị cả bình cứu hỏa lẫn dù nhảy.
+开始|bắt đầu|🏁 🔫|Tiếng súng xuất phát nổ, cả con ốc sên cũng phóng đi.
+介绍|giới thiệu|🤝 🎤|Bạn đứng giữa nối tay hai người, họ bắt tay lắc bạn như võng.
+告诉|nói cho biết|📢 👂|Bạn bắc loa vào tai bạn mình chỉ để nói thầm. 诉 có 讠 (lời nói).
+帮|giúp|🤝 💪|Đàn kiến khiêng giúp bạn chiếc tủ lạnh lên lầu.
+帮忙|giúp đỡ, giúp một tay|🆘 🐙|Con bạch tuộc đến giúp, một lúc làm tám việc nhà.
+让|để, bảo, khiến; nhường|🙇 🛤️|Đoàn tàu dừng lại cúi chào, nhường đường cho con vịt. Bên trái chữ là 讠 (lời nói).
+等1|đợi|⏳ 🕸️|Bạn đợi lâu đến mức nhện giăng tơ lên tóc.
+打1|đánh; chơi (bóng); gọi (điện)|👊 📞|Một tay đấm trống, một tay gọi điện: 打 có 扌 (tay).
+打开|mở ra|📭 🎁|Hộp quà bật mở, cả gánh xiếc nhảy ra.
+动|động, cử động|🫨 💪|Bức tượng bỗng nhúc nhích ngón tay. Bên phải chữ là 力 (sức).
+上网|lên mạng|🕸️ 💻|Con nhện mời bạn trèo lên mạng của nó lướt web.
+网上|trên mạng|🌐 🛒|Bạn đi chợ ngay trên tấm lưới khổng lồ, rau cá treo lủng lẳng.
+完|xong, hết|🏁 🍽️|Bạn liếm sạch bát, bát cũng biến mất: hết!
+事情|sự việc, chuyện|📋 🌪️|Cả núi việc xoáy thành cơn lốc quanh bàn bạn.
+希望|hy vọng, mong|🌠 🌙|Bạn trèo lên mái ngắm trăng ước nguyện: chữ 望 có 月 (trăng).
+# 10|Màu sắc, tính chất
+颜色|màu sắc|🎨 🌈|Cầu vồng tan chảy, nhỏ giọt nhuộm cả con mèo.
+白色|màu trắng|⬜ 🐻‍❄️|Gấu trắng uống sữa trắng giữa trời tuyết trắng, chỉ thấy mỗi cái mũi.
+黑色|màu đen|⬛ 🐈‍⬛|Mèo đen ăn than trong đêm, chỉ thấy hai con mắt.
+红色|màu đỏ|🟥 🌶️|Quả ớt đỏ thổi lửa nhuộm đỏ cả bức tường.
+绿色|màu xanh lá|🟩 🐸|Con ếch xanh hắt hơi, cả thành phố hóa xanh lá.
+高|cao|🏯 🦒|Hươu cao cổ gõ cửa sổ tầng mười. Chữ 高 vẽ tòa lầu cao.
+长(cháng)|dài|🐍 📏|Con rắn dài đến mức đầu đi học rồi mà đuôi vẫn ngủ ở nhà.
+快|nhanh|⚡ 🐆|Con báo chạy nhanh đến mức vằn bị bỏ lại phía sau.
+慢|chậm|🐢 🐌|Ốc sên cưỡi rùa, la lên: "Chậm thôi!" Bên trái chữ là 忄 (tim).
+坏|hỏng; xấu|🔧 💥|Chiếc xe vừa nổ máy đã rã thành đống đất: 坏 có 土 (đất).
+错|sai|❌ 🙈|Dấu gạch chéo đỏ to như chiếc kéo đuổi theo bài làm của bạn.
+不错|khá tốt, không tệ|👍 😎|"Không sai", ông thầy khó tính gật gù giơ ngón cái to bằng cái bàn.
+晴|trời nắng, quang đãng|☀️ 🌿|Mặt trời (日) quét sạch mây, trời xanh (青) ngắt: đúng hai phần của chữ 晴.
+阴|trời âm u|☁️ 🌙|Mây xám ôm mất mặt trời, chỉ còn mặt trăng (月) nép ở bên phải chữ.
+不好意思|ngại quá; xin lỗi (nhẹ)|😳 🙈|Bạn gọi nhầm người lạ là mẹ, mặt đỏ đến mức nướng được trứng.
+鸟|con chim|🐦 🎩|Con chim đội mũ đứng trên một chân, chữ 鸟 có một chấm là con mắt.
+花2|hoa|🌸 🌿|Bông hoa hắt hơi, cả vườn cỏ rung theo: đầu chữ là 艹 (cỏ).
+# 11|Mức độ, thời gian
+已经|đã, rồi|✅ 🕰️|Bạn hớt hải chạy đến, tàu đã đi, chỉ còn khói vẫy tay.
+正|đang, đúng lúc|🎯 ⏱️|Mũi tên cắm giữa tâm đúng lúc chuông reo.
+快要|sắp, sắp sửa|🔜 🌋|Núi lửa hít một hơi thật sâu, sắp hắt hơi.
+就|thì, liền, ngay|⚡ 👉|Vừa nói "ăn", bát mì liền hiện ra ngay trước mặt.
+经常|thường xuyên|🔁 📅|Ngày nào ông hàng xóm cũng đánh cồng đúng sáu giờ.
+有时|có lúc, đôi khi|🎲 🕒|Chiếc đồng hồ tung xúc xắc, có lúc chạy, có lúc ngủ.
+时|lúc, khi, giờ|🕐 ☀️|Mặt trời (日) đi từng tấc (寸): thời gian chính là chữ 时.
+周|tuần|📅 🔄|Bảy ngày nắm tay nhau chạy vòng tròn, chạy hết vòng là một tuần.
+一会儿|một lát|⏱️ ☕|"Một lát" của mẹ khi gặp bạn: tách trà mọc cả rêu.
+每|mỗi|☝️ 🌧️|Mỗi giọt mưa đeo một số thứ tự rơi trúng từng người.
+最|nhất|🥇 🏔️|Bạn đứng trên đỉnh cao nhất, đội thêm cái cúp cho cao hơn nữa.
+万|mười nghìn (vạn)|💯 🐜|Mười nghìn con kiến khiêng bạn đi diễu hành.
+还是|vẫn; hay là|🤔 ⚖️|Bạn đứng giữa trà và cà phê, đầu quay như chong chóng: "trà hay là cà phê?"
+别1|đừng|🚫 ✋|Con mèo giơ biển cấm trước bát cá: "Đừng đụng vào!"
+可能|có thể, có lẽ|🔮 🤷|Quả cầu bói nhún vai: "Có lẽ vậy."
+比|so với; so sánh|⚖️ 🧍|Hai người đứng cạnh nhau so xem ai cao hơn: chữ 比 là hai người đứng cạnh.
+啊|a, à (thán từ, trợ từ cuối câu)|😲 🎶|Miệng (口) há to hát nốt "aaa" làm vỡ cửa kính.
+间|lượng từ cho phòng; gian|🚪 ☀️|Ánh mặt trời (日) lọt qua khe cửa (门) chiếu sáng cả gian phòng.
+位|vị (lượng từ lịch sự chỉ người)|🧑‍💼 🧍|Người (亻) đứng thẳng (立) chỉnh tề để được gọi là "vị".
+班|lớp; ca làm|🧑‍🤝‍🧑 🔪|Cả lớp cầm dao cắt đôi viên ngọc chia nhau: giữa hai chữ 王 (ngọc) là con dao.
+# 12|Nối câu, nối ý
+因为|bởi vì|❓ 👇|Đứa bé hỏi "tại sao" mãi, bạn kéo ra cuộn giấy "bởi vì" dài đến cửa.
+所以|cho nên|🧩 ➡️|Quân domino cuối đổ xuống bật đèn: cho nên đèn sáng.
+虽然|tuy, mặc dù|🌧️ 😊|Tuy trời mưa đá, bạn vẫn cười và ăn kem.
+但|nhưng|🛑 ↩️|Xe đang chạy ngon thì chữ "nhưng" nhảy ra chặn đường.
+但是|nhưng mà|↩️ 😅|"Đẹp lắm, nhưng mà…", cả phòng nín thở chờ vế sau.
+跟|với, cùng; đi theo|👣 🐤|Vịt con bám sát gót (足) bạn đi khắp phố.
+一起|cùng nhau|🧑‍🤝‍🧑 🎶|Cả xóm nhảy lên cùng một lúc, Trái Đất nảy lên theo.
+为什么|tại sao|❓ 🧐|Dấu hỏi khổng lồ móc cổ áo bạn, hỏi tại sao.
+这么|như thế này, thế này|👇 🤏|Bạn dang tay: con cá to thế này này! Con cá trong tay bé như cái tăm.
+那么|như thế kia; vậy thì|👉 🗼|Bạn chỉ tòa tháp phía xa: cao thế kia cơ à!
+这样|như thế này, kiểu này|🤸 👀|Thầy trồng cây chuối: "Làm thế này nhé!", cả lớp ngã rạp.
+那样|như thế kia, kiểu kia|🦩 👉|Con hồng hạc đứng một chân đằng kia, ai cũng bắt chước kiểu ấy.
+得(de)|trợ từ nối động từ với bổ ngữ (nói 得 hay)|🔗 🏃|Cái móc nối giữa việc và mức độ: chạy móc với nhanh.
+地(de)|trợ từ nối trạng ngữ với động từ (vui vẻ 地 hát)|🔗 😊|Cái cầu nhỏ nối kiểu cách với hành động: vui vẻ bước qua cầu rồi mới hát.
+着|đang (đặt sau động từ, chỉ trạng thái kéo dài)|🧍 ⏸️|Ai đó bấm nút tạm dừng: người đứng cứ đứng, cửa mở cứ mở. Cuối chữ là 目 (mắt).

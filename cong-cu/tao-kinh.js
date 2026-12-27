@@ -68,6 +68,8 @@ function phienAm(zh, sua, noi) {
     for (let i = 0; i + t.length <= han.length; i++) if (t.every((c, k) => han[i + k] === c) && (!s.lan || ++n === s.lan)) t.forEach((_, k) => { sy[i + k] = s.sy[k]; nguon[i + k] = 'chú'; });
     if (s.lan && n < s.lan) loi.push(`${noi}: ${s.tu} không có lần thứ ${s.lan}`);
   }
+  // Họ Tăng trong tên người: 曾子, 曾晳 đọc zēng, không phải céng (từng)
+  han.forEach((c, i) => { if (c === '曾' && nguon[i] === 'máy' && /[子晳]/.test(han[i + 1] || '')) { sy[i] = 'zēng'; } });
   // Biến điệu của 不 và 一, chỉ trong cùng một nhịp (không qua dấu câu)
   han.forEach((c, i) => {
     const lien = i + 1 < han.length && vt[i + 1] === vt[i] + 1, sau = lien ? thanhCua(sy[i + 1]) : 0;
@@ -104,8 +106,8 @@ for (const K of KINH) {
     if (K.ma === 'luan-ngu') { if (!goc.has(o[0])) throw new Error('Luận Ngữ thiếu ' + o[0]); o.splice(1, 0, goc.get(o[0])); }
     if (o.length < 3 || o.length > 4) throw new Error(`${K.ma} ${o[0]}: sai số cột`);
     const [so, zh, nghia, chu] = o, noi = K.ma + ' ' + so, { sua, cg } = docChuGiai(chu, zh, noi);
-    const sy = phienAm(zh, sua, noi), hv = []; let i = 0;
-    for (const c of zh) if (laHan(c)) { tatCa.add(c); const h = HV_KINH[c + sy[i]] || HV_KINH[c] || hanViet1(c, sy[i]); i++; if (!h) thieuHV.add(c + ' ' + sy[i - 1]); hv.push(h || '?'); }
+    const sy = phienAm(zh, sua, noi), hv = [], han = [...zh].filter(laHan); let i = 0;
+    for (const c of zh) if (laHan(c)) { tatCa.add(c); const h = c === '曾' && /[子晳]/.test(han[i + 1] || '') ? 'tăng' : HV_KINH[c + sy[i]] || HV_KINH[c] || hanViet1(c, sy[i]); i++; if (!h) thieuHV.add(c + ' ' + sy[i - 1]); hv.push(h || '?'); }
     let k = 0;
     const cau = chiaCau(zh).map(z => { const n = [...z].filter(laHan).length, r = [z, sy.slice(k, k + n).join(' '), hv.slice(k, k + n).join(' ')]; k += n; return r; });
     if (k !== sy.length || cau.map(x => x[0]).join('') !== zh) throw new Error(noi + ': chia câu lệch');

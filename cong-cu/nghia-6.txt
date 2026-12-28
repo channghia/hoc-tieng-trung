@@ -1,0 +1,1801 @@
+# Nghĩa từ HSK6. Tạo bởi loc-tu-dien.js; muốn sửa thì thêm vào nghia-sua.txt.
+岸|bờ
+案例|trường hợp thực tế, án lệ
+按摩|mát-xa
+暗示|ám chỉ
+昂贵|đắt đỏ
+白白|uổng công
+白领|dân văn phòng
+摆|bày; lắc
+摆放|bày, đặt
+百分点|điểm phần trăm
+百货|bách hóa
+摆脱|thoát khỏi
+败|thua, thất bại
+拜访|đến thăm
+拜年|chúc Tết
+版|phiên bản, trang báo
+版本|phiên bản
+伴随|đi kèm
+扮演|đóng vai
+榜样|tấm gương
+棒球|bóng chày
+保管|bảo quản, trông giữ
+保健|chăm sóc sức khỏe
+保暖|giữ ấm
+保修|bảo hành
+保障|bảo đảm
+爆|nổ
+爆发|bùng nổ
+报刊|báo chí
+暴力|bạo lực
+暴露|bộc lộ, phơi bày
+报社|tòa soạn báo
+爆炸|nổ
+悲观|bi quan
+悲剧|bi kịch
+悲伤|đau buồn
+北极|Bắc Cực
+北美洲|Bắc Mỹ
+被动|bị động
+被迫|bị ép
+背心|áo ba lỗ, áo gi-lê
+备用|dự phòng
+倍增|tăng gấp bội
+奔跑|chạy
+本能|bản năng
+本身|bản thân (sự vật)
+本土|bản địa
+逼|ép buộc
+比方|ví dụ, ví von
+比重|tỷ trọng
+闭|nhắm, đóng
+避|tránh
+必修|bắt buộc (môn học)
+编|biên soạn; đan; bịa
+编辑|biên tập
+编写|biên soạn
+遍地|khắp nơi
+便捷|nhanh gọn
+变质|biến chất, ôi thiu
+兵|lính
+病毒|vi-rút
+播|phát sóng; gieo
+播种|gieo hạt
+博览会|hội chợ triển lãm
+薄弱|yếu kém
+脖子|cổ
+不耐烦|mất kiên nhẫn
+不顾|bất chấp
+不料|không ngờ
+不适|khó chịu trong người
+不至于|không đến mức
+补|vá, bù, bổ sung
+捕|bắt
+补偿|bồi thường, bù đắp
+补课|học bù, dạy bù
+补贴|trợ cấp
+补习|học thêm
+布|vải
+不安|bất an
+不曾|chưa từng
+不成|không được
+不得|không được phép
+部队|bộ đội, đơn vị quân
+不禁|không kìm được
+不时|thỉnh thoảng
+部位|bộ phận, vị trí
+不许|không cho phép
+不宜|không nên
+不已|mãi không thôi
+布置|bố trí, sắp đặt
+不止|không chỉ; không ngừng
+步骤|bước, trình tự
+猜测|phỏng đoán
+财产|tài sản
+财富|của cải
+才华|tài hoa
+才能|tài năng
+财务|tài vụ, tài chính
+财物|tiền của
+材质|chất liệu
+踩|giẫm
+采购|thu mua
+彩虹|cầu vồng
+采集|thu thập, hái lượm
+采纳|tiếp thu (ý kiến)
+彩票|vé số
+参展|tham gia triển lãm
+残疾|khuyết tật
+仓库|nhà kho
+草原|thảo nguyên
+侧|bên cạnh; nghiêng
+策划|lên kế hoạch
+测量|đo đạc
+策略|sách lược
+层次|tầng bậc
+层面|phương diện, cấp độ
+叉|cái nĩa; dấu chéo
+差异|sự khác biệt
+插座|ổ cắm điện
+查询|tra cứu
+拆除|dỡ bỏ
+产出|sản xuất ra; sản lượng
+产地|nơi sản xuất
+肠|ruột
+长短|dài ngắn
+常规|thông lệ, thông thường
+常年|quanh năm
+长寿|sống lâu
+常温|nhiệt độ thường
+场次|suất diễn, trận
+场地|sân bãi
+场馆|nhà thi đấu
+场合|trường hợp, dịp
+厂家|nhà sản xuất
+场景|cảnh, bối cảnh
+场面|cảnh tượng
+厂商|nhà sản xuất, hãng
+畅通|thông suốt
+畅销|bán chạy
+抄|chép
+超越|vượt qua
+朝代|triều đại
+潮流|trào lưu
+潮湿|ẩm ướt
+嘲笑|chế giễu
+炒股|chơi chứng khoán
+吵架|cãi nhau
+撤回|thu hồi
+撤销|hủy bỏ
+沉重|nặng nề
+趁|nhân lúc
+撑|chống, gắng gượng; căng
+称号|danh hiệu
+称呼|xưng hô, gọi
+称作|gọi là
+成|phần mười (10%)
+乘2|nhân (phép tính)
+盛|múc, đựng
+承办|đứng ra tổ chức
+惩罚|trừng phạt
+成交|chốt giao dịch
+承诺|hứa, cam kết
+成千上万|hàng nghìn hàng vạn
+呈现|hiện ra
+成效|hiệu quả
+诚信|thành tín, giữ chữ tín
+成语|thành ngữ
+城镇|thành phố và thị trấn
+持久|lâu bền
+持有|nắm giữ
+尺|thước
+尺寸|kích thước
+冲动|bốc đồng
+冲击|xung kích, tác động mạnh
+充实|phong phú, đầy đặn
+冲突|xung đột
+崇拜|sùng bái
+重建|xây dựng lại
+冲|nhằm vào, hướng về
+抽奖|rút thăm trúng thưởng
+抽象|trừu tượng
+愁|lo rầu
+筹备|trù bị
+初步|bước đầu
+出场|ra sân, xuất hiện
+初等|sơ đẳng
+出境|xuất cảnh
+出力|góp sức
+出名|nổi tiếng
+出入|ra vào; sai lệch
+出示|xuất trình
+出游|đi chơi xa
+出于|xuất phát từ
+除|trừ, loại bỏ; chia
+除非|trừ phi
+储存|lưu trữ
+处罚|xử phạt
+储蓄|tiết kiệm (gửi tiền)
+处处|khắp nơi
+穿过|xuyên qua
+传承|kế thừa truyền lại
+传达|truyền đạt
+传染|lây nhiễm
+传染病|bệnh truyền nhiễm
+传授|truyền dạy
+传输|truyền tải
+传真|fax
+船只|tàu thuyền
+串|chuỗi, xâu, xiên
+窗口|cửa sổ; ô giao dịch
+闯|xông vào; bôn ba
+创办|sáng lập
+创建|tạo dựng
+创立|thành lập
+创意|ý tưởng sáng tạo
+垂直|vuông góc, thẳng đứng
+纯|thuần, tinh khiết
+瓷器|đồ sứ
+此刻|lúc này
+刺|đâm; gai
+次数|số lần
+匆匆|vội vã
+匆忙|vội vàng
+从未|chưa từng
+从业|hành nghề
+醋|giấm; ghen
+脆|giòn
+脆弱|mong manh
+村庄|thôn làng
+存储|lưu trữ
+寸|tấc
+挫折|trở ngại, thất bại
+搭|dựng, bắc; đi nhờ (xe)
+搭配|phối, kết hợp
+答复|trả lời
+打交道|giao thiệp
+打动|làm rung động
+打击|đả kích, giáng đòn
+打架|đánh nhau
+打卡|chấm công; check-in
+打雷|sấm
+打造|tạo dựng
+打仗|đánh trận
+大臣|đại thần
+大吃一惊|giật mình kinh ngạc
+大地|mặt đất bao la
+大都|phần lớn
+大方|hào phóng; tự nhiên
+大幅|mức lớn, đáng kể
+大伙儿|mọi người
+大使|đại sứ
+大师|bậc thầy
+大洋洲|châu Đại Dương
+大致|đại khái
+呆|ngây ra, đờ
+待|đối đãi; chờ
+代价|cái giá phải trả
+贷款|vay tiền; khoản vay
+代理|đại lý, thay mặt
+带领|dẫn dắt
+单纯|đơn thuần, ngây thơ
+单调|đơn điệu
+耽误|làm lỡ
+担忧|lo lắng
+蛋白质|chất đạm, protein
+诞生|ra đời
+当场|ngay tại chỗ
+当初|lúc đầu
+当代|đương đại
+当今|thời nay
+当面|trước mặt
+当下|hiện tại; ngay lúc đó
+当选|đắc cử
+档案|hồ sơ
+当天|ngay hôm đó
+岛|đảo
+倒闭|phá sản
+倒车|lùi xe
+导师|giáo viên hướng dẫn
+道德|đạo đức
+倒是|lại là, thì lại
+得了|thôi, được rồi
+得以|có thể, nhờ đó mà
+得知|biết được
+灯笼|đèn lồng
+等级|cấp bậc
+滴|giọt; nhỏ giọt
+低碳|ít các-bon
+抵达|đến nơi
+抵抗|chống cự
+地道|chuẩn gốc, chính hiệu
+地方|địa phương
+地形|địa hình
+地域|vùng miền
+地质|địa chất
+点击|nhấp chuột
+典礼|buổi lễ
+点燃|châm lửa
+典型|điển hình
+电饭锅|nồi cơm điện
+电力|điện lực
+店铺|cửa tiệm
+电源|nguồn điện
+吊|treo, cẩu
+调动|điều động
+钓鱼|câu cá
+跌|ngã; sụt giá
+顶|đỉnh; đội; cái (mũ)
+订单|đơn đặt hàng
+订婚|đính hôn
+定价|định giá
+定时|định giờ, hẹn giờ
+定位|định vị
+定义|định nghĩa
+定制|đặt làm riêng
+栋|tòa (nhà)
+动机|động cơ (lý do)
+动力|động lực
+动漫|hoạt hình truyện tranh
+动态|động thái, diễn biến
+动听|êm tai
+逗|trêu, chọc; buồn cười
+斗争|đấu tranh
+都市|đô thị
+毒|độc; chất độc
+渡|qua (sông), vượt
+端|bưng
+短缺|thiếu hụt
+对称|đối xứng
+对接|kết nối, ghép nối
+对抗|đối kháng
+对立|đối lập
+对应|tương ứng
+蹲|ngồi xổm
+顿时|lập tức
+多才多艺|đa tài đa nghệ
+多亏|may nhờ
+多媒体|đa phương tiện
+多余|thừa
+多元|đa nguyên, đa dạng
+夺|giành, đoạt
+夺取|đoạt lấy
+躲避|né tránh
+恶心|buồn nôn; ghê tởm
+恶劣|tồi tệ, khắc nghiệt
+儿科|khoa nhi
+耳环|hoa tai
+二氧化碳|khí CO₂
+发病|phát bệnh
+发愁|lo rầu
+发电|phát điện
+发动|phát động; nổ máy
+发放|cấp phát
+发光|phát sáng
+发票|hóa đơn
+发行|phát hành
+发炎|viêm
+发育|phát dục, lớn lên
+法定|theo luật định
+法官|thẩm phán
+法规|pháp quy
+番|phen, hồi
+繁忙|bận rộn
+凡是|hễ là, mọi
+繁殖|sinh sôi
+反馈|phản hồi
+反思|tự nhìn lại
+犯|phạm
+方方面面|mọi mặt
+方位|phương vị
+方言|phương ngữ, tiếng địa phương
+妨碍|cản trở
+房价|giá nhà
+防治|phòng và chữa
+访谈|phỏng vấn, trò chuyện
+放大|phóng to
+放飞|thả bay
+飞速|nhanh như bay
+肥|béo, mỡ; rộng (áo)
+肥胖|béo phì
+肥沃|màu mỡ
+肺|phổi
+肺炎|viêm phổi
+分工|phân công
+分级|phân cấp
+分期|trả góp, chia kỳ
+分散|phân tán
+氛围|bầu không khí
+粉|bột, phấn; hồng
+愤怒|phẫn nộ
+封闭|khép kín, phong tỏa
+风光|phong cảnh
+风力|sức gió
+丰收|được mùa
+风雨|mưa gió
+奉献|dâng hiến
+夫人|phu nhân
+服|phục; uống (thuốc)
+浮|nổi
+服从|phục tùng
+幅度|biên độ, mức
+符号|ký hiệu
+福利|phúc lợi
+服用|uống (thuốc)
+辅导|phụ đạo
+辅助|hỗ trợ
+副2|phó, phụ
+覆盖|bao phủ
+附件|tệp đính kèm
+负面|tiêu cực
+富裕|giàu có
+赋予|trao cho
+该2|(cái) này, nói trên
+改编|chuyển thể, cải biên
+改造|cải tạo
+概率|xác suất
+肝|gan
+干脆|dứt khoát; thà… luôn
+尴尬|ngượng ngùng, khó xử
+干旱|hạn hán
+干扰|gây nhiễu, quấy rầy
+干燥|khô ráo
+感激|biết ơn
+赶忙|vội vàng
+感染|lây nhiễm; truyền cảm
+感想|cảm nghĩ
+钢笔|bút máy
+港口|cảng
+岗位|vị trí công tác
+高层|cao tầng; cấp cao
+高超|cao siêu
+高等|bậc cao
+高端|cao cấp
+高峰|đỉnh cao; cao điểm
+高尚|cao thượng
+高手|cao thủ
+高新技术|công nghệ mới, công nghệ cao
+高原|cao nguyên
+稿件|bài viết gửi đăng
+稿子|bản thảo
+割|cắt, gặt
+歌唱|ca hát
+隔壁|bên cạnh, sát vách
+革命|cách mạng
+个体|cá thể
+给予|cho, dành cho
+跟前|trước mặt, bên cạnh
+跟随|đi theo
+跟踪|theo dõi, bám theo
+公|công, chung; đực
+宫|cung điện
+公安|công an
+工地|công trường
+工夫|thời gian; công sức
+公告|thông cáo
+供给|cung cấp
+攻击|tấn công
+公开|công khai
+公民|công dân
+公认|công nhận rộng rãi
+功效|công hiệu
+工序|công đoạn
+公益|công ích
+供应|cung ứng
+公元|Công nguyên
+公正|công bằng, chính trực
+公众|công chúng
+公主|công chúa
+巩固|củng cố
+共计|tổng cộng
+沟|mương, rãnh
+构造|cấu tạo
+孤独|cô đơn
+姑姑|cô (em gái, chị gái của bố)
+古典|cổ điển
+古迹|di tích cổ
+股票|cổ phiếu
+古人|người xưa
+股市|thị trường chứng khoán
+骨头|xương
+鼓舞|cổ vũ
+顾|lo đến, ngoái nhìn
+固体|chất rắn
+顾问|cố vấn
+故障|hỏng hóc, sự cố
+拐|rẽ; bắt cóc
+拐弯|rẽ, ngoặt
+官|quan
+关爱|quan tâm yêu thương
+官方|chính thức, phía chính quyền
+观光|tham quan
+关怀|quan tâm
+关联|liên quan
+观赏|ngắm, thưởng lãm
+官员|quan chức
+管道|đường ống; kênh
+罐|lon, hũ
+广阔|rộng lớn
+归|về, thuộc về
+规范|quy phạm, chuẩn mực
+规划|quy hoạch
+归还|trả lại
+规矩|phép tắc
+轨道|quỹ đạo; đường ray
+跪|quỳ
+贵重|quý giá
+棍|gậy
+国宝|quốc bảo
+国产|sản xuất trong nước
+国歌|quốc ca
+国旗|quốc kỳ
+国情|tình hình đất nước
+国王|quốc vương
+过渡|quá độ, chuyển tiếp
+过后|sau đó
+过时|lỗi thời
+海内外|trong và ngoài nước
+海岸|bờ biển
+海拔|độ cao so với mực nước biển
+海面|mặt biển
+海域|vùng biển
+害|hại; tai họa
+寒冬|mùa đông giá rét
+含义|hàm nghĩa
+罕见|hiếm thấy
+旱灾|nạn hạn hán
+航空|hàng không
+毫不|không hề
+毫无|không chút nào
+毫米|mi-li-mét
+毫升|mi-li-lít
+好不|thật là, rất
+好感|thiện cảm
+好容易|mãi mới, khó khăn lắm mới
+好客|hiếu khách
+好学|ham học
+号召|kêu gọi
+合并|sáp nhập
+合成|hợp thành, tổng hợp
+和平|hòa bình
+和谐|hài hòa
+核心|cốt lõi
+嘿|này, hê
+黑暗|đen tối
+痕迹|dấu vết
+狠|tàn nhẫn, mạnh tay
+恨|hận, ghét
+横|ngang
+衡量|cân nhắc, đo lường
+宏大|to lớn, hoành tráng
+洪水|lũ lụt
+后代|đời sau
+后期|giai đoạn sau
+后人|người đời sau
+后退|lùi lại
+后者|cái sau, người sau
+忽略|bỏ qua, lơ là
+壶|ấm, bình
+胡子|râu
+户|hộ (gia đình)
+互助|giúp đỡ nhau
+花朵|bông hoa
+花生|lạc, đậu phộng
+滑冰|trượt băng
+滑行|trượt đi
+滑雪|trượt tuyết
+划|vạch; phân chia
+划分|phân chia
+化石|hóa thạch
+话筒|micro; ống nói
+化妆|trang điểm
+怀|lòng; mang (thai), ôm
+怀念|hoài niệm, nhớ
+怀孕|mang thai
+欢乐|vui sướng
+环|vòng; khâu
+还原|khôi phục nguyên trạng
+患|mắc (bệnh)
+幻想|ảo tưởng, mơ mộng
+患者|bệnh nhân
+黄|vàng (màu)
+皇帝|hoàng đế
+灰尘|bụi
+灰心|nản lòng
+回报|báo đáp; đền đáp
+回顾|nhìn lại
+回头|ngoảnh lại; lát nữa
+汇|gửi (tiền); hội tụ
+汇报|báo cáo (cấp trên)
+绘画|hội họa
+会见|hội kiến
+汇款|chuyển tiền
+婚姻|hôn nhân
+混|trộn; sống lay lắt
+混合|trộn lẫn
+混乱|hỗn loạn
+活力|sức sống
+活跃|sôi nổi
+火柴|diêm
+火灾|hỏa hoạn
+货币|tiền tệ
+货车|xe tải
+击败|đánh bại
+基地|căn cứ, cơ sở
+机动车|xe cơ giới
+饥饿|đói
+激发|khơi dậy
+基金|quỹ
+激励|khích lệ
+激情|nhiệt huyết, đam mê
+机械|máy móc, cơ khí
+基因|gen
+机遇|cơ hội, thời cơ
+机制|cơ chế
+即便|cho dù
+极端|cực đoan
+急救|sơ cứu, cấp cứu
+急切|nôn nóng
+集团|tập đoàn
+极为|cực kỳ
+吉祥|cát tường, may mắn
+继承|kế thừa, thừa kế
+季军|hạng ba
+纪律|kỷ luật
+寂寞|cô quạnh
+技巧|kỹ xảo
+技艺|tài nghệ
+夹|kẹp, gắp
+加倍|gấp đôi
+家常|chuyện thường ngày trong nhà
+家家户户|mọi nhà
+加剧|trầm trọng thêm
+家居|nhà ở, nội thất
+家属|người nhà
+加以|tiến hành (xử lý); thêm vào đó
+家园|quê nhà, tổ ấm
+加重|nặng thêm
+假设|giả thiết
+嫁|lấy chồng
+尖|nhọn; thính
+肩膀|vai
+监测|giám sát đo đạc
+坚定|kiên định
+监督|giám sát
+坚固|kiên cố
+坚决|kiên quyết
+艰难|gian nan
+艰辛|gian truân
+坚硬|cứng rắn
+兼职|làm thêm, kiêm chức
+检测|kiểm định
+简化|đơn giản hóa
+简介|giới thiệu tóm tắt
+减弱|yếu đi
+减压|giảm áp lực
+检验|kiểm nghiệm
+剑|kiếm
+箭|mũi tên
+鉴定|giám định
+间隔|khoảng cách giữa
+间接|gián tiếp
+健全|lành mạnh, hoàn thiện
+建筑物|tòa nhà, công trình
+将军|tướng quân
+讲解|giảng giải
+奖牌|huy chương
+奖品|giải thưởng, phần thưởng
+酱|tương, xốt
+酱油|xì dầu
+胶带|băng dính
+焦点|tiêu điểm
+交际|giao tiếp xã hội
+焦虑|lo âu
+胶水|keo dán
+交谈|trò chuyện
+郊外|ngoại ô
+角落|góc
+脚印|dấu chân
+较为|tương đối
+教训|bài học; dạy bảo, mắng
+结|ra (quả), kết
+结果|kết trái; kết quả
+接连|liên tiếp
+结实|chắc, bền
+街头|đầu phố
+杰出|kiệt xuất
+节能|tiết kiệm năng lượng
+结尾|phần kết
+截至|tính đến (thời điểm)
+截止|hết hạn, kết thúc
+节奏|nhịp điệu
+解|cởi, gỡ; giải
+解答|giải đáp
+解读|giải mã, diễn giải
+解放|giải phóng
+解说|thuyết minh
+借鉴|học hỏi, tham khảo
+戒指|nhẫn
+借助|nhờ vào
+金额|số tiền
+金牌|huy chương vàng
+金钱|tiền bạc
+金融|tài chính
+金属|kim loại
+金子|vàng
+尽|hết, dốc hết
+进而|tiến tới, rồi sau đó
+进度|tiến độ
+进化|tiến hóa
+近来|gần đây
+近视|cận thị
+进展|tiến triển
+精美|tinh xảo đẹp đẽ
+精确|chính xác
+惊人|đáng kinh ngạc
+经商|buôn bán
+精通|tinh thông
+精心|dày công
+惊讶|kinh ngạc
+精致|tinh tế
+精准|chuẩn xác
+井|giếng
+警告|cảnh cáo
+景观|cảnh quan
+景象|cảnh tượng
+颈椎|đốt sống cổ
+净|sạch; toàn là
+竞赛|cuộc thi đua
+镜头|ống kính; cảnh quay
+纠纷|tranh chấp
+纠正|uốn nắn, sửa sai
+酒精|cồn
+酒水|đồ uống, rượu nước
+就读|theo học
+舅舅|cậu (anh em trai của mẹ)
+救命|cứu mạng
+就算|cho dù
+救援|cứu viện
+救灾|cứu trợ thiên tai
+救助|cứu giúp
+局1|ván, hiệp
+局2|cục (cơ quan)
+菊花|hoa cúc
+局面|cục diện
+局限|giới hạn, hạn chế
+举动|cử động, hành động
+剧本|kịch bản
+聚集|tụ tập
+俱乐部|câu lạc bộ
+剧烈|dữ dội
+捐款|quyên tiền
+捐赠|quyên tặng
+卷(juǎn)|cuộn, xắn
+卷(juàn)|quyển; bài thi
+决策|quyết sách
+绝望|tuyệt vọng
+军队|quân đội
+军人|quân nhân
+均匀|đều đặn
+卡片|tấm thẻ, thiệp
+开创|mở ra, khai sáng
+开关|công tắc
+开启|mở ra, khởi động
+开设|mở (lớp, tiệm)
+开头|phần mở đầu
+砍|chặt, chém
+看不起|coi thường
+看待|nhìn nhận
+看得起|coi trọng
+看好|đánh giá có triển vọng
+看似|trông có vẻ
+看中|ưng ý
+看重|coi trọng
+康复|bình phục
+考察|khảo sát
+考古|khảo cổ
+考核|sát hạch
+考验|thử thách
+科|khoa, môn
+科幻|khoa học viễn tưởng
+科目|môn, hạng mục
+科普|phổ biến khoa học
+可口|ngon miệng
+可怜|đáng thương
+渴望|khao khát
+可行|khả thi
+客车|xe khách
+课题|đề tài
+肯|chịu, bằng lòng
+恐惧|sợ hãi
+空地|bãi đất trống
+空闲|rảnh rỗi
+口感|cảm giác khi ăn
+口号|khẩu hiệu
+口腔|khoang miệng
+口头|bằng miệng
+扣|cài, khấu trừ; cái cúc
+枯燥|khô khan
+酷|ngầu
+夸|khen; nói quá
+夸奖|khen
+夸张|phóng đại
+会计|kế toán
+快捷|nhanh gọn
+款|khoản tiền; kiểu, mẫu
+款式|kiểu dáng
+亏损|thua lỗ
+困扰|làm phiền muộn
+扩展|mở rộng
+落|bỏ sót, để quên
+辣椒|ớt
+啦|rồi, nhé (trợ từ)
+来临|đến gần
+来往|qua lại
+赖|ỳ ra, đổ lỗi; tồi
+拦|chặn lại
+栏|lan can; chuyên mục
+兰花|hoa lan
+烂|nát, thối; tệ
+狼|sói
+朗读|đọc to
+牢|chắc; nhà tù
+劳动力|sức lao động
+老实|thật thà
+老鼠|chuột
+老太太|bà cụ
+乐于|sẵn lòng, vui vẻ làm
+雷|sấm; mìn
+类别|loại, hạng
+理|lý lẽ; để ý; sắp xếp
+理财|quản lý tiền bạc
+理科|khối tự nhiên
+理念|triết lý, quan niệm
+理性|lý tính
+立|đứng; lập
+粒|hạt, viên
+立场|lập trường
+力度|mức độ mạnh
+历经|trải qua
+历年|các năm qua
+例外|ngoại lệ
+利息|tiền lãi
+联合国|Liên Hợp Quốc
+联网|kết nối mạng
+联想|liên tưởng
+链接|liên kết, đường dẫn
+两岸|hai bờ
+两极|hai cực
+晾|phơi, hong
+料1|nguyên liệu
+料2|đoán, liệu
+淋|dầm, xối| 露1=lộ, để lộ
+凌晨|rạng sáng
+流程|quy trình
+流动|lưu động, chảy
+浏览器|trình duyệt
+流量|lưu lượng, dữ liệu mạng
+流入|chảy vào
+流通|lưu thông
+楼道|hành lang tòa nhà
+露|lộ ra (khẩu ngữ, đọc lòu)
+漏洞|lỗ hổng
+露1|lộ ra (khẩu ngữ, đọc lòu)
+路程|quãng đường
+路况|tình trạng đường
+路面|mặt đường
+录像|quay video; băng ghi hình
+录用|tuyển dụng
+录制|thu, ghi hình
+旅程|chuyến đi
+旅途|trên đường đi
+履行|thực hiện (nghĩa vụ)
+率|tỷ lệ (hậu tố)
+绿化|phủ xanh, trồng cây
+轮|bánh xe; lượt
+轮船|tàu thủy
+轮流|luân phiên
+轮椅|xe lăn
+轮子|bánh xe
+论坛|diễn đàn
+落地|hạ cánh; chạm đất
+落后|lạc hậu, tụt lại
+马虎|qua loa
+码头|bến tàu
+蚂蚁|kiến
+嘛|mà (nhấn ý hiển nhiên)
+埋|chôn, vùi
+迈|bước, cất bước
+麦克风|micro
+漫长|dài đằng đẵng
+漫画|truyện tranh
+盲人|người mù
+冒|bốc, nhô; liều
+冒险|mạo hiểm
+贸易|mậu dịch
+煤|than đá
+梅花|hoa mai
+眉毛|lông mày
+美观|đẹp mắt
+弥补|bù đắp
+迷人|quyến rũ
+密|dày, kín; mật
+密度|mật độ
+蜜蜂|ong mật
+密集|dày đặc
+棉|bông
+免|miễn
+勉强|miễn cưỡng, gượng ép
+免税|miễn thuế
+免疫|miễn dịch
+面部|phần mặt
+面粉|bột mì
+面子|thể diện
+描绘|vẽ nên, khắc họa
+描写|miêu tả
+妙|tuyệt diệu
+灭|tắt, diệt
+民歌|dân ca
+民间|dân gian
+民俗|phong tục dân gian
+民宿|homestay
+民众|dân chúng
+民主|dân chủ
+名额|chỉ tiêu, suất
+明亮|sáng sủa
+明明|rõ ràng là
+名气|danh tiếng
+名胜|danh thắng
+命令|mệnh lệnh
+命名|đặt tên
+模仿|bắt chước
+模拟|mô phỏng
+模特儿|người mẫu
+摩托车|xe máy
+模型|mô hình
+默默|lặng lẽ
+模样|dáng vẻ
+母|mẹ; cái (giống cái)
+母语|tiếng mẹ đẻ
+木材|gỗ
+目录|mục lục
+奶粉|sữa bột
+难点|điểm khó
+南极洲|châu Nam Cực
+南美洲|Nam Mỹ
+难免|khó tránh khỏi
+脑袋|cái đầu
+脑子|đầu óc
+内涵|nội hàm, chiều sâu
+内科|nội khoa
+内外|trong ngoài
+内衣|đồ lót
+能量|năng lượng
+能源|nguồn năng lượng
+泥|bùn
+年度|năm (tài chính, học)
+年终|cuối năm
+念书|đi học, đọc sách
+扭|vặn, xoay; trẹo
+农产品|nông sản
+浓厚|nồng đậm
+农田|ruộng đồng
+暖|ấm
+暖气|hệ thống sưởi
+偶像|thần tượng
+排除|loại trừ
+排放|thải ra
+排练|tập dượt
+排名|xếp hạng
+盘|đĩa, mâm; ván (cờ)
+盼望|mong ngóng
+庞大|khổng lồ
+抛|ném, bỏ lại
+泡|bọt, bong bóng; ngâm, pha
+赔偿|bồi thường
+陪同|đi cùng
+培育|nuôi dưỡng, vun trồng
+配备|trang bị
+佩服|khâm phục
+配套|đồng bộ, kèm theo
+喷|phun
+捧|bưng hai tay; tâng bốc
+碰撞|va chạm
+披|khoác
+皮|da, vỏ; nghịch
+疲劳|mệt mỏi
+片刻|chốc lát
+片面|phiến diện
+骗子|kẻ lừa đảo
+飘|bay phất phơ
+漂|trôi nổi
+频道|kênh
+频繁|thường xuyên, dồn dập
+贫困|nghèo khó
+频率|tần suất
+品尝|nếm, thưởng thức
+平等|bình đẳng
+平凡|bình thường, giản dị
+平方|bình phương; mét vuông
+平方米|mét vuông
+评估|đánh giá, thẩm định
+评论|bình luận
+评选|bình chọn
+坡|dốc
+泼|hắt, tạt
+破产|phá sản
+迫切|cấp bách
+扑|nhào, vồ
+铺|trải, lát
+扑灭|dập tắt
+朴素|mộc mạc
+欺骗|lừa dối
+期望|kỳ vọng
+期限|thời hạn
+其间|trong khoảng đó
+齐全|đầy đủ
+棋子|quân cờ
+起初|lúc đầu
+起点|điểm xuất phát
+启动|khởi động
+启发|gợi mở
+启示|bài học, gợi ý
+启事|thông báo (tìm người, tuyển người)
+起源|khởi nguồn
+气氛|bầu không khí
+气体|chất khí
+气味|mùi
+气质|khí chất
+恰当|thích hợp
+恰好|vừa đúng
+恰恰|chính, vừa đúng
+牵|dắt, kéo
+千家万户|muôn nhà
+谦虚|khiêm tốn
+前景|triển vọng
+潜力|tiềm năng
+前期|giai đoạn đầu
+前提|tiền đề
+前者|cái trước, người trước
+枪|súng, giáo
+墙壁|bức tường
+强化|tăng cường
+强壮|cường tráng
+强迫|cưỡng ép
+瞧|nhìn, xem
+桥梁|cầu
+巧妙|khéo léo
+切实|thiết thực
+亲密|thân mật
+亲属|thân nhân
+勤劳|cần cù
+清|trong; làm sạch, thanh toán
+清晨|sáng sớm
+青春|thanh xuân
+青春期|tuổi dậy thì
+清淡|thanh đạm
+清洁|sạch sẽ, làm sạch
+清理|dọn sạch
+清扫|quét dọn
+倾听|lắng nghe
+清洗|rửa sạch
+清晰|rõ ràng
+倾向|khuynh hướng
+清醒|tỉnh táo
+情节|tình tiết
+晴朗|trời quang nắng
+情形|tình hình
+求|cầu xin, tìm
+求婚|cầu hôn
+求救|kêu cứu
+求职|xin việc
+求助|nhờ giúp đỡ
+区分|phân biệt
+渠道|kênh, con đường
+曲|bài hát, khúc
+娶|lấy vợ
+取代|thay thế
+趣味|thú vị, sự hứng thú
+圈|vòng, giới
+全程|toàn bộ hành trình
+权力|quyền lực
+券|phiếu, vé
+缺陷|khiếm khuyết
+确立|xác lập
+群众|quần chúng
+燃料|nhiên liệu
+染|nhuộm; nhiễm
+热点|điểm nóng
+热度|độ nóng, độ hot
+热门|được ưa chuộng, hot
+热水器|bình nóng lạnh
+热线|đường dây nóng
+热议|bàn tán sôi nổi
+人工智能|trí tuệ nhân tạo
+人家|người ta
+人均|bình quân đầu người
+人山人海|biển người
+人士|nhân sĩ, giới
+人事|nhân sự
+人为|do con người gây ra
+人行道|vỉa hè
+忍受|chịu đựng
+认错|nhận lỗi
+认定|nhận định
+认可|công nhận, chấp nhận
+认同|đồng tình
+认知|nhận thức
+仍旧|vẫn như cũ
+日后|sau này
+日前|mấy hôm trước
+日夜|ngày đêm
+日益|ngày càng
+融合|dung hợp, hòa quyện
+融化|tan chảy
+容量|dung lượng
+融入|hòa nhập
+荣誉|vinh dự
+柔软|mềm mại
+入境|nhập cảnh
+入门|nhập môn
+入选|trúng tuyển, được chọn
+弱点|điểm yếu
+撒|rắc, vãi
+塞|nhét, tắc; cái nút
+赛事|giải đấu
+散(sǎn)|rời, lỏng
+散文|tản văn
+散(sàn)|tan, giải tán
+散发|tỏa ra; phân phát
+嗓子|cổ họng, giọng
+丧失|mất, đánh mất
+扫描|quét (scan)
+杀|giết
+刹车|phanh
+鲨鱼|cá mập
+筛选|sàng lọc
+山顶|đỉnh núi
+山峰|ngọn núi
+山坡|sườn núi
+闪|lóe; né
+闪电|tia chớp
+扇|cánh (cửa)
+商标|nhãn hiệu
+伤口|vết thương
+伤亡|thương vong
+伤员|người bị thương
+上当|mắc lừa
+上级|cấp trên
+上进|cầu tiến
+上市|lên sàn; ra thị trường
+上述|nói trên
+上台|lên sân khấu; nắm quyền
+上旬|thượng tuần (10 ngày đầu tháng)
+少儿|thiếu nhi
+舌头|lưỡi
+社|xã, hội, hãng
+射|bắn
+涉及|liên quan đến
+射击|bắn súng
+摄像|quay phim
+设想|hình dung, dự kiến
+摄像头|camera
+身心|thể xác và tinh thần
+深夜|đêm khuya
+神|thần; tinh thần; thần kỳ
+神经|thần kinh
+神奇|thần kỳ
+审美|thẩm mỹ
+升2|lít
+生成|tạo thành, tạo ra
+声调|thanh điệu
+生命力|sức sống
+生态|sinh thái
+升学|học lên cấp trên
+剩余|còn thừa
+诗词|thơ từ
+湿度|độ ẩm
+师父|sư phụ
+诗歌|thơ ca
+狮子|sư tử
+识|biết, nhận ra
+拾|nhặt
+识别|nhận dạng
+时光|thời gian
+实话|lời nói thật
+实惠|thiết thực, giá hời
+时机|thời cơ
+时尚|thời trang; hợp mốt
+实时|thời gian thực
+时速|tốc độ mỗi giờ
+石油|dầu mỏ
+食欲|thèm ăn
+实质|thực chất
+十足|mười phần, đầy
+使劲|ra sức
+士兵|binh sĩ
+适度|vừa phải
+示范|làm mẫu
+释放|phóng thích, giải phóng
+事后|sau khi xong việc
+视觉|thị giác
+势力|thế lực
+视力|thị lực
+试图|thử, tìm cách
+事务|công việc, sự vụ
+事项|hạng mục, điều (cần chú ý)
+适宜|thích hợp
+收藏|sưu tầm; lưu
+收购|thu mua
+收取|thu (phí)
+收益|lợi ích thu được
+手臂|cánh tay
+手法|thủ pháp
+手势|cử chỉ tay
+首要|quan trọng hàng đầu
+寿命|tuổi thọ
+受灾|bị thiên tai
+输出|xuất ra
+书画|thư họa
+书籍|sách vở
+书面|bằng văn bản
+输送|vận chuyển, chuyển tải
+书写|viết
+属|thuộc về
+薯片|khoai tây chiên lát
+竖|dựng đứng; dọc
+树立|dựng nên, nêu cao
+数目|con số
+数字化|số hóa
+衰老|già yếu
+率领|dẫn đầu, chỉ huy
+率先|đi đầu
+水稻|lúa nước
+水库|hồ chứa nước
+水流|dòng nước
+水面|mặt nước
+水泥|xi măng
+瞬间|khoảnh khắc
+思路|mạch suy nghĩ
+思念|nhớ nhung
+死亡|tử vong
+松|lỏng; nới, thả
+艘|chiếc (tàu thuyền)
+搜集|sưu tập, thu thập
+塑造|tạo nên, nhào nặn
+素质|tố chất
+算了|thôi bỏ đi
+算是|coi như là
+虽|tuy
+岁数|tuổi
+岁月|năm tháng
+损坏|làm hỏng
+损伤|tổn thương
+所2|(điều) mà (trợ từ)
+踏实|vững vàng, yên tâm
+塔|tháp
+台风|bão
+台球|bi-a
+太空|vũ trụ
+太阳能|năng lượng mặt trời
+谈论|bàn luận
+谈判|đàm phán
+弹性|tính đàn hồi, linh hoạt
+探索|tìm tòi, khám phá
+探讨|nghiên cứu thảo luận
+汤圆|bánh trôi
+糖果|kẹo
+烫|nóng bỏng; là, uốn (tóc)
+掏|móc, moi
+逃|chạy trốn
+逃跑|chạy trốn
+淘气|nghịch ngợm
+淘汰|đào thải, loại
+套餐|suất ăn combo; gói
+特|đặc biệt, rất
+特长|sở trường
+特地|đặc biệt vì việc này, cất công
+特定|nhất định, cụ thể
+特性|đặc tính
+特意|cố ý, cất công
+题材|đề tài
+提取|rút ra, chiết xuất
+提示|gợi ý, nhắc
+体操|thể dục dụng cụ
+体积|thể tích
+体系|hệ thống
+添|thêm
+天才|thiên tài
+添加|thêm vào
+天然|thiên nhiên, tự nhiên
+天然气|khí tự nhiên
+天文|thiên văn
+天下|thiên hạ
+天真|ngây thơ
+田|ruộng
+田径|điền kinh
+调节|điều tiết
+跳水|nhảy cầu
+贴近|gần sát
+听话|vâng lời
+听觉|thính giác
+听取|lắng nghe (ý kiến)
+通道|lối đi
+通风|thông gió
+通话|gọi điện nói chuyện
+通信|liên lạc, viễn thông
+通讯|thông tin liên lạc; bản tin
+通用|dùng chung, thông dụng
+铜|đồng (kim loại)
+同伴|bạn đồng hành
+同行|đi cùng nhau; người cùng nghề (đọc tóngháng)
+童话|truyện cổ tích
+同类|cùng loại
+铜牌|huy chương đồng
+痛快|vui sướng; thẳng thắn
+偷|ăn trộm; lén
+偷偷|lén lút
+头脑|đầu óc
+投票|bỏ phiếu
+投诉|khiếu nại
+投资|đầu tư
+透|thấu, xuyên qua; hết mức
+透过|xuyên qua, thông qua
+透露|tiết lộ
+透明|trong suốt, minh bạch
+突发|xảy ra đột ngột
+突破|đột phá
+图案|hoa văn
+图表|biểu đồ
+徒弟|đồ đệ
+途径|con đường, cách
+图像|hình ảnh
+吐(tǔ)|nhổ, nhả
+土壤|đất trồng
+吐(tù)|nôn
+团结|đoàn kết
+团体|đoàn thể
+团圆|đoàn viên, sum họp
+推测|suy đoán
+推销|chào hàng
+推行|thi hành rộng rãi
+退税|hoàn thuế
+吞|nuốt
+拖|kéo lê; trì hoãn
+拖延|trì hoãn
+托运|ký gửi hành lý
+挖|đào
+哇|oa, òa
+娃娃|em bé; búp bê
+歪|lệch, nghiêng
+外表|bề ngoài
+外交|ngoại giao
+外界|bên ngoài
+外科|ngoại khoa
+外来|từ bên ngoài đến
+外甥|cháu trai (con của chị em gái)
+弯曲|cong
+顽强|ngoan cường
+万物|vạn vật
+王子|hoàng tử
+网|lưới; mạng
+往后|về sau
+往来|qua lại
+往年|những năm trước
+望|nhìn xa, mong
+危机|khủng hoảng
+微小|nhỏ bé
+违规|vi phạm quy định
+维护|giữ gìn, bảo vệ
+为难|khó xử; làm khó
+围棋|cờ vây
+为期|trong thời hạn
+维生素|vitamin
+为止|cho đến
+委屈|tủi thân, ấm ức
+委托|ủy thác
+未|chưa
+未必|chưa chắc
+未成年人|người vị thành niên
+为此|vì việc này
+为何|vì sao
+味觉|vị giác
+胃口|khẩu vị, sự ngon miệng
+温和|ôn hòa
+温柔|dịu dàng
+文档|tài liệu, văn bản
+文具|văn phòng phẩm
+文科|khối xã hội
+文明|văn minh
+闻名|nổi tiếng
+文物|hiện vật cổ
+文献|văn hiến, tài liệu
+文艺|văn nghệ
+乌龟|rùa
+污水|nước thải
+无所谓|không quan trọng, sao cũng được
+无疑|chắc chắn
+武器|vũ khí
+误|lỡ, làm chậm trễ
+误解|hiểu sai
+物体|vật thể
+吸取|hấp thu, rút lấy
+媳妇|con dâu; vợ
+习俗|tập tục
+喜剧|hài kịch
+喜事|việc vui
+洗漱|rửa mặt đánh răng
+细胞|tế bào
+细菌|vi khuẩn
+系列|chuỗi, loạt
+戏曲|hí khúc (kịch hát truyền thống)
+细致|tỉ mỉ
+吓|dọa, làm sợ
+下功夫|bỏ công sức
+下单|đặt hàng
+夏令营|trại hè
+下线|thoát mạng; xuất xưởng
+下旬|hạ tuần (10 ngày cuối tháng)
+鲜明|rõ nét, tươi sáng
+先前|trước đây
+鲜艳|tươi thắm
+嫌|chê, ghét
+显|lộ rõ, tỏ ra
+险|nguy hiểm; suýt
+显著|rõ rệt
+限|hạn chế
+线|sợi, dây, đường
+现存|hiện còn
+限度|hạn độ
+现货|hàng có sẵn
+陷入|rơi vào
+线索|manh mối
+限于|giới hạn ở
+相差|chênh nhau
+香肠|xúc xích, lạp xưởng
+相传|tương truyền
+相等|bằng nhau
+相连|nối liền nhau
+香水|nước hoa
+相应|tương ứng
+项链|dây chuyền
+象棋|cờ tướng
+相声|tấu hài
+向往|hướng về, mơ ước
+消除|xóa bỏ
+消毒|khử trùng
+消防|phòng cháy chữa cháy
+消耗|tiêu hao
+消灭|tiêu diệt
+小麦|lúa mì
+小气|keo kiệt
+小偷儿|kẻ trộm
+笑容|nụ cười
+效应|hiệu ứng
+歇|nghỉ
+携带|mang theo
+协会|hiệp hội
+协调|phối hợp; hài hòa
+协助|hỗ trợ
+心爱|yêu quý
+心底|đáy lòng
+新款|mẫu mới
+心灵|tâm hồn
+新媒体|truyền thông mới
+心目|trong lòng, trong mắt
+新能源|năng lượng mới
+薪水|tiền lương
+心疼|xót, thương
+新兴|mới nổi
+新颖|mới lạ
+心愿|tâm nguyện
+心脏|tim
+信赖|tin cậy
+信念|niềm tin
+兴起|nổi lên
+型号|kiểu, model
+形态|hình thái
+性价比|giá trị so với giá tiền
+性能|tính năng
+胸|ngực
+修订|sửa đổi, hiệu đính
+修复|phục hồi, sửa
+袖子|tay áo
+许可|cho phép
+叙述|tường thuật
+旋转|xoay tròn
+选拔|tuyển chọn
+选修|tự chọn (môn học)
+学会|học được; hội học thuật
+学位|học vị
+学问|học vấn
+学员|học viên
+血管|mạch máu
+血型|nhóm máu
+血压|huyết áp
+血液|máu
+循环|tuần hoàn
+寻求|tìm kiếm
+压缩|nén, rút gọn
+亚军|á quân
+淹|ngập, chìm
+淹没|nhấn chìm
+严|nghiêm; kín
+沿海|ven biển
+严寒|rét buốt
+严禁|nghiêm cấm
+严厉|nghiêm khắc
+延期|hoãn lại
+炎热|nóng bức
+延伸|kéo dài, vươn ra
+研讨|nghiên cứu thảo luận
+延续|tiếp nối
+言语|lời nói
+炎症|chứng viêm
+眼光|ánh mắt; con mắt nhìn
+眼看|sắp sửa; trơ mắt nhìn
+演奏|trình tấu
+宴会|tiệc
+验证|kiểm chứng, xác minh
+仰|ngửa lên
+痒|ngứa
+养老|dưỡng lão
+养老院|viện dưỡng lão
+氧气|khí ô-xy
+样|kiểu, thứ (lượng từ)
+遥远|xa xôi
+要点|điểm chính
+要么|hoặc là
+要素|yếu tố
+野|hoang dã
+也好|cũng được
+野生|hoang dã
+野外|ngoài đồng, nơi hoang dã
+业|ngành nghề (hậu tố)
+液体|chất lỏng
+依旧|vẫn như cũ
+依赖|ỷ lại, phụ thuộc
+一流|hạng nhất
+衣食住行|ăn mặc ở đi lại
+医药|y dược
+一一|từng cái một
+姨|dì
+一辈子|cả đời
+遗产|di sản
+遗传|di truyền
+一带|vùng, một dải
+一道|cùng nhau
+一贯|trước sau như một
+疑惑|nghi hoặc
+一律|nhất loạt
+移民|di dân
+仪器|máy móc, dụng cụ đo
+仪式|nghi thức
+一向|xưa nay vẫn
+一系列|một loạt
+一再|nhiều lần
+一阵|một trận, một hồi
+遗址|di chỉ
+以便|để tiện
+以免|để khỏi, để tránh
+以往|trước đây
+异常|bất thường; vô cùng
+益处|lợi ích
+一帆风顺|thuận buồm xuôi gió
+一口气|một hơi, một mạch
+议论|bàn tán, nghị luận
+一模一样|giống hệt nhau
+艺人|nghệ sĩ
+一身|khắp người; một bộ (quần áo)
+一时|nhất thời
+一同|cùng nhau
+易于|dễ
+抑制|kiềm chế, ức chế
+因|vì, do
+音节|âm tiết
+银|bạc
+银牌|huy chương bạc
+引|dẫn; gây ra
+隐藏|ẩn giấu
+引导|dẫn dắt
+引发|gây ra
+引入|đưa vào
+隐私|chuyện riêng tư
+饮用水|nước uống
+印|in; con dấu
+婴儿|trẻ sơ sinh
+英雄|anh hùng
+影子|cái bóng
+拥挤|chen chúc
+涌现|xuất hiện ồ ạt
+勇于|dám
+用餐|dùng bữa
+用处|chỗ dùng, tác dụng
+用功|chăm học
+用人|dùng người
+用心|để tâm, dụng tâm
+优化|tối ưu hóa
+优先|ưu tiên
+优异|xuất sắc
+由来|nguồn gốc
+游人|du khách
+犹如|giống như
+有机|hữu cơ
+有劲|có sức; hăng hái
+有序|có trật tự
+于|ở, vào, với
+余额|số dư
+与其|thà… còn hơn (đi với 不如)
+羽绒服|áo phao lông vũ
+预定|dự định, định trước
+预料|dự liệu
+预期|mong đợi trước
+浴室|phòng tắm
+欲望|ham muốn
+原本|vốn dĩ
+原材料|nguyên vật liệu
+原理|nguyên lý
+原料|nguyên liệu
+园林|vườn cảnh, lâm viên
+圆满|viên mãn, trọn vẹn
+原始|nguyên thủy, gốc
+元素|nguyên tố, yếu tố
+原先|lúc đầu
+元宵|Rằm tháng Giêng; bánh trôi
+源于|bắt nguồn từ
+远程|từ xa
+远方|phương xa
+约束|ràng buộc
+月光|ánh trăng
+乐器|nhạc cụ
+月球|Mặt Trăng
+乐曲|bản nhạc
+晕|chóng mặt, ngất
+晕车|say xe
+运送|vận chuyển
+运行|vận hành
+运营|vận hành kinh doanh
+杂|tạp, lẫn lộn
+灾|tai họa
+灾害|thiên tai
+灾难|tai họa
+灾区|vùng thiên tai
+再三|nhiều lần
+再生|tái sinh, tái chế
+在意|để ý
+赞赏|tán thưởng
+赞同|tán đồng
+遭到|bị, gặp phải
+遭受|hứng chịu
+遭遇|gặp phải; cảnh ngộ
+噪声|tiếng ồn
+造型|tạo hình
+则1|thì (văn viết)
+扎|đâm, châm; dấn vào
+炸|nổ, đánh bom
+粘|dán, dính
+粘贴|dán
+崭新|mới tinh
+占比|tỷ trọng chiếm
+战斗|chiến đấu
+占据|chiếm giữ
+战胜|chiến thắng
+占有|chiếm hữu
+战争|chiến tranh
+章|chương
+长辈|bậc trên, người lớn tuổi
+障碍|chướng ngại
+账单|hóa đơn
+招|tuyển; vẫy; chuốc
+招待|chiêu đãi
+招生|tuyển sinh
+招手|vẫy tay
+招收|tuyển nhận
+照明|chiếu sáng
+折|gập, gãy; quy đổi
+针|kim; mũi tiêm
+真相|chân tướng, sự thật
+珍珠|ngọc trai
+枕头|gối
+镇|thị trấn; trấn áp
+阵雨|mưa rào
+睁|mở (mắt)
+争吵|tranh cãi
+争夺|tranh giành
+争论|tranh luận
+征求|trưng cầu, xin (ý kiến)
+争议|tranh cãi, chưa thống nhất
+政策|chính sách
+正规|chính quy
+正面|mặt chính; tích cực
+证实|xác thực
+正义|chính nghĩa
+症状|triệu chứng
+支2|chống đỡ; chi (tiền)
+枝|cành
+支撑|chống đỡ
+支出|chi tiêu
+脂肪|mỡ, chất béo
+之所以|sở dĩ
+值班|trực ban
+职位|chức vị
+职务|chức vụ
+职员|nhân viên
+职责|chức trách
+侄子|cháu trai (con của anh em trai)
+只得|đành phải
+指定|chỉ định
+只顾|chỉ mải
+指挥|chỉ huy
+指示|chỉ thị
+指责|chỉ trích
+制|chế tạo; chế độ
+至关重要|cực kỳ quan trọng
+智力|trí lực
+治理|quản lý, xử lý
+制品|chế phẩm
+秩序|trật tự
+质疑|chất vấn, nghi ngờ
+至于|còn về; đến nỗi
+中等|trung bình, hạng vừa
+终点|điểm cuối
+中断|gián đoạn
+终身|suốt đời
+钟头|tiếng (giờ)
+中旬|trung tuần (10 ngày giữa tháng)
+中央|trung ương; chính giữa
+肿|sưng
+中|trúng
+种地|làm ruộng
+中毒|trúng độc
+中奖|trúng thưởng
+众人|mọi người
+中暑|say nắng
+众所周知|ai cũng biết
+重心|trọng tâm
+州|châu, bang
+粥|cháo
+周边|vùng xung quanh
+周到|chu đáo
+周期|chu kỳ
+株|cây, gốc (lượng từ)
+珠宝|châu báu
+诸多|rất nhiều
+主办|chủ trì tổ chức
+主播|người dẫn chương trình, streamer
+主导|chủ đạo
+主管|người quản lý; chủ quản
+主角|vai chính
+主流|dòng chính
+主演|diễn viên chính
+主张|chủ trương
+祝福|chúc phúc
+助理|trợ lý
+助手|người giúp việc, trợ thủ
+祝愿|cầu chúc
+住宅|nhà ở
+著作|tác phẩm, trước tác
+砖|gạch
+专科|chuyên khoa; cao đẳng
+专利|bằng sáng chế
+专题|chuyên đề
+专用|chuyên dụng
+专注|tập trung
+转换|chuyển đổi
+转交|chuyển giúp
+转让|chuyển nhượng
+转身|quay người
+转移|di chuyển, chuyển dời
+转|quay vòng, xoay
+转动|xoay
+装备|trang bị
+庄稼|hoa màu
+追究|truy cứu
+捉|bắt, tóm
+资本|tư bản, vốn
+资产|tài sản
+自豪|tự hào
+自来水|nước máy
+自律|tự kỷ luật
+字幕|phụ đề
+自杀|tự sát
+自我|cái tôi, tự mình
+自言自语|lẩm bẩm một mình
+自愿|tự nguyện
+自助|tự phục vụ
+棕色|màu nâu
+总裁|chủ tịch, tổng giám đốc
+总计|tổng cộng
+总理|thủ tướng
+总算|cuối cùng cũng
+粽子|bánh ú, bánh tro
+走廊|hành lang
+足|đủ
+足以|đủ để
+阻碍|cản trở
+阻挡|ngăn cản
+祖国|tổ quốc
+祖先|tổ tiên
+钻|chui, khoan; đào sâu
+罪|tội

@@ -1,0 +1,157 @@
+# Ngữ pháp HSK6. Mỗi điểm: "## bài|tên|công thức|giải thích", sau đó "chữ Hán|nghĩa".
+# Điểm ngữ pháp và câu ví dụ lấy từ đề cương HSK 3.0 (2025), nghĩa và giải thích tiếng Việt soạn thêm.
+
+## 1|Tiền tố 超, 多, 反, 无, 亚, 准|超—、多—、反—、无—、亚—、准—|超 siêu, vượt; 多 đa; 反 phản; 无 vô; 亚 á, thứ; 准 chuẩn, sắp thành. Rất giống từ Hán Việt.
+没想到他竟然超水平发挥，最终赢得了这场比赛。|Không ngờ anh ấy lại phát huy vượt mức, cuối cùng thắng trận này.
+这位演员的表演总能展现出多层次的人物心理。|Diễn viên này luôn thể hiện được tâm lý nhiều tầng lớp của nhân vật.
+新开发的商业区已经成为了城市亚中心，发展潜力巨大。|Khu thương mại mới đã thành trung tâm thứ hai của thành phố, tiềm năng rất lớn.
+## 2|Hậu tố 化, 式, 型, 性|—化、—式、—型、—性|化 hóa; 式 kiểu; 型 loại hình; 性 tính. Đa số dịch thẳng sang từ Hán Việt.
+随着科技的发展，人们迎来了数字化时代。|Cùng với phát triển khoa học công nghệ, con người bước vào thời đại số hóa.
+这种鱼是观赏型的，很多人把它们当做宠物。|Loài cá này là cá cảnh, nhiều người nuôi làm thú cưng.
+这款产品具备很好的便捷性，使用十分方便。|Sản phẩm này rất tiện lợi, dùng vô cùng dễ.
+## 4|人家: người ta|人家|Chỉ người khác, có khi chỉ chính mình (giọng nũng nịu).
+这是人家的东西，咱们不能随便拿。|Đây là đồ của người ta, chúng ta không được tự tiện lấy.
+今天多亏了老张来帮忙，我们得好好感谢人家。|Hôm nay may nhờ có anh Trương đến giúp, chúng ta phải cảm ơn anh ấy tử tế.
+## 6|Lượng từ 串, 滴, 枝, 扇, 卷|专用名量词：串、滴、枝、扇、卷1、卷2|串 chuỗi, xâu; 滴 giọt; 枝 cành; 扇 cánh (cửa); 卷 (juǎn) cuộn, (juàn) quyển, tập.
+这串项链是丈夫送给我的订婚礼物。|Chuỗi vòng cổ này là quà đính hôn chồng tặng tôi.
+你把桌子上那卷胶带递给我一下。|Bạn đưa giúp tôi cuộn băng dính trên bàn.
+这套书分为上、中、下三卷。|Bộ sách này chia thành ba tập thượng, trung, hạ.
+## 8|番: một phen|番|一番 + 争论/努力: một hồi, một phen công phu.
+经过一番激烈的争论，我们最终达成了一致。|Sau một hồi tranh luận gay gắt, cuối cùng chúng tôi đi đến thống nhất.
+## 10|特, 异常, 较为|特、异常、较为|特 rất (khẩu ngữ); 异常 cực kỳ, khác thường; 较为 tương đối (văn viết).
+改进后的仪器操作异常便捷。|Thiết bị sau khi cải tiến thao tác cực kỳ tiện.
+今年夏天异常炎热。|Mùa hè năm nay nóng khác thường.
+## 11|净, 一同, 大都|净、一同、大都|净 toàn là; 一同 cùng nhau; 大都 phần lớn.
+那位老师的书房里净是外文书。|Phòng sách của thầy ấy toàn là sách ngoại văn.
+我明天在大厅等你，咱们一同出发。|Mai tôi đợi bạn ở đại sảnh, chúng ta cùng xuất phát.
+## 13|一时, 不时, 仍旧, 一向|一时、不时、仍旧、依旧、一向|一时 nhất thời; 不时 chốc chốc; 仍旧, 依旧 vẫn như cũ; 一向 xưa nay.
+他一时紧张，忘记要说什么了。|Anh ấy nhất thời căng thẳng, quên mất phải nói gì.
+隔壁房间不时传来一阵笑声。|Phòng bên chốc chốc lại vang lên tiếng cười.
+他一向喜欢跟朋友开玩笑。|Anh ấy xưa nay thích đùa với bạn bè.
+## 15|一再, 再三: hết lần này đến lần khác|一再、再三|Nhấn mạnh lặp lại nhiều lần.
+他再三考虑要不要放弃工作的机会。|Anh ấy cân nhắc mãi có nên bỏ cơ hội việc làm này không.
+小张再三向领导解释他上班迟到的原因。|Cậu Trương nhiều lần giải thích với sếp lý do đi làm muộn.
+## 17|不禁, 赶忙, 特地, 偷偷|不禁、赶忙、特地、特意、偷偷|不禁 không nén được; 赶忙 vội vàng; 特地, 特意 đặc biệt, cất công; 偷偷 lén lút.
+听到有人求助，他赶忙过去帮忙。|Nghe có người cầu cứu, anh ấy vội chạy đến giúp.
+小女孩偷偷把糖装进了口袋。|Cô bé lén bỏ kẹo vào túi.
+他偷偷把那件事告诉了老师。|Anh ấy lén kể chuyện đó cho thầy giáo.
+## 19|未必: chưa chắc|未必|Phủ định nhẹ, lịch sự hơn 不一定.
+她最近工作很忙，未必有时间回老家。|Dạo này cô ấy bận việc, chưa chắc có thời gian về quê.
+有钱就一定会幸福吗？那也未必。|Có tiền thì nhất định hạnh phúc sao? Chưa chắc đâu.
+## 20|恰好, 倒是, 干脆, 明明, 总算|恰好、倒是、干脆、明明、总算|恰好 vừa đúng; 倒是 thì có đấy (nhưng); 干脆 dứt khoát; 明明 rõ ràng; 总算 rốt cuộc cũng.
+婚礼那天恰好是新娘的生日。|Hôm cưới vừa đúng sinh nhật cô dâu.
+你计划得倒是很好，可是你能做到吗？|Bạn tính thì hay đấy, nhưng có làm được không?
+你明明不胖，为什么总嫌自己胖呢？|Bạn rõ ràng không béo, sao cứ chê mình béo?
+## 22|于: ở, vào (văn viết)|于|Động từ + 于 + nơi/lúc, hoặc 于 + thời gian + động từ.
+他已于上月离京。|Anh ấy đã rời Bắc Kinh từ tháng trước.
+## 24|至于: còn về|至于|Chuyển sang nói một khía cạnh khác.
+刚来中国时，我既听不懂也说不清楚，至于写作和阅读，就更不行了。|Hồi mới đến Trung Quốc, tôi nghe không hiểu, nói cũng không rõ, còn viết và đọc thì càng kém.
+新产品已经开始生产了，至于销售时间和价格，现在还不能确定。|Sản phẩm mới đã bắt đầu sản xuất, còn thời gian bán và giá thì giờ chưa xác định được.
+## 26|因……(而)……|因|因 + nguyên nhân + (而) + kết quả. Văn viết.
+因天气原因，运动会延期至周六举行。|Vì lý do thời tiết, hội thao hoãn đến thứ bảy.
+他因迟到而错过了这次面试。|Anh ấy vì đến muộn mà lỡ buổi phỏng vấn này.
+## 28|除……外|除|Trừ … ra; ngoài … ra. Bản văn viết của 除了……以外.
+除特殊情况外，不得随意离开工作岗位。|Trừ trường hợp đặc biệt, không được tùy ý rời vị trí làm việc.
+除申请表以外，申请人还应提交一份个人简历。|Ngoài đơn đăng ký, người nộp đơn còn phải nộp một bản sơ yếu lý lịch.
+## 29|不料: không ngờ|不料|Đứng đầu vế sau, nêu việc trái dự tính.
+我本来打算在房间看书，不料突然停电了，我只好去图书馆。|Tôi vốn định đọc sách trong phòng, không ngờ mất điện đột ngột, đành đến thư viện.
+我以为两个孩子能一起好好玩儿，不料他俩刚一见面就吵起来了。|Tôi tưởng hai đứa trẻ chơi được với nhau, ai ngờ vừa gặp đã cãi nhau.
+## 31|所 + động từ: điều mà|所|所 + động từ + 的 + danh từ. Văn viết, có thể bỏ 所 mà nghĩa không đổi.
+这部电影是根据人们所熟悉的故事改编的。|Bộ phim này chuyển thể từ câu chuyện mọi người quen thuộc.
+你所了解的情况只是一小部分。|Tình hình bạn biết chỉ là một phần nhỏ.
+## 33|啦, 嘛|啦、嘛|啦 = 了 + 啊, giọng hào hứng; 嘛 nêu điều hiển nhiên hoặc khuyên nhủ.
+我昨天就已经把作业交给老师啦！|Hôm qua tôi đã nộp bài cho thầy rồi mà!
+要是觉得累了，就走慢一点儿嘛。|Nếu thấy mệt thì đi chậm lại chút đi mà.
+## 35|……也好|也好|Một lần: thôi cũng được. Hai lần: dù A hay B cũng vậy.
+孩子们假期不回来也好，我可以好好休息休息了。|Bọn trẻ nghỉ không về cũng tốt, tôi được nghỉ ngơi cho thoải mái.
+手机也好，电脑也好，长时间使用都会造成眼睛疲劳。|Điện thoại cũng vậy, máy tính cũng vậy, dùng lâu đều gây mỏi mắt.
+## 37|A这A那|A这A那|Hết cái này đến cái kia.
+小孩子总是喜欢拉着父母问这问那。|Trẻ con lúc nào cũng thích kéo bố mẹ hỏi này hỏi nọ.
+既然决定了就大胆去做吧，不要总是想这想那。|Đã quyết thì mạnh dạn làm, đừng cứ nghĩ này nghĩ nọ.
+## 38|左A右B|左A右B|Làm đi làm lại đủ kiểu: 左思右想 nghĩ ngược nghĩ xuôi.
+天还没亮，他就醒了，躺在床上左思右想，怎么也睡不着。|Trời chưa sáng anh ấy đã tỉnh, nằm nghĩ ngược nghĩ xuôi, không sao ngủ lại được.
+她在商场里左挑右选，始终没买到一件满意的衣服。|Cô ấy chọn tới chọn lui trong trung tâm thương mại mà vẫn không mua được bộ nào ưng ý.
+## 40|好(不)容易: mãi mới|好（不）容易|Có 不 hay không đều nghĩa là "rất khó khăn mới".
+我好不容易才获得这次面试机会，一定不会轻易放弃。|Khó khăn lắm tôi mới có cơ hội phỏng vấn này, nhất định không dễ dàng bỏ.
+假期好不容易可以休息一下，你怎么还要去公司加班？|Mãi mới được nghỉ ngơi dịp lễ, sao bạn còn đến công ty tăng ca?
+## 42|那倒(也)是: thế thì đúng là|那倒（也）是|Công nhận điều người khác nói có lý.
+假如去那家公司工作能为你提供更多的发展空间，那倒也是个不错的选择。|Nếu làm ở công ty đó cho bạn nhiều cơ hội phát triển hơn, thì đúng là một lựa chọn không tồi.
+要是你能从失败中吸取教训，那倒也是件值得高兴的事。|Nếu bạn rút được bài học từ thất bại, thì đó cũng là điều đáng mừng.
+## 44|……算了: thôi thì|算了|Cuối câu: chọn cách đó cho xong.
+这些旧衣服扔掉算了，反正也不会再穿了。|Mấy bộ quần áo cũ này vứt đi cho rồi, đằng nào cũng không mặc nữa.
+雪下得这么大，估计不会有客人来了，干脆早点儿关门算了。|Tuyết rơi to thế này, chắc không có khách, thôi đóng cửa sớm cho xong.
+## 46|得了: thôi, là được|得了|Đầu câu: thôi đi. Cuối câu: thế là được.
+得了，别再想了，结果不可能改变了。|Thôi, đừng nghĩ nữa, kết quả không thể thay đổi đâu.
+你这么喜欢这本书，干脆送给你得了。|Bạn thích quyển này thế thì tôi tặng luôn cho bạn vậy.
+## 47|你一言，我一语|A一+量词，B一+量词|A 一 + lượng từ, B 一 + lượng từ: người này một ít, người kia một ít.
+我们左一句、右一句地安慰，她才终于不哭了。|Chúng tôi mỗi người một câu an ủi, cô ấy mới thôi khóc.
+大家你一言，我一语，很快就商量出了解决的办法。|Mọi người mỗi người góp một câu, nhanh chóng bàn ra cách giải quyết.
+## 49|东一A，西一A|东一A，西一A|Rải rác, lung tung mỗi chỗ một ít.
+房间里的衣服东一件，西一件，扔得哪儿都是。|Quần áo trong phòng chỗ này một cái chỗ kia một cái, vứt khắp nơi.
+最近他东一本，西一本地看了不少书。|Dạo này anh ấy đọc lung tung quyển này quyển nọ, cũng được khá nhiều sách.
+## 51|到……为止: cho đến|到……为止|Điểm dừng của khoảng thời gian.
+到目前为止，双方已经达成了初步的合作。|Đến nay hai bên đã đạt được hợp tác bước đầu.
+他把产品设计改了很多遍，一直到客户满意为止。|Anh ấy sửa thiết kế rất nhiều lần, cho đến khi khách hài lòng mới thôi.
+## 53|……到我头上来了|X到Y头上来了|Dám … cả đến tôi; tỏ ý bực.
+我把你当作好朋友，没想到你竟然骗到我头上来了。|Tôi coi bạn là bạn tốt, không ngờ bạn lừa đến cả tôi.
+问题不是我造成的，怎么怪到我头上来了？|Vấn đề không phải do tôi gây ra, sao lại đổ lên đầu tôi?
+## 55|不X不……，一X……|不X不……，一X……|Không làm thì không biết, làm thử một cái là…
+不学不知道，一学才知道汉字如此有魅力。|Không học không biết, học rồi mới biết chữ Hán cuốn hút như thế.
+这茶不尝不知道，一尝就喜欢上了。|Trà này không nếm không biết, nếm một lần là mê luôn.
+## 56|好你个……: giỏi cho|好你个X|Trách hoặc mắng yêu.
+好你个老张，原来是你在背后说我坏话！|Giỏi cho ông Trương, hóa ra ông nói xấu sau lưng tôi!
+好你个骗子，赶紧把钱还给我，否则我就报警。|Đồ lừa đảo, mau trả tiền cho tôi, không tôi báo cảnh sát.
+## 58|早不X，晚不X|早（也）不X，晚（也）不X|Trách việc xảy ra sai lúc.
+早不来，晚不来，我正要出门你来了。|Sớm không đến, muộn không đến, đúng lúc tôi sắp ra ngoài thì bạn đến.
+早也不下雨，晚也不下雨，比赛刚一开始就下起来了。|Trời sớm không mưa muộn không mưa, trận đấu vừa bắt đầu là mưa.
+## 60|看把他……得|看/瞧+把+宾语（施事）+X得|Xem kìa, làm ai đó … đến thế.
+瞧把他兴奋得，简直像个孩子一样。|Xem cậu ấy phấn khích kìa, cứ như đứa trẻ.
+看把你笑得，腰都直不起来了。|Xem bạn cười kìa, không đứng thẳng nổi lưng nữa.
+## 62|放着X不Y|放着X不Y|Có sẵn mà không dùng, không làm.
+你为什么放着自己的车不开，跑去借别人的车？|Sao bạn để xe mình đó không đi mà chạy đi mượn xe người khác?
+他放着孩子不管，整天跑出去玩儿。|Anh ta bỏ mặc con cái, suốt ngày chạy ra ngoài chơi.
+## 64|X了就X了|X了就X了，（没）有……|Đã thế rồi thì thôi, không đáng bận tâm.
+他已经是大人了，走了就走了，有什么好担心的？|Nó lớn rồi, đi thì cứ đi, có gì mà lo?
+东西丢了就丢了，没有什么好可惜的。|Đồ mất thì thôi, chẳng có gì phải tiếc.
+## 65|这也不……，那也不……|这/那也不X，那/这也不Y|Cái này cũng không, cái kia cũng không.
+这也不好吃，那也不好吃，你干脆饿着吧。|Cái này không ngon, cái kia cũng không ngon, thôi bạn nhịn đói luôn đi.
+那也不喜欢，这也不满意，你到底想找什么样的工作？|Kia cũng không thích, này cũng không vừa ý, rốt cuộc bạn muốn tìm việc thế nào?
+## 67|X归X，Y归Y|X归X，Y归Y|X ra X, Y ra Y; tuy X nhưng.
+打归打，骂归骂，父母永远是最疼你的人。|Đánh thì đánh, mắng thì mắng, bố mẹ mãi là người thương bạn nhất.
+计划归计划，行动归行动，二者并不完全一样。|Kế hoạch là kế hoạch, hành động là hành động, hai thứ không hoàn toàn giống nhau.
+## 69|看你……的 / 瞧他……的|看你X的/瞧他X的|Trêu, chê vẻ của ai đó.
+我跟你开玩笑呢！看你吓的！|Tôi đùa bạn thôi! Xem bạn sợ kìa!
+不就是得了奖学金吗？瞧他得意的！|Chẳng phải chỉ là được học bổng thôi sao? Xem cậu ta đắc ý kìa!
+## 71|……透了: hết mức|动词/形容词+透+了|恨透了 hận thấu xương; 湿透了 ướt sũng.
+我恨透了那些不诚信的商家。|Tôi ghét cay ghét đắng những người buôn bán không trung thực.
+大雨把他身上的衣服全都淋透了。|Mưa to làm quần áo trên người anh ấy ướt sũng.
+## 73|Vật + 把 + …|主语（非生物体）+把+宾语+动词+其他成分|Chủ ngữ là vật, hiện tượng gây ra thay đổi.
+阳光把大地染成了红色。|Ánh nắng nhuộm đỏ mặt đất.
+音乐声把游客都吸引过去了。|Tiếng nhạc thu hút hết du khách sang đó.
+## 74|把 + người + làm cho ra sao|主语+把+宾语（施事）+动词+其他成分|Việc hay người khiến ai đó rơi vào trạng thái.
+孩子把妈妈气得睡不着觉。|Đứa con làm mẹ giận không ngủ được.
+她讲述的故事把大家感动哭了。|Câu chuyện cô ấy kể làm mọi người cảm động rơi nước mắt.
+## 76|一时……一时……|一时……一时……|Lúc thì … lúc thì …
+最近产品价格不太稳定，一时上升一时下降。|Gần đây giá sản phẩm không ổn định, lúc tăng lúc giảm.
+这段时间天气变化快，一时冷一时热。|Dạo này thời tiết đổi nhanh, lúc lạnh lúc nóng.
+## 78|要么……，要么……|要么……，要么……|Hoặc … hoặc … (khẩu ngữ, chỉ chọn một).
+我平常要么点外卖，要么自己做，很少去食堂吃。|Bình thường tôi hoặc gọi đồ ăn, hoặc tự nấu, ít khi ăn ở nhà ăn.
+那家饭馆的菜要么太咸，要么太辣，我都不爱吃。|Món của quán đó hoặc mặn quá, hoặc cay quá, tôi đều không thích.
+## 80|虽……，却……|虽……，但/可/却/也……|Rút gọn của 虽然……，但是……. 虽 đứng sau chủ ngữ.
+文章虽短，读后却使人充满力量。|Bài viết tuy ngắn, đọc xong lại khiến người ta tràn đầy sức mạnh.
+她心里虽不喜欢，也坚持来上班了。|Trong lòng cô ấy tuy không thích nhưng vẫn kiên trì đi làm.
+## 82|凡是……，都……|凡是……，都……|Phàm là …, đều …
+凡是有机会，他都会积极争取。|Hễ có cơ hội, anh ấy đều tích cực giành lấy.
+凡是错误的行为，我们都应该纠正。|Phàm là hành vi sai trái, chúng ta đều nên sửa.
+## 83|除非……，才……|除非……，才……|Trừ phi …, mới …: điều kiện duy nhất.
+除非你亲自邀请，他才有可能同意参加。|Trừ phi bạn đích thân mời, anh ấy mới có thể đồng ý tham gia.
+除非是紧急情况，我才会向他求助。|Chỉ khi khẩn cấp tôi mới nhờ anh ấy giúp.
+## 85|除非……，否则……|除非……，否则/不然……|Trừ phi …, nếu không …
+除非他承认错误并向我道歉，否则我不会原谅他。|Trừ phi anh ta nhận lỗi và xin lỗi tôi, nếu không tôi sẽ không tha thứ.
+除非你说清楚是什么事情，不然我不可能同意帮忙。|Trừ phi bạn nói rõ là việc gì, nếu không tôi không thể đồng ý giúp.
+## 87|就算……，也……|就算……，也……|Dù cho … cũng …; khẩu ngữ hơn 即使.
+就算再累，我也要坚持完成任务。|Dù mệt đến đâu tôi cũng phải kiên trì hoàn thành nhiệm vụ.
+就算他做错了，你也要注意教育方法。|Dù nó làm sai, bạn cũng phải chú ý cách dạy.
+## 89|以便: để tiện|……，以便……|Mục đích: làm trước cho việc sau dễ dàng.
+请留下您的联系方式，以便日后联系。|Xin để lại cách liên lạc để tiện liên hệ về sau.
+当地政府计划调整地铁的发车时间，以便更多的乘客能够乘坐公共交通。|Chính quyền địa phương dự định điều chỉnh giờ chạy tàu điện ngầm để nhiều hành khách đi được phương tiện công cộng hơn.

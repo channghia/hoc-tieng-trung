@@ -1,0 +1,526 @@
+# Từ HSK3 (500 từ) xếp theo chủ đề. Dòng "# bài|tên", rồi "từ|nghĩa|emoji". Cách ghi như tu-2.txt.
+# 1|Người quen, họ hàng
+阿姨|cô, dì|👩
+叔叔|chú|👨
+姐妹|chị em gái|👭
+夫妻|vợ chồng|👫
+爱人|vợ hoặc chồng, bạn đời|💑
+邻居|hàng xóm|🏘️ 👋
+同事|đồng nghiệp|🧑‍💼 🤝
+客人|khách|🧑 🎁
+老人|người già|🧓
+大人|người lớn|🧑 📏
+男人|đàn ông|👨
+女人|phụ nữ|👩
+男生|nam sinh, con trai|👦 🎒
+女生|nữ sinh, con gái|👧 🎒
+名人|người nổi tiếng|🌟 🕶️
+咱们|chúng ta (gồm cả người nghe)|🫂
+别人|người khác|👥 👉
+身边|bên cạnh mình|🧍 👥
+# 2|Thân thể, dáng vẻ
+头发|tóc|💇
+脸|mặt|😊
+耳朵|tai|👂
+嘴|miệng|👄
+牙|răng|🦷
+脚|bàn chân|🦶
+腿|chân (cả cẳng, đùi)|🦵
+身高|chiều cao cơ thể|📏 🧍
+矮|thấp, lùn|🐧 📏
+胖|béo|🐷
+瘦|gầy|🦴
+老|già; cũ; luôn|👴
+年轻|trẻ|🧑 ✨
+年级|lớp, khối (năm học)|🏫 🔢
+可爱|đáng yêu|🥰 🐰
+难看|xấu, khó coi|🙈
+声音|âm thanh, giọng|🔊
+声|tiếng; lượng từ đếm tiếng|🔈
+长(zhǎng)|lớn lên, mọc; người đứng đầu|🌱 📈
+# 3|Cảm xúc
+开心|vui|😄
+难过|buồn|😢
+生气|tức giận|😠
+着急|sốt ruột, lo lắng|😰 ⏰
+担心|lo lắng|😟
+害怕|sợ hãi|😱
+怕|sợ|😨 🕷️
+哭|khóc|😭
+放心|yên tâm|😌
+满意|hài lòng|😌 👍
+奇怪|kỳ lạ|🤨 👽
+感到|cảm thấy|💗 🌡️
+心里|trong lòng|❤️ 💭
+热情|nhiệt tình|🔥 🤗
+认真|nghiêm túc, chăm chỉ|🧐 ✍️
+小心|cẩn thận|⚠️ 🥚
+愿意|sẵn lòng, bằng lòng|🙋 💗
+相信|tin tưởng|🤝 💗
+喜爱|yêu thích|💖
+# 4|Bệnh và sức khỏe
+感冒|cảm cúm|🤧
+发烧|sốt|🤒 🌡️
+病人|bệnh nhân|🤕 🏥
+住院|nằm viện|🛌 🏥
+出院|xuất viện|🏥 👋
+检查|kiểm tra|🔍 📋
+健康|khỏe mạnh|💪 🍎
+锻炼|rèn luyện, tập thể dục|🏋️
+休假|nghỉ phép|🏖️
+洗澡|tắm|🚿
+刷|chải, quét, quẹt (thẻ)|🪥
+牙刷|bàn chải đánh răng|🪥 🦷
+卫生间|nhà vệ sinh|🚽
+习惯|thói quen; quen với|🔁 ⏰
+饿|đói|🍽️ 😫
+饱|no|😋 🎈
+渴|khát|🥵 💧
+受|chịu, nhận|📥 😣
+受到|nhận được, chịu (ảnh hưởng)|📥
+# 5|Đồ ăn, thức uống
+饮料|đồ uống|🥤
+啤酒|bia|🍺
+酒|rượu|🍶
+矿泉水|nước khoáng|💧 ⛰️
+糖|đường, kẹo|🍬
+蛋糕|bánh ngọt, bánh kem|🎂
+冰激凌|kem|🍦
+冰|băng, đá lạnh|🧊
+香蕉|chuối|🍌
+西瓜|dưa hấu|🍉
+方便面|mì ăn liền|🍜 ⏱️
+鸡|gà|🐔
+甜|ngọt|🍯
+新鲜|tươi|🥬 ✨
+菜单|thực đơn|📋 🍽️
+碗|bát|🥣
+盘子|đĩa|🍽️
+筷子|đũa|🥢
+勺子|thìa|🥄
+尝|nếm|👅
+外卖|đồ ăn giao tận nơi|🛵 🥡
+# 6|Mua sắm, tiền nong
+角|hào (0,1 tệ)|🪙
+毛|hào (khẩu ngữ); lông|🪙 🪶
+斤|cân Trung Quốc (0,5 kg)|⚖️
+公斤|ki-lô-gam|⚖️ 🏋️
+米|mét; gạo|📏 🍚
+双|đôi|👟 🧦
+信用卡|thẻ tín dụng|💳
+银行|ngân hàng|🏦
+银行卡|thẻ ngân hàng|💳 🏦
+卡|thẻ|💳
+选|chọn|☝️ ✅
+选择|lựa chọn; sự lựa chọn|🔀
+换|đổi, thay|🔄
+借|mượn, cho mượn|🤲 📚
+还(huán)|trả lại|↩️ 📚
+收|nhận, thu|📥
+收到|nhận được|📬
+需要|cần|🧩
+加|cộng, thêm|➕
+一共|tổng cộng|➕ 🧮
+# 7|Quần áo, đồ dùng
+衬衫|áo sơ mi|👔
+短裤|quần đùi|🩳
+裙子|váy|👗
+上衣|áo (thân trên)|👕
+大衣|áo khoác dài|🧥
+雨衣|áo mưa|🧥 🌧️
+伞|ô, dù|☂️
+鞋|giày|👞
+箱子|va li, thùng|🧳
+灯|đèn|💡
+电|điện|⚡ 🔌
+空调|điều hòa|❄️ 🌬️
+冰箱|tủ lạnh|🧊 🚪
+洗衣机|máy giặt|🧺 🌀
+沙发|ghế sofa|🛋️
+瓶子|cái chai, lọ|🍾
+礼物|quà|🎁
+东|đông (hướng)|🧭 🌅
+脏|bẩn|🐽
+干净|sạch sẽ|✨ 🧼
+旧|cũ|🏚️
+# 8|Nhà cửa, phố xá
+房子|căn nhà|🏠
+屋子|căn phòng|🚪 🛋️
+楼梯|cầu thang bộ|🪜
+电梯|thang máy|🛗
+层|tầng, lớp|🏢 🔢
+小区|khu dân cư|🏘️
+花园|vườn hoa|🌷
+公园|công viên|🏞️
+街|phố|🏙️
+路边|ven đường|🛣️ 🌳
+路口|ngã tư, giao lộ|🚦
+红绿灯|đèn giao thông|🚦
+宾馆|khách sạn|🏨
+办公室|văn phòng|🏢 🖇️
+搬|chuyển, khiêng|📦 💪
+搬家|chuyển nhà|🚚 🏠
+打扫|quét dọn|🧹
+扫|quét|🧹 🍂
+室|phòng (室内, 教室)|🚪
+地方|nơi, chỗ|📍
+# 9|Phương hướng, địa điểm
+地点|địa điểm|📍 🗺️
+地图|bản đồ|🗺️
+方向|phương hướng|🧭
+东北|đông bắc|↗️
+东南|đông nam|↘️
+东方|phương Đông|🌏 🌅
+西|tây (hướng)|🌇
+西北|tây bắc|↖️
+西南|tây nam|↙️
+西方|phương Tây|🌍 🌇
+南|nam (hướng)|🧭 ⬇️
+南方|miền Nam|🌴
+北|bắc (hướng)|🧭 ⬆️
+北方|miền Bắc|⛄
+中|giữa, trong|🎯
+中间|ở giữa|🎯 👥
+附近|gần đây, lân cận|📍 🏪
+面前|trước mặt|👀
+到处|khắp nơi|🌐
+外地|nơi khác, tỉnh ngoài|🚆 🏞️
+向|hướng về, về phía|➡️
+# 10|Đi lại
+船|thuyền|⛵
+骑|cưỡi, đi (xe đạp)|🚴
+自行车|xe đạp|🚲
+汽车|ô tô|🚗
+高铁|tàu cao tốc|🚄
+司机|tài xế|🧑‍✈️ 🚕
+辆|lượng từ cho xe|🚙
+马路|đường cái, đường lớn|🛣️
+行李|hành lý|🧳
+护照|hộ chiếu|🛂
+检票|soát vé|🎫 ✅
+出发|xuất phát|🚩
+起飞|cất cánh|🛫
+迟到|đến muộn|⏰ 🏃
+晚点|trễ giờ (tàu, máy bay)|🕰️ ✈️
+离开|rời khỏi|👋 🚪
+经过|đi qua; trải qua|🚶 🏪
+接|đón; nhận; nối|🤗 🚉
+带|mang theo, dẫn|🎒 🐕
+# 11|Thời tiết, bốn mùa
+春天|mùa xuân|🌸
+夏天|mùa hè|☀️ 🏖️
+秋天|mùa thu|🍁
+冬天|mùa đông|⛄
+四季|bốn mùa|🌸 ❄️
+季|mùa, quý|🍂
+季节|mùa|🍁 🌷
+风|gió|🌬️
+刮|thổi (gió); cạo|💨
+太阳|mặt trời|☀️
+月亮|mặt trăng|🌙
+凉快|mát mẻ|🍃 😌
+变|thay đổi, biến|🦎
+变成|biến thành|🐛 🦋
+变化|sự thay đổi|🔄 🌦️
+环境|môi trường|🌍 🌱
+越|càng|📈
+更|càng, hơn nữa|⬆️
+极|cực kỳ|🔝
+挺|khá, rất|👍
+# 12|Thiên nhiên, động vật
+山|núi|⛰️
+河|sông|🏞️
+海|biển|🌊
+树|cây|🌳
+草|cỏ|🌿
+草地|bãi cỏ|🌿 ⚽
+地|đất, mặt đất|🌍
+开花|nở hoa|🌼
+动物|động vật|🐾
+动物园|vườn thú|🦁 🎫
+大熊猫|gấu trúc lớn|🐼
+马|ngựa|🐎
+牛|bò, trâu|🐄
+羊|cừu, dê|🐑
+养|nuôi|🐕 🥣
+爬|leo, bò|🧗
+世界|thế giới|🌍
+国家|quốc gia|🚩 🗺️
+城市|thành phố|🏙️
+市|thành phố; chợ|🏙️ 🏪
+# 13|Giờ giấc
+刻|khắc (15 phút)|🕒
+刚|vừa mới|⏱️
+刚才|lúc nãy|⏪ ⏱️
+刚刚|vừa mới xong|🆕 ⏱️
+马上|ngay lập tức|🐎 ⚡
+久|lâu|⏳
+好久|rất lâu|⏳ 🕸️
+不久|không lâu|⏳ 🤏
+半天|nửa ngày; cả buổi|🌗
+周末|cuối tuần|📅 🎉
+平时|ngày thường|📅
+最近|gần đây, dạo này|📆
+以前|trước đây|⏪
+以后|sau này|⏩
+后来|về sau|⏭️
+后天|ngày kia|📅 ⏩
+后年|năm sau nữa|🗓️ ⏩
+前天|hôm kia|📅 ⏪
+前年|năm kia|🗓️ ⏪
+过去2|quá khứ, trước kia|📜
+最后|cuối cùng|🏁
+# 14|Trường học
+校园|khuôn viên trường|🏫 🌳
+校长|hiệu trưởng|🧑‍🏫 🏫
+初中|trường cấp hai|🏫 2️⃣
+数学|toán học|➕ 📐
+历史|lịch sử|📜 🏛️
+体育|thể dục, thể thao|🤸
+学期|học kỳ|📆 📚
+班级|lớp học|🧑‍🤝‍🧑 🏫
+作业|bài tập về nhà|📝
+黑板|bảng đen|🧑‍🏫 ⬛
+铅笔|bút chì|✏️
+笔记|ghi chép|🗒️
+笔记本|sổ ghi; laptop|📒 💻
+课本|sách giáo khoa|📕
+课文|bài khóa|📖
+成绩|thành tích, điểm số|💯
+得分|ghi điểm, được điểm|🏀 🔢
+留学|du học|🎓 ✈️
+留学生|du học sinh|🧑‍🎓 🌍
+放学|tan học|🔔 🎒
+# 15|Học tập
+练|luyện|🥋
+练习|luyện tập; bài tập|🎹 🔁
+复习|ôn tập|📚 🔁
+回答|trả lời|🙋 💬
+懂得|hiểu được|💡
+了解|hiểu rõ, tìm hiểu|🔎 💡
+明白|hiểu; rõ ràng|💡 ✨
+清楚|rõ ràng|🔍 ✨
+认得|nhận ra, biết|👀 ✅
+忘记|quên|🫥
+词典|từ điển|📖 🔤
+字典|tự điển|📘 🔠
+句|câu; lượng từ cho câu|💬
+句子|câu|💬 📝
+段|đoạn|✂️ 📜
+页|trang|📄
+遍|lượt (từ đầu đến cuối)|🔁 📖
+语言|ngôn ngữ|🗣️ 🌐
+外语|ngoại ngữ|🗣️ 🌍
+水平|trình độ|📊
+难题|bài toán khó, vấn đề khó|🧩 😵
+聪明|thông minh|🧠 ✨
+努力|nỗ lực, cố gắng|💪 📚
+# 16|Công việc
+工作日|ngày làm việc|📅 💼
+经理|giám đốc, quản lý|👔 📊
+会议|cuộc họp|🧑‍💼 🪑
+开会|họp|🧑‍💼 💬
+会2|cuộc họp|🪑 💬
+见面|gặp mặt|🤝
+办|làm, giải quyết|📋 ✅
+办法|cách, biện pháp|💡 🛠️
+怎么办|làm thế nào đây|🤷
+解决|giải quyết|🧩 ✅
+完成|hoàn thành|✅ 🏁
+结束|kết thúc|🔚
+决定|quyết định|⚖️ ✅
+打算|dự định|🗓️ 💭
+同意|đồng ý|👍 ✅
+要求|yêu cầu|📋 ☝️
+服务|phục vụ|🛎️
+注意|chú ý|⚠️ 👀
+重要|quan trọng|⭐ ❗
+主要|chủ yếu, chính|🥇
+机会|cơ hội|🎯 🚪
+请假|xin nghỉ|🙏 📅
+# 17|Điện thoại, máy tính, tin tức
+关|đóng, tắt|📴
+关机|tắt máy|📴 📱
+开机|mở máy|📲 🔛
+号码|số (điện thoại, phòng)|🔢 ☎️
+邮件|thư (điện tử), bưu phẩm|📧
+邮箱|hòm thư|📮
+信|thư; tin|✉️
+封|lượng từ cho thư; niêm phong|✉️ 🔒
+发|gửi, phát|📤
+网站|trang web|🌐 🖥️
+电子书|sách điện tử|📱 📖
+报纸|báo giấy|📰
+新闻|tin tức|📰 📺
+节目|chương trình, tiết mục|📺 🎭
+关注|quan tâm, theo dõi|👀 🔔
+耳机|tai nghe|🎧
+照片|ảnh|🖼️ 📷
+拍照|chụp ảnh|📸
+照相|chụp hình|📷 😁
+照|chụp; soi, chiếu|📷 🪞
+相机|máy ảnh|📷
+张|lượng từ cho vật phẳng (giấy, bàn)|📄
+纸|giấy|📃
+# 18|Giải trí
+游戏|trò chơi|🎮
+音乐|âm nhạc|🎵
+体育馆|nhà thi đấu|🏟️
+图书馆|thư viện|🏛️ 📚
+球场|sân bóng|🏟️ ⚽
+比赛|trận đấu, cuộc thi|🏆
+羽毛球|cầu lông|🏸
+网球|quần vợt|🎾
+运动会|đại hội thể thao|🏅 🏟️
+运动员|vận động viên|🏃 🏅
+跳|nhảy|🦘
+表演|biểu diễn|🎭
+故事|câu chuyện|📖 🐉
+画家|họa sĩ|🧑‍🎨
+晚会|dạ hội, đêm văn nghệ|🎆 🎤
+兴趣|hứng thú|🤩
+感兴趣|có hứng thú|😍 🔍
+参加|tham gia|🙋 🎪
+游客|khách du lịch|📸 🧳
+有名|nổi tiếng|🌟
+# 19|Lễ tết, giao tiếp
+节|ngày lễ; tiết (học)|🎊
+节日|ngày lễ|🎉 📅
+过节|ăn mừng ngày lễ|🎊 🏮
+新年|năm mới|🎆
+假期|kỳ nghỉ|🏖️ 📅
+放假|được nghỉ|🎉 🏖️
+结婚|kết hôn|💒
+请客|mời khách, khao|🍽️ 💳
+做客|đi làm khách|🏠 🎁
+欢迎|hoan nghênh, chào đón|🙌
+聊|tán gẫu|💬 😄
+聊天儿|trò chuyện|💬 ☕
+讲|nói, kể, giảng|🗣️
+对话|hội thoại, đối thoại|💬 🗨️
+听说|nghe nói|👂 💬
+难听|khó nghe|🙉
+帮助|giúp đỡ|🆘 🤝
+照顾|chăm sóc|🤱
+关心|quan tâm|❤️ 👀
+影响|ảnh hưởng|🌊 🎯
+# 20|Quan hệ, đời sống
+关系|quan hệ|🔗
+有关|có liên quan|🔗 📎
+关于|về (vấn đề gì)|📌
+生活|cuộc sống; sống|🏡 🌞
+出生|sinh ra|👶 ✨
+文化|văn hóa|🏮 📜
+安静|yên tĩnh|🤫
+安全|an toàn|🦺
+方便|tiện lợi|👌 🏪
+方法|phương pháp|🛠️
+简单|đơn giản|👌
+容易|dễ|👌 🍰
+难|khó|🧗 😣
+合适|phù hợp, vừa|👌 👔
+特别|đặc biệt|🌟 🦄
+有用|hữu ích|🔧 👍
+提高|nâng cao|📈
+发展|phát triển|🌱 🚀
+发现|phát hiện|🔍 😲
+发生|xảy ra|💥
+遇到|gặp phải|🚧 😮
+遇见|gặp (tình cờ)|👋 😮
+# 21|Động từ hay dùng
+把|đưa... (câu chữ 把); lượng từ cho vật có cán|🤲 ➡️
+被|bị, được|😵 👈
+放|đặt, để; thả|📥 🪁
+丢|mất, vứt|❓ 🔑
+分开|tách ra, xa nhau|💔 ✂️
+查|tra, kiểm tra|🔎 📖
+记|ghi, nhớ|📝 🧠
+用|dùng|🔨
+试|thử|🧪
+干|làm|🔨 💪
+起|dậy; nổi lên|⏫
+行|được; đi|🆗
+得(dé)|được, đạt được|🏆 🤲
+得(děi)|phải|❗
+得到|đạt được, có được|🎁 😃
+坚持|kiên trì|🧗 🔥
+来自|đến từ|✈️ 🏠
+站2|đứng|🧍
+看来|xem ra|🤔 👀
+直到|mãi đến khi|⏳ 🛑
+# 22|Phải, nên, chắc
+该1|nên, đến lượt|☝️ ⏰
+应该|nên, phải|☝️
+必须|bắt buộc phải|❗ 📌
+不用|không cần, khỏi|🙅 😌
+只能|chỉ có thể|☝️ 🚪
+一定|nhất định, chắc chắn|💯
+当然|đương nhiên|😎 👍
+大概|khoảng, có lẽ|🤔 〰️
+差不多|gần như, xấp xỉ|🤏
+几乎|hầu như, suýt|🤏 💯
+好像|hình như, giống như|🤔 👯
+像|giống|👯
+比较|tương đối; so sánh|⚖️
+其实|thật ra|😌 💡
+认为|cho rằng|💭 🧐
+以为|tưởng là|💭 😅
+突然|đột nhiên|⚡ 😲
+终于|cuối cùng cũng|🏁 😭
+总是|luôn luôn|🔁
+总|luôn; tổng|🔁 ➕
+# 23|Thường, vừa, lại
+常|thường|📅 🔁
+常常|thường thường|📅 🔂
+常见|thường gặp|👀 🔁
+常用|thường dùng|🔧 🔁
+一般|bình thường, nói chung|😐
+一直|cứ, luôn; thẳng|➡️ ➡️
+一边|một bên; vừa (làm)|🍜 📱
+一样|giống nhau|👯 🟰
+不同|khác nhau|🍎 🍐
+一块儿|cùng nhau|🧑‍🤝‍🧑
+又|lại, vừa|🔁
+才1|mới (muộn, ít)|🕙
+先|trước, trước tiên|🥇
+然后|sau đó|⏭️
+只|chỉ|☝️
+只是|chỉ là|🤏
+差|kém, thiếu|👎
+好多|rất nhiều|📚 📚
+最好|tốt nhất, tốt hơn là|👑 👍
+怎样|như thế nào|🤔
+# 24|Loại, phần, phạm vi
+种|loại|🗂️
+大小|kích cỡ, độ lớn|📏 🐘
+短|ngắn|📏 🤏
+急|gấp, vội|🚨
+黄色|màu vàng|🟨
+蓝|xanh lam|🟦
+以上|trở lên; trên đây|⬆️ 🔢
+以下|trở xuống; dưới đây|⬇️ 🔢
+以外|ngoài ra, bên ngoài|🚧
+其他|(những) cái khác|🗃️ 👉
+别的|cái khác|👉 🎲
+员|người làm nghề (店员, 运动员)|🧑‍🔧
+子|đuôi danh từ (桌子, 杯子)|🔖
+园|vườn|🌳 🌷
+名单|danh sách tên|📋 📛
+不见|không thấy, biến mất|🫥 👀
+不行|không được|❌
+可|có thể; nhưng|👌 ↩️
+# 25|Nối câu
+如果|nếu|🤔 ➡️
+的话|nếu... (đặt cuối vế)|💭 ➡️
+只有|chỉ có|☝️ 🔑
+只要|chỉ cần|☝️ ✅
+不但|không những|➕ 📢
+而且|hơn nữa, mà còn|➕ ➕
+比如|ví dụ như|👉 📋
+可是|nhưng|↩️
+或|hoặc|🔀
+或者|hoặc là|🔀 🤷
+除了|ngoài, trừ|➖
+根据|căn cứ vào|📋 📐
+为(wèi)|vì, cho|🎁 👉
+为了|để, vì (mục đích)|🎯

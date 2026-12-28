@@ -10,9 +10,21 @@
   // Hình nhớ: emoji chính to ở giữa, emoji phụ nhỏ hơn, xoay nghiêng ở góc
   TheTu.hinh = (t, lop = '') => {
     if (t.tranh) return `<div class="hinh tranh ${lop}" aria-hidden="true"><img src="tranh/${encodeURIComponent(t.w)}.svg" alt="" loading="lazy" draggable="false"></div>`;
-    const [a, b] = NEN[bam(t.w) % NEN.length], h = t.hinh || [];
+    if (!t.hinh) return '';   // HSK4 trở lên chưa có hình: thẻ từ dùng ô ghép nghĩa từng chữ (htmlGhep)
+    const [a, b] = NEN[bam(t.w) % NEN.length], h = t.hinh;
     return `<div class="hinh n${h.length} ${lop}" style="background:linear-gradient(135deg,${a},${b})" aria-hidden="true">${h.map((m, i) => `<img class="e${i}" src="hinh/${m}.svg" alt="" loading="lazy" draggable="false">`).join('')}</div>`;
   };
+
+  // Ghép nghĩa: mỗi chữ một ô màu, kèm âm Hán Việt, nghĩa và từ khác có chữ đó
+  function htmlGhep(t) {
+    const g = window.Cap ? Cap.ghep(t) : [];
+    if (!g.length || (g.length === 1 && !g[0].vd.length)) return '';
+    return `<h4>${g.length > 1 ? 'Ghép nghĩa từng chữ' : 'Chữ này còn gặp trong'}</h4><div class="ghep">${g.map(x => {
+      const [a, b] = NEN[bam(x.c) % NEN.length];
+      return `<div><b class="zh" lang="zh-CN" style="background:linear-gradient(135deg,${a},${b})">${esc(x.c)}</b><span class="hv">${esc(x.hv)}</span>${g.length > 1 && x.nghia ? `<span class="gn">${esc(x.nghia)}</span>` : ''}
+        ${x.vd.map(v => `<small><span class="zh" lang="zh-CN">${esc(v[0])}</span> ${esc(v[1])}</small>`).join('')}</div>`;
+    }).join('')}</div>`;
+  }
 
   // Dữ liệu nét: tải từng chữ khi cần
   const NET = {};
@@ -36,7 +48,7 @@
     el.innerHTML = `<div class="netDau"><div class="khung"></div><div class="netTT"><b class="zh" lang="zh-CN">${esc(c)}</b><span class="soNet">…</span>
       <button class="vien vietLai">▶ Xem viết</button></div></div><div class="cacBuoc"></div>`;
     let d;
-    try { d = await taiNet(c); } catch (_) { el.querySelector('.soNet').textContent = 'Chưa tải được dữ liệu nét'; return; }
+    try { d = await taiNet(c); } catch (_) { el.querySelector('.soNet').textContent = 'Chữ này chưa có dữ liệu nét, hoặc mạng đang lỗi'; return; }
     el.querySelector('.soNet').textContent = d.strokes.length + ' nét';
     el.querySelector('.cacBuoc').innerHTML = buocNet(d);
     const khung = el.querySelector('.khung');
@@ -71,7 +83,8 @@
         <div class="chuLon zh" lang="zh-CN">${esc(t.w)}</div>
         <div><span class="py">${esc(t.py)}</span> <span class="hv">${esc(t.hv)}</span></div>
         <div class="ngLon">${esc(t.nghia)}</div>
-        <div class="canh">${esc(t.canh)}</div>
+        ${t.am ? `<div class="meo">Chữ này có nhiều âm. Ở đây đọc là <b>${esc(t.py)}</b>, giọng máy có thể đọc thành âm khác, hãy theo phiên âm.</div>` : ''}
+        ${t.canh ? `<div class="canh">${esc(t.canh)}</div>` : htmlGhep(t)}
         <div class="hang"><button class="vien" id="ngheThe">🔊 Nghe</button>${o.noiTheo ? '<button class="chinh" id="noiThe">🎤 Nói theo</button>' : ''}</div>
         <h4>Thứ tự nét <small>(chấm xanh: chỗ đặt bút · nét đỏ: nét đang viết)</small></h4>
         ${chu.map(c => `<div class="net" data-c="${esc(c)}"></div>`).join('')}

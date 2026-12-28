@@ -1,47 +1,41 @@
-// HSK1 · Luyện nói: học từ và ngữ pháp bằng cách nói to, ôn cách quãng, phân biệt mặt chữ giản thể.
-const D = window.HSK1, $ = id => document.getElementById(id);
+// Luyện nói tiếng Trung HSK1 đến HSK7–9: học từ và ngữ pháp bằng cách nói to, ôn cách quãng, phân biệt mặt chữ giản thể.
+const $ = id => document.getElementById(id);
 const MIC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const tron = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const ghiNK = (loai, nd, ct) => window.NhatKy && NhatKy.ghi(loai, nd, ct);
 
 /* ================= Dữ liệu tra cứu ================= */
-const TU = Object.fromEntries(D.TU.map(t => [t.w, t]));
-const CAU = {}; D.NP.forEach(n => n.cau.forEach(c => { c.np = n; CAU[c.zh] = c; }));
-const tuCuaBai = so => D.TU.filter(t => t.bai === so);
-const npCuaBai = so => D.NP.filter(n => n.bai === so);
+const { TU, CAU, chuCuaTu } = Cap;                                  // của mọi cấp đã tải; TU tra theo id từ
+let D = Cap.DL['1'];                                                // dữ liệu cấp đang chọn
+const tuCuaBai = so => D.tuBai[so] || [];
+const npCuaBai = so => D.npBai[so] || [];
 const cauCuaBai = so => npCuaBai(so).flatMap(n => n.cau);
-const chuCuaTu = t => [...Noi.chuanHoa(t.w)];                      // bỏ 儿 uốn lưỡi, khớp với t.sy
 const mucTu = t => ({ zh: t.w, sy: t.sy, chu: chuCuaTu(t) });
 const mucCau = c => ({ zh: c.zh, sy: c.sy });
-// Thông tin một chữ: phiên âm và nghĩa, lấy từ từ một chữ nếu có, không thì từ đầu tiên chứa chữ đó
-const INFO = {};
-for (const c of D.CHU) {
-  const mot = TU[c];
-  if (mot) { INFO[c] = { py: mot.sy[0], ng: mot.nghia, tu: mot }; continue; }
-  const t = D.TU.find(t => chuCuaTu(t).includes(c));
-  if (t) INFO[c] = { py: t.sy[chuCuaTu(t).indexOf(c)], ng: 'trong ' + t.w + ': ' + t.nghia, tu: t };
-}
+const mucCuaThe = id => id[0] === 'c' ? CAU[id.slice(2)] : TU[id.slice(2)];   // từ hoặc câu của một thẻ ôn
 
 /* ================= Lưu tiến độ (trên máy) ================= */
 const doc = (k, md) => { try { return JSON.parse(localStorage.getItem(k)) || md; } catch (_) { return md; } };
-const THE = doc('hsk1.the', {});   // id → { h: hộp (0–6), han: lúc đến hạn ôn, l: số lần, d: số lần đúng }
+const THE = doc('hsk1.the', {});   // id → { h: hộp (0–6), han: lúc đến hạn ôn, l: số lần, d: số lần đúng, c: cấp (không có = HSK1) }
 const DIEM = doc('hsk1.diem', {}); // id → điểm nói theo cao nhất
 const luu = () => { localStorage.setItem('hsk1.the', JSON.stringify(THE)); localStorage.setItem('hsk1.diem', JSON.stringify(DIEM)); };
 // Ôn cách quãng kiểu hộp Leitner: nói đúng thì lên hộp, giãn lịch ôn; sai thì về hộp 1, ôn lại ngay hôm nay
 const KHOANG = [0, 1, 2, 4, 7, 15, 30]; // ngày
 const NGAY = 864e5;
 function ghiThe(id, dung, goiY) {
-  const t = THE[id] || (THE[id] = { h: 0, l: 0, d: 0 });
+  const t = THE[id] || (THE[id] = { h: 0, l: 0, d: 0 }), m = mucCuaThe(id);
+  if (m && m.cap !== '1') t.c = m.cap;
   t.l++;
   if (dung) { t.d++; t.h = goiY ? Math.max(1, t.h) : Math.min(6, t.h + 1); t.han = Date.now() + (goiY ? 1 : KHOANG[t.h]) * NGAY; }
   else { t.h = 1; t.han = Date.now(); }
   luu();
 }
 const cuoiNgay = () => { const d = new Date(); d.setHours(23, 59, 59, 999); return +d; };
-const denHan = () => Object.entries(THE).filter(([, t]) => t.h >= 1 && t.han <= cuoiNgay()).sort((a, b) => a[1].han - b[1].han).map(([id]) => id);
+const denHan = () => Object.entries(THE).filter(([id, t]) => t.h >= 1 && t.han <= cuoiNgay() && mucCuaThe(id)).sort((a, b) => a[1].han - b[1].han).map(([id]) => id);
 const daNho = id => THE[id] && THE[id].h >= 2;
 const daHoc = id => THE[id] && THE[id].h >= 1;
+const soTuHoc = ma => Object.keys(THE).filter(id => id[0] === 'n' && THE[id].h >= 1 && (THE[id].c || '1') === ma).length;
 function capNhatSoOn() { const n = denHan().length; $('soOn').textContent = n ? (n > 99 ? '99+' : n) : ''; }
 
 /* ================= Khung trang ================= */
@@ -59,7 +53,7 @@ $('toc').setAttribute('aria-pressed', Noi.cham());
 function tieuDe(chinh, phu) { $('tieuDe').innerHTML = esc(chinh) + (phu ? `<small>${esc(phu)}</small>` : ''); }
 
 function ve() {
-  const tab = man.t === 'hoc' || man.t === 'luyen' || man.t === 'chon' ? (man.tu || 'bai') : man.t;
+  const tab = man.t.startsWith('kinh') ? 'bai' : man.t === 'hoc' || man.t === 'luyen' || man.t === 'chon' ? (man.tu || 'bai') : man.t;
   [...$('tab').children].forEach(b => b.toggleAttribute('aria-current', b.dataset.t === tab));
   $('lui').classList.toggle('an', !lichSu.length);
   capNhatSoOn();
@@ -71,6 +65,7 @@ function ve() {
   else if (man.t === 'luyen') veLuyen(nd);
   else if (man.t === 'chon') veChon(nd);
   else if (man.t === 'phat') vePhatAm(nd);
+  else if (man.t.startsWith('kinh')) Kinh.ve(nd);
 }
 
 function canhBao() {
@@ -80,28 +75,54 @@ function canhBao() {
   return ds.length ? `<div class="meo" id="canhBao">${ds.join('<br>')}</div>` : '';
 }
 
-/* ================= Danh sách bài ================= */
+/* ================= Chọn cấp, danh sách bài ================= */
+async function chonCap(ma) {
+  if (!Cap.DL[ma]) $('noiDung').innerHTML = `<div class="the trong">Đang tải ${esc(Cap.ten(ma))}…</div>`;
+  try { D = await Cap.tai(ma); localStorage.setItem('hsk.cap', ma); }
+  catch (e) { $('noiDung').innerHTML = `<div class="the trong">${esc(e.message)}. Kiểm tra mạng rồi thử lại.<br><button class="chinh" id="veLai" style="margin-top:10px">Quay lại</button></div>`; $('veLai').onclick = ve; return; }
+  ve();
+}
+const nhomMo = {};   // cấp → các nhóm bài đang mở
+function htmlBai(b) {
+  const ts = tuCuaBai(b.so), h = ts.filter(t => daHoc('n:' + t.id)).length, np = npCuaBai(b.so).length;
+  return `<div class="the bai" data-so="${b.so}">
+    <div class="so${h === ts.length ? ' xong' : ''}">${h === ts.length ? '✓' : b.so}</div>
+    <div class="nd"><b>Bài ${b.so}: ${esc(b.ten)}</b><small>${ts.length} từ${np ? ` · ${np} mẫu câu` : ''} · đã nói được ${h}/${ts.length} từ</small>
+    <div class="thanh"><i style="width:${100 * h / ts.length}%"></i></div></div>
+    <div class="vd zh">${ts.slice(0, 3).map(t => t.w).join(' ')}</div></div>`;
+}
 function veDanhSachBai(nd) {
-  tieuDe('HSK1 · Luyện nói', 'Nói to để nhớ từ và ngữ pháp');
-  const tuNho = D.TU.filter(t => daNho('n:' + t.w)).length, tuHoc = D.TU.filter(t => daHoc('n:' + t.w)).length;
-  const cauHoc = Object.keys(CAU).filter(z => daHoc('c:' + z)).length;
-  const chuHoc = D.CHU.filter(c => D.TU.some(t => daHoc('m:' + t.w) && t.w.includes(c))).length;
+  const C = Cap.DS.find(c => c.ma === D.ma);
+  tieuDe(C.ten + ' · Luyện nói', 'Nói to để nhớ từ và ngữ pháp');
+  const tuNho = D.TU.filter(t => daNho('n:' + t.id)).length, tuHoc = D.TU.filter(t => daHoc('n:' + t.id)).length;
+  const cau = new Set(D.NP.flatMap(n => n.cau.map(c => c.zh))), cauHoc = [...cau].filter(z => daHoc('c:' + z)).length;
+  const chuDoc = new Set(D.TU.filter(t => daHoc('m:' + t.id)).flatMap(t => [...t.w])), chuHoc = D.CHU.filter(c => chuDoc.has(c)).length;
+  // Cấp nhiều bài thì gập theo nhóm 10 bài, mở sẵn nhóm có bài đang học dở
+  let ds;
+  if (D.BAI.length <= 25) ds = D.BAI.map(htmlBai).join('');
+  else {
+    const dangHoc = D.BAI.findIndex(b => tuCuaBai(b.so).some(t => !daHoc('n:' + t.id)));
+    const mo = nhomMo[D.ma] = nhomMo[D.ma] || new Set([Math.max(0, Math.floor(dangHoc / 10))]);
+    ds = '';
+    for (let i = 0; i < D.BAI.length; i += 10) {
+      const bs = D.BAI.slice(i, i + 10), ts = bs.flatMap(b => tuCuaBai(b.so)), h = ts.filter(t => daHoc('n:' + t.id)).length;
+      ds += `<details class="nhomBai" data-n="${i / 10}"${mo.has(i / 10) ? ' open' : ''}><summary>Bài ${bs[0].so} đến ${bs[bs.length - 1].so}<small>đã nói được ${h}/${ts.length} từ</small></summary>${bs.map(htmlBai).join('')}</details>`;
+    }
+  }
   nd.innerHTML = canhBao() + `
+    <div id="chonCap" role="group" aria-label="Chọn cấp HSK">${Cap.DS.map(c => { const h = soTuHoc(c.ma); return `<button data-cap="${c.ma}"${c.ma === D.ma ? ' aria-current="true"' : ''}>${c.ten}<small>${h}/${c.tu.toLocaleString('vi-VN')} từ</small><div class="thanh"><i style="width:${100 * h / c.tu}%"></i></div></button>`; }).join('')}<button id="vaoKinh">🎓 Tốt nghiệp<small>${Kinh.daDoc()}/${Kinh.tongDoan} đoạn</small><div class="thanh"><i style="width:${100 * Kinh.daDoc() / Kinh.tongDoan}%"></i></div></button></div>
     <div class="tong">
-      <div><b>${tuHoc}<small>/300</small></b><small>từ đã nói được</small></div>
-      <div><b>${cauHoc}<small>/${Object.keys(CAU).length}</small></b><small>câu mẫu đã nói</small></div>
-      <div><b>${chuHoc}<small>/${D.CHU.length}</small></b><small>chữ đã đọc được</small></div>
+      <div><b>${tuHoc}<small>/${D.TU.length}</small></b><small>từ đã nói được</small></div>
+      <div><b>${cauHoc}<small>/${cau.size}</small></b><small>câu mẫu đã nói</small></div>
+      <div><b>${chuHoc}<small>/${D.CHU.length}</small></b><small>chữ ${D.ma === '1' ? '' : 'mới '}đã đọc được</small></div>
     </div>
-    ${tuNho ? `<div class="meo">Đã nhớ chắc (ôn đúng từ 2 lần trở lên): <b>${tuNho}</b> từ.</div>` : `<div class="meo"><b>Cách học:</b> mỗi bài có 4 bước. <b>Từ mới</b>: nghe và nói theo. <b>Nhớ từ</b>: thấy nghĩa tiếng Việt, tự nói ra tiếng Trung. <b>Mẫu câu</b>: nói theo rồi tự nói câu từ nghĩa tiếng Việt. <b>Mặt chữ</b>: chọn đúng chữ giữa các chữ trông giống nhau, nhìn chữ đọc to. Sau đó vào <b>Ôn tập</b> mỗi ngày.</div>`}
-    ${D.BAI.map(b => {
-      const ts = tuCuaBai(b.so), h = ts.filter(t => daHoc('n:' + t.w)).length;
-      return `<div class="the bai" data-so="${b.so}">
-        <div class="so${h === ts.length ? ' xong' : ''}">${h === ts.length ? '✓' : b.so}</div>
-        <div class="nd"><b>Bài ${b.so}: ${esc(b.ten)}</b><small>${ts.length} từ · ${npCuaBai(b.so).length} mẫu câu · đã nói được ${h}/${ts.length} từ</small>
-        <div class="thanh"><i style="width:${100 * h / ts.length}%"></i></div></div>
-        <div class="vd zh">${ts.slice(0, 3).map(t => t.w).join(' ')}</div></div>`;
-    }).join('')}
-    <p class="trong" style="padding:10px;font-size:13px">Danh sách 300 từ, chữ và câu ví dụ theo đề cương HSK 3.0 cấp 1 (2025) của Trung tâm Hợp tác Giáo dục Ngôn ngữ Trung Quốc. Tiến độ lưu trên máy này.</p>`;
+    ${tuNho ? `<div class="meo">Đã nhớ chắc (ôn đúng từ 2 lần trở lên): <b>${tuNho}</b> từ.</div>` : D.ma === '1' ? `<div class="meo"><b>Cách học:</b> mỗi bài có 4 bước. <b>Từ mới</b>: nghe và nói theo. <b>Nhớ từ</b>: thấy nghĩa tiếng Việt, tự nói ra tiếng Trung. <b>Mẫu câu</b>: nói theo rồi tự nói câu từ nghĩa tiếng Việt. <b>Mặt chữ</b>: chọn đúng chữ giữa các chữ trông giống nhau, nhìn chữ đọc to. Sau đó vào <b>Ôn tập</b> mỗi ngày.</div>`
+      : D.BAI.length > 25 ? `<div class="meo"><b>${C.ten}</b> xếp theo <b>họ chữ</b>: những từ cùng chứa một chữ học chung một bài, chữ sinh nhiều từ học trước. Biết nghĩa chữ gốc thì đoán được nghĩa từ mới.</div>` : ''}
+    ${ds}
+    <p class="trong" style="padding:10px;font-size:13px">Danh sách ${D.TU.length.toLocaleString('vi-VN')} từ, chữ và câu ví dụ theo đề cương HSK 3.0 ${D.ma === '7-9' ? 'cấp 7 đến 9 (đề cương gộp chung ba cấp này)' : 'cấp ' + D.ma} (2025) của Trung tâm Hợp tác Giáo dục Ngôn ngữ Trung Quốc. Tiến độ lưu trên máy này.</p>`;
+  nd.querySelectorAll('[data-cap]').forEach(el => el.onclick = () => chonCap(el.dataset.cap));
+  $('vaoKinh').onclick = () => di({ t: 'kinh' });
+  nd.querySelectorAll('.nhomBai').forEach(el => el.ontoggle = () => nhomMo[D.ma][el.open ? 'add' : 'delete'](+el.dataset.n));
   nd.querySelectorAll('.bai').forEach(el => el.onclick = () => di({ t: 'hoc', so: +el.dataset.so, buoc: 'tu' }));
 }
 
@@ -110,15 +131,16 @@ const BUOC = [['tu', 'Từ mới'], ['nho', 'Nhớ từ'], ['cau', 'Mẫu câu']
 function nutMic(id) { const d = DIEM[id]; return `<button class="mic" aria-label="Nói theo và chấm">${MIC}${d != null ? `<span class="d${d < 70 ? ' thap' : ''}">${d}</span>` : ''}</button>`; }
 function veBai(nd) {
   const b = D.BAI.find(x => x.so === man.so), ts = tuCuaBai(b.so);
-  tieuDe('Bài ' + b.so + ': ' + b.ten, ts.length + ' từ · ' + npCuaBai(b.so).length + ' mẫu câu');
-  let h = `<div id="buoc">${BUOC.map(([k, t]) => `<button data-b="${k}"${man.buoc === k ? ' aria-current' : ''}>${t}</button>`).join('')}</div>`;
+  tieuDe('Bài ' + b.so + ': ' + b.ten, Cap.ten(D.ma) + ' · ' + ts.length + ' từ' + (npCuaBai(b.so).length ? ' · ' + npCuaBai(b.so).length + ' mẫu câu' : ''));
+  const buoc = BUOC.filter(([k]) => k !== 'cau' || npCuaBai(b.so).length);
+  let h = `<div id="buoc" style="grid-template-columns:repeat(${buoc.length},1fr)">${buoc.map(([k, t]) => `<button data-b="${k}"${man.buoc === k ? ' aria-current' : ''}>${t}</button>`).join('')}</div>`;
   if (man.buoc === 'tu') {
-    h += `<div class="meo">Chạm vào từ để mở <b>thẻ từ</b>: hình nhớ, cảnh tưởng tượng và thứ tự nét. Bấm micro để <b>nói theo</b>: máy chấm đúng âm và đúng thanh điệu. Âm <b style="color:var(--warn)">Hán Việt</b> giúp đoán nghĩa và nhớ mặt chữ.</div>`;
-    h += ts.map(t => `<div class="the tu" data-w="${esc(t.w)}">${TheTu.hinh(t)}
-      <div class="nd"><div class="c zh" lang="zh-CN">${esc(t.w)}</div><div><span class="py">${esc(t.py)}</span><span class="hv">${esc(t.hv)}</span></div><div class="ng">${esc(t.nghia)}</div></div>${nutMic('t:' + t.w)}</div>`).join('');
+    h += `<div class="meo">Chạm vào từ để mở <b>thẻ từ</b>: ${ts[0].canh ? 'hình nhớ, cảnh tưởng tượng' : 'nghĩa ghép từ từng chữ'} và thứ tự nét. Bấm micro để <b>nói theo</b>: máy chấm đúng âm và đúng thanh điệu. Âm <b style="color:var(--warn)">Hán Việt</b> giúp đoán nghĩa và nhớ mặt chữ.</div>`;
+    h += ts.map(t => `<div class="the tu" data-id="${esc(t.id)}">${TheTu.hinh(t)}
+      <div class="nd"><div class="c zh" lang="zh-CN">${esc(t.w)}</div><div><span class="py">${esc(t.py)}</span><span class="hv">${esc(t.hv)}</span></div><div class="ng">${esc(t.nghia)}</div></div>${nutMic('t:' + t.id)}</div>`).join('');
     h += `<button class="chinh nutLon" data-b="nho">Tiếp: tự nói từ theo nghĩa ›</button>`;
   } else if (man.buoc === 'nho') {
-    const hoc = ts.filter(t => daHoc('n:' + t.w)).length;
+    const hoc = ts.filter(t => daHoc('n:' + t.id)).length;
     h += `<div class="the luyen"><div class="hoi vi">Nhìn nghĩa, nói ra tiếng Trung</div>
       <div class="phu">Máy hiện nghĩa tiếng Việt, bạn tự nhớ và nói to từ tiếng Trung. Nói sai thì từ đó quay lại cuối lượt. Từ nói đúng được đưa vào lịch Ôn tập.</div>
       <div class="phu">Đã nói được ${hoc}/${ts.length} từ của bài này.</div>
@@ -127,7 +149,7 @@ function veBai(nd) {
     h += `<div class="meo">Nghe và <b>nói theo</b> từng câu. Xong thì bấm <b>Tự nói câu</b> ở cuối: máy hiện câu tiếng Việt, bạn nói ra câu tiếng Trung theo mẫu.</div>`;
     h += npCuaBai(b.so).map(n => `<div class="the np"><h3>${esc(n.ten)}</h3><div class="ct zh">${esc(n.ct)}</div><div class="gt">${esc(n.gt)}</div>
       ${n.cau.map(c => `<div class="cau" data-z="${esc(c.zh)}"><div class="nd"><div class="z zh" lang="zh-CN">${esc(c.zh)}</div><div class="p">${esc(c.py)}</div><div class="v">${esc(c.vi)}</div></div>${nutMic('t:' + c.zh)}</div>`).join('')}</div>`).join('');
-    h += `<button class="chinh nutLon" id="batDauCau">Tự nói câu (${cauCuaBai(b.so).length} câu) ›</button>`;
+    if (cauCuaBai(b.so).length) h += `<button class="chinh nutLon" id="batDauCau">Tự nói câu (${cauCuaBai(b.so).length} câu) ›</button>`;
   } else if (man.buoc === 'mat') {
     const q = cauHoiChu(ts);
     h += `<div class="meo">Chỉ cần <b>nhận mặt chữ</b>, không cần viết. Hai cách luyện: chọn đúng chữ giữa các chữ trông giống nhau, và nhìn chữ rồi đọc to.</div>
@@ -139,8 +161,8 @@ function veBai(nd) {
   nd.innerHTML = h;
   nd.querySelectorAll('[data-b]').forEach(el => el.onclick = () => { man.buoc = el.dataset.b; ve(); scrollTo(0, 0); });
   nd.querySelectorAll('.tu').forEach(el => el.onclick = e => {
-    const t = TU[el.dataset.w];
-    const theo = t => noiTheo(mucTu(t), 't:' + t.w, t.w, t.py + ' · ' + t.nghia);
+    const t = TU[el.dataset.id];
+    const theo = t => noiTheo(mucTu(t), 't:' + t.id, t.w, t.py + ' · ' + t.nghia);
     if (e.target.closest('.mic')) theo(t);
     else TheTu.mo(t, ts, { noiTheo: theo, dong: () => { const y = scrollY; ve(); scrollTo(0, y); } });
   });
@@ -148,9 +170,9 @@ function veBai(nd) {
     const c = CAU[el.dataset.z];
     if (e.target.closest('.mic')) noiTheo(mucCau(c), 't:' + c.zh, c.zh, c.py + ' · ' + c.vi); else Noi.doc(c.zh, el);
   });
-  const bd = $('batDau'); if (bd) bd.onclick = () => batDauLuyen(tron(ts.map(t => 'n:' + t.w)), 'Nhớ từ · Bài ' + b.so);
+  const bd = $('batDau'); if (bd) bd.onclick = () => batDauLuyen(tron(ts.map(t => 'n:' + t.id)), 'Nhớ từ · Bài ' + b.so);
   const bc = $('batDauCau'); if (bc) bc.onclick = () => batDauLuyen(tron(cauCuaBai(b.so).map(c => 'c:' + c.zh)), 'Tự nói câu · Bài ' + b.so);
-  const dc = $('docChu'); if (dc) dc.onclick = () => batDauLuyen(tron(ts.map(t => 'm:' + t.w)), 'Đọc chữ · Bài ' + b.so);
+  const dc = $('docChu'); if (dc) dc.onclick = () => batDauLuyen(tron(ts.map(t => 'm:' + t.id)), 'Đọc chữ · Bài ' + b.so);
   const cc = $('chonChu'); if (cc) cc.onclick = () => di({ t: 'chon', ds: tron(cauHoiChu(ts)).slice(0, 15), i: 0, dung: 0, tieuDe: 'Chọn đúng chữ · Bài ' + b.so, tu: 'bai' });
 }
 
@@ -162,7 +184,7 @@ function noiTheo(muc, id, chu, phu) {
     <div class="hoi zh" lang="zh-CN" style="font-size:${[...chu].length > 4 ? 30 : 52}px;padding-top:6px">${esc(chu)}</div><div class="phu">${esc(phu)}</div>
     <div id="vungNoi"></div><button class="nhat" id="dong">Đóng</button></div>`;
   document.body.appendChild(lop);
-  const dong = () => { if (Noi.dangNghe()) Noi.dung(); lop.remove(); if (man.t === 'hoc' || man.t === 'phat') { const y = scrollY; ve(); scrollTo(0, y); } };
+  const dong = () => { if (Noi.dangNghe()) Noi.dung(); lop.remove(); if (man.t === 'hoc' || man.t === 'phat' || man.t === 'kinhDoan') { const y = scrollY; ve(); scrollTo(0, y); } };
   lop.onclick = e => { if (e.target === lop) dong(); };
   lop.querySelector('#dong').onclick = dong;
   const chay = async () => {
@@ -214,7 +236,7 @@ function htmlKetQua(kq, muc, o) {
 function veDuongThanh(vung, kq) { const cv = vung.querySelector('canvas'); if (cv && kq.thanh && kq.thanh.syl) Noi.veThanh(cv, kq.thanh.syl); }
 
 /* ================= Phiên luyện nói (nhớ từ, tự nói câu, đọc chữ, ôn tập) ================= */
-// id: 'n:từ' (thấy nghĩa → nói), 'm:từ' (thấy chữ → đọc), 'c:câu' (thấy câu tiếng Việt → nói câu)
+// id: 'n:id từ' (thấy nghĩa → nói), 'm:id từ' (thấy chữ → đọc), 'c:câu' (thấy câu tiếng Việt → nói câu)
 function batDauLuyen(ds, ten, tu) {
   if (!ds.length) return;
   di({ t: 'luyen', ds, i: 0, dung: 0, lan: 0, saiLai: new Set(), ten, goiY: 0, kq: null, tu: tu || (man.t === 'on' ? 'on' : man.t === 'chu' ? 'chu' : 'bai') });
@@ -241,7 +263,8 @@ function veLuyen(nd) {
   let hoi, goi = [];
   if (d.loai === 'n') {
     hoi = `${TheTu.hinh(d.t, 'vua')}<div class="hoi vi" style="padding-top:8px">${esc(d.ng)}</div><div class="phu">Nói từ tiếng Trung có nghĩa này (${d.muc.sy.length} âm tiết)</div>`;
-    goi = ['Cảnh: ' + d.t.canh, 'Hán Việt: ' + d.t.hv, d.py];
+    const gh = Cap.ghep(d.t);
+    goi = [d.t.canh ? 'Cảnh: ' + d.t.canh : gh.length > 1 && gh.every(x => x.nghia) && 'Ghép nghĩa: ' + gh.map(x => x.nghia).join(' + '), 'Hán Việt: ' + d.t.hv, d.py].filter(Boolean);
   } else if (d.loai === 'm') {
     hoi = `<div class="hoi zh" lang="zh-CN">${esc(d.zh)}</div><div class="phu">Đọc to chữ này</div>`;
     goi = ['Nghĩa: ' + d.ng, d.py];
@@ -316,7 +339,7 @@ function veOn(nd) {
       <div class="tong" style="grid-template-columns:repeat(6,1fr);margin-top:8px">${hop.map((n, i) => `<div><b>${n}</b><small>hộp ${i + 1}</small></div>`).join('')}</div></div>` : '') +
     (tong ? `<button class="vien nutLon" id="onTron">Ôn ngẫu nhiên 20 mục đã học</button>` : '');
   const b = $('onNgay'); if (b) b.onclick = () => batDauLuyen(tron(ds.slice(0, 30)), 'Ôn hôm nay', 'on');
-  const r = $('onTron'); if (r) r.onclick = () => batDauLuyen(tron(Object.keys(THE).filter(id => THE[id].h >= 1)).slice(0, 20), 'Ôn ngẫu nhiên', 'on');
+  const r = $('onTron'); if (r) r.onclick = () => batDauLuyen(tron(Object.keys(THE).filter(id => THE[id].h >= 1 && mucCuaThe(id))).slice(0, 20), 'Ôn ngẫu nhiên', 'on');
 }
 
 /* ================= Chữ dễ nhầm ================= */
@@ -335,11 +358,11 @@ function cauHoiChu(dsTu) {
   return ra;
 }
 function veChu(nd) {
-  tieuDe('Chữ dễ nhầm', D.GIONG.length + ' nhóm chữ HSK1 trông giống nhau');
-  nd.innerHTML = `<div class="meo">Mỗi nhóm là các chữ HSK1 trông gần giống nhau. Chạm vào chữ để nghe từ chứa chữ đó. Nhìn kỹ chỗ khác nhau: một nét, một bộ, vị trí của bộ.</div>
+  tieuDe('Chữ dễ nhầm', Cap.ten(D.ma) + ' · ' + D.GIONG.length + ' nhóm chữ trông giống nhau');
+  nd.innerHTML = `<div class="meo">Mỗi nhóm là các chữ trông gần giống nhau${D.ma === '1' ? '' : ', có ít nhất một chữ mới của ' + Cap.ten(D.ma)}. Muốn xem cấp khác thì đổi cấp ở tab Bài học. Chạm vào chữ để nghe từ chứa chữ đó. Nhìn kỹ chỗ khác nhau: một nét, một bộ, vị trí của bộ.</div>
     <button class="chinh nutLon" id="luyenHet">Luyện chọn chữ (15 câu ngẫu nhiên)</button>
-    ${D.GIONG.map(g => `<div class="the"><div class="nhom">${g.map(c => { const f = INFO[c] || {}; return `<div class="o" data-c="${c}"><b class="zh" lang="zh-CN">${c}</b><span class="p">${esc(f.py || '')}</span><small>${esc(f.ng || '')}</small></div>`; }).join('')}</div></div>`).join('')}`;
-  nd.querySelectorAll('.o').forEach(el => el.onclick = () => { const f = INFO[el.dataset.c]; Noi.doc(f && f.tu ? f.tu.w : el.dataset.c, el); });
+    ${D.GIONG.map(g => `<div class="the"><div class="nhom">${g.map(c => { const f = D.INFO[c] || {}; return `<div class="o" data-c="${c}"><b class="zh" lang="zh-CN">${c}</b><span class="p">${esc(f.py || '')}</span><small>${esc(f.ng || '')}</small></div>`; }).join('')}</div></div>`).join('')}`;
+  nd.querySelectorAll('.o').forEach(el => el.onclick = () => { const f = D.INFO[el.dataset.c]; Noi.doc(f ? f.w : el.dataset.c, el); });
   $('luyenHet').onclick = () => di({ t: 'chon', ds: tron(cauHoiChu(D.TU)).slice(0, 15), i: 0, dung: 0, tieuDe: 'Chọn đúng chữ', tu: 'chu' });
 }
 function veChon(nd) {
@@ -364,18 +387,27 @@ function veChon(nd) {
     const ok = b.dataset.c === q.c;
     if (ok) Q.dung++; else (Q.sai = Q.sai || []).push(b.dataset.c + '→' + q.c);
     nd.querySelectorAll('.luaChon button').forEach(x => {
-      const f = INFO[x.dataset.c] || {};
+      const f = D.INFO[x.dataset.c] || {};
       x.classList.toggle('dung', x.dataset.c === q.c); if (x === b && !ok) x.classList.add('sai');
       x.insertAdjacentHTML('beforeend', `<small>${esc(f.py || '')}</small>`);
     });
-    const f = INFO[q.c] || {};
+    const f = D.INFO[q.c] || {};
     $('sau').innerHTML = `<div class="kq ${ok ? 'dung' : 'sai'}"><div class="tieuDe">${ok ? '✓ Đúng' : '✗ Chữ đúng là ' + q.c}</div>
       <div class="zh" style="font-size:28px">${esc(q.t.w)}</div><div>${esc(q.c)} ${esc(f.py || '')}: ${esc(f.ng || '')}</div>
-      ${!ok ? `<div>${esc(b.dataset.c)} ${esc((INFO[b.dataset.c] || {}).py || '')}: ${esc((INFO[b.dataset.c] || {}).ng || '')}</div>` : ''}</div>
+      ${!ok ? `<div>${esc(b.dataset.c)} ${esc((D.INFO[b.dataset.c] || {}).py || '')}: ${esc((D.INFO[b.dataset.c] || {}).ng || '')}</div>` : ''}</div>
       <div class="hang"><button class="chinh" id="tiep">Tiếp ›</button></div>`;
     Noi.doc(q.t.w);
     $('tiep').onclick = () => { Q.i++; Q.daChon = false; ve(); scrollTo(0, 0); };
   });
 }
 
-ve();
+// Mở app: tải cấp đang chọn và những cấp có mục phải ôn, rồi vẽ
+(async () => {
+  const chon = localStorage.getItem('hsk.cap') || '1', can = new Set([chon, ...Object.values(THE).map(t => t.c || '1')]);
+  const loi = [];
+  if (can.size > 1 || chon !== '1') $('noiDung').innerHTML = '<div class="the trong">Đang tải…</div>';
+  await Promise.all([...can].filter(ma => Cap.DS.some(c => c.ma === ma)).map(ma => Cap.tai(ma).catch(e => loi.push(e.message))));
+  D = Cap.DL[chon] || D;
+  ve();
+  if (loi.length) $('noiDung').insertAdjacentHTML('afterbegin', `<div class="meo">${loi.map(esc).join('. ')}. Mục ôn của cấp đó tạm chưa hiện, mở lại app khi có mạng.</div>`);
+})();

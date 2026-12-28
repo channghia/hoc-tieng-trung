@@ -1,0 +1,217 @@
+# Ngữ pháp HSK5. Mỗi điểm: "## bài|tên|công thức|giải thích", sau đó "chữ Hán|nghĩa".
+# Điểm ngữ pháp và câu ví dụ lấy từ đề cương HSK 3.0 (2025), nghĩa và giải thích tiếng Việt soạn thêm.
+
+## 1|Đuôi 头|—头|石头, 里头, 木头: 头 gắn sau danh từ hoặc từ chỉ phía, đọc nhẹ.
+那块石头上刻着一些汉字。|Trên tảng đá kia khắc vài chữ Hán.
+那本书里头是不是有一封信？|Trong quyển sách kia có phải có một bức thư không?
+## 2|彼此, 如此, 本|彼此、如此、本|彼此 lẫn nhau; 如此 như thế; 本 + danh từ: "… này, của chúng tôi" trong thông báo.
+本规定自明日起正式实施。|Quy định này chính thức thực hiện từ ngày mai.
+本次列车开往北京西站。|Chuyến tàu này chạy đến ga Tây Bắc Kinh.
+## 3|Lượng từ HSK5|册、朵、届、颗、匹、行、架、群、支、根、批、束、副、集、周|届 khóa, kỳ; 批 lô, tốp; 群 đàn, đám; 颗 hạt, viên; 束 bó; 架 cỗ máy; 支 cây bút, đội; 副 bộ, đôi.
+这届会议讨论了许多重要的话题。|Hội nghị khóa này thảo luận nhiều chủ đề quan trọng.
+王经理正在培训这批新员工。|Giám đốc Vương đang đào tạo tốp nhân viên mới này.
+地球绕太阳一周需要一年。|Trái Đất quay quanh Mặt Trời một vòng mất một năm.
+## 4|看一眼: liếc nhìn một cái|眼|眼 làm lượng từ cho cái nhìn.
+新娘看了一眼新郎，害羞得低下了头。|Cô dâu nhìn chú rể một cái rồi thẹn thùng cúi đầu.
+## 5|过于, 相当, 格外, 极其|过于、相当、较1、可2、格外、极其|过于 quá mức; 相当 khá là; 较 tương đối; 格外 đặc biệt; 极其 cực kỳ; 可…了 nhấn mạnh.
+他在面试时过于紧张，连话都说不清楚了。|Anh ấy quá căng thẳng khi phỏng vấn, nói cũng không rõ.
+如何才能在短期内较快地提高中文水平？|Làm sao để nâng trình độ tiếng Trung tương đối nhanh trong thời gian ngắn?
+那家公司今年推出的新产品可受欢迎了。|Sản phẩm mới công ty đó ra năm nay được ưa chuộng lắm.
+## 6|时刻, 曾经, 始终, 即将, 尽快|时刻、曾经、立刻、连忙、始终、早已、即将、急忙、渐渐、尽快、早晚|时刻 mọi lúc; 曾经 đã từng; 始终 trước sau; 即将 sắp; 渐渐 dần dần; 尽快 càng sớm càng tốt.
+父母要时刻关心孩子的心理健康。|Bố mẹ phải luôn quan tâm sức khỏe tâm lý của con.
+他们的婚礼即将在下个月举行。|Đám cưới của họ sắp tổ chức vào tháng sau.
+医生建议他尽快接受手术治疗。|Bác sĩ khuyên anh ấy sớm phẫu thuật.
+## 7|老是, 通常, 时常|老是、通常、时常|老是 cứ hay (thường có ý chê); 通常 thông thường; 时常 luôn luôn, hay.
+他最近老是熬夜，所以脸色很不好。|Dạo này anh ấy cứ thức khuya, nên sắc mặt rất kém.
+旅行社通常在寒暑假生意更好。|Công ty du lịch thường đông khách hơn vào nghỉ đông và nghỉ hè.
+## 9|尽量, 亲自|尽量、亲自|尽量 cố hết mức; 亲自 đích thân.
+冬天尽量少吃雪糕，容易着凉。|Mùa đông cố gắng ăn ít kem thôi, dễ bị lạnh.
+这些点心是我亲自为你做的。|Mấy món bánh này là đích thân tôi làm cho bạn.
+## 10|便, 一旦|便、一旦|便 là 就 trong văn viết; 一旦 một khi.
+会议一结束，我便赶回公司了。|Họp vừa xong là tôi vội về công ty ngay.
+这个学生很聪明，一教便懂。|Học sinh này rất thông minh, dạy một lần là hiểu.
+## 11|似乎, 仿佛: dường như|似乎、仿佛|Đều là "hình như, dường như"; 仿佛 hay đi với 似的.
+这家便利店似乎两周前就关门了。|Cửa hàng tiện lợi này hình như đóng cửa từ hai tuần trước rồi.
+我们仿佛在哪儿见过似的。|Chúng ta dường như đã gặp nhau ở đâu đó.
+## 12|毕竟, 居然, 简直, 绝对, 反而|毕竟、居然、反正、根本、果然、简直、绝对、的确、反而、白、刚好、可3|毕竟 dù sao cũng; 居然 không ngờ lại; 反正 đằng nào cũng; 果然 quả nhiên; 简直 quả thực; 绝对 tuyệt đối.
+这么冷的天他居然没穿外套。|Trời lạnh thế này mà anh ấy lại không mặc áo khoác.
+这简直是在开玩笑！|Đây quả thực là đùa giỡn!
+老张这个人绝对可靠。|Ông Trương này tuyệt đối đáng tin.
+## 13|自从: kể từ khi|自从|自从 + mốc trong quá khứ (+ 以后).
+自从和丈夫离了婚，她一个人去了很多地方旅行。|Từ khi ly hôn với chồng, cô ấy một mình đi du lịch nhiều nơi.
+自从进入大学，每次与就业有关的讲座他都会参加。|Từ khi vào đại học, buổi nói chuyện nào về việc làm anh ấy cũng dự.
+## 14|朝, 沿着: hướng về, dọc theo|朝、沿（着）|朝 + hướng + động từ; 沿着 + đường, bờ.
+冬天许多鸟都会朝南方温暖的地方飞去。|Mùa đông nhiều loài chim bay về phương Nam ấm áp.
+老人沿着墙边种了很多花。|Cụ già trồng rất nhiều hoa dọc theo chân tường.
+## 15|替, 同, 较|替、同1、较2|替 thay cho ai; 同 cùng với; 较 so với (văn viết).
+我出差期间，同事替我照顾我的宠物。|Trong lúc tôi đi công tác, đồng nghiệp chăm thú cưng giúp tôi.
+今年的放假时间较去年稍有变化。|Thời gian nghỉ năm nay thay đổi chút ít so với năm ngoái.
+## 17|凭: dựa vào|凭|凭 + bằng chứng, năng lực, giấy tờ.
+她凭这部电影成为了今年的最佳导演。|Cô ấy nhờ bộ phim này trở thành đạo diễn xuất sắc nhất năm nay.
+凭这张票，你可以免费参观这场展览。|Với tấm vé này, bạn có thể xem triển lãm miễn phí.
+## 18|据: theo (nguồn tin)|据|据 + 我观察 / 数据 / 报道: nêu nguồn của thông tin.
+据我们掌握的数据，这个地区的石油资源十分丰富。|Theo số liệu chúng tôi nắm được, tài nguyên dầu mỏ vùng này rất dồi dào.
+据我观察，这个问题不难解决。|Theo tôi quan sát, vấn đề này không khó giải quyết.
+## 19|依据: căn cứ theo|依据|Trang trọng, hay dùng với luật, tiêu chuẩn, thực tế.
+法律的修改应当依据社会现实。|Sửa đổi luật pháp phải căn cứ vào thực tế xã hội.
+企业要依据消费者的需求研发新产品。|Doanh nghiệp phải dựa vào nhu cầu người tiêu dùng để nghiên cứu sản phẩm mới.
+## 20|以及, 同: và|以及、同2|以及 nối phần cuối của một danh sách, phần sau thường phụ hơn.
+他负责项目的设计、执行以及最终的总结工作。|Anh ấy phụ trách thiết kế, thực hiện và tổng kết cuối cùng của dự án.
+这项比赛要求孩子同家长一起参加。|Cuộc thi này yêu cầu trẻ tham gia cùng phụ huynh.
+## 21|从而, 可见, 假如, 总之|从而、可见、假如、总之|从而 từ đó mà; 可见 có thể thấy; 假如 giả như; 总之 tóm lại.
+他每天都工作到很晚，可见他十分热爱这份工作。|Ngày nào anh ấy cũng làm việc đến khuya, đủ thấy anh ấy rất yêu công việc này.
+假如让我重新选择，我还是会选择医学专业。|Giả như được chọn lại, tôi vẫn chọn ngành y.
+假如你有机会出国旅行，你最想去哪个国家？|Nếu có cơ hội đi nước ngoài, bạn muốn đến nước nào nhất?
+## 22|像……似的: như thể|似的|像 + hình ảnh + 似的 (shìde).
+她笑得像个孩子似的。|Cô ấy cười như một đứa trẻ.
+他们讨论得很激烈，像是要吵起来似的。|Họ thảo luận rất gay gắt, như sắp cãi nhau đến nơi.
+## 23|A来A去: … đi … lại|A来A去|Lặp nhiều lần một hành động.
+我们争来争去，还是没找到最佳方案。|Chúng tôi tranh cãi mãi vẫn chưa tìm ra phương án tốt nhất.
+他工作很忙，经常在国内外飞来飞去。|Anh ấy rất bận, thường xuyên bay đi bay lại trong và ngoài nước.
+## 25|A着A着: đang … thì|A着A着|Đang làm dở thì việc khác xảy ra.
+我今天太困了，写着写着作业就睡着了。|Hôm nay tôi buồn ngủ quá, đang viết bài thì ngủ mất.
+他走着走着，突然发现自己迷路了。|Anh ấy đang đi thì chợt nhận ra mình lạc đường.
+## 26|没A没B|没A没B|没日没夜 không kể ngày đêm; 没大没小 không biết trên dưới.
+你这样没日没夜地工作，身体早晚会出问题的。|Bạn làm việc không kể ngày đêm thế này, sớm muộn cơ thể cũng có vấn đề.
+这孩子说话没大没小，父母必须要好好教育。|Đứa bé này nói năng không biết trên dưới, bố mẹ phải dạy bảo cẩn thận.
+## 27|说A就A: nói là làm|说A就A|Quyết định xong làm ngay.
+越来越多的年轻人选择说走就走的旅行。|Ngày càng nhiều người trẻ chọn kiểu du lịch nói đi là đi.
+他总是说干就干，从不浪费时间。|Anh ấy luôn nói là làm, không bao giờ phí thời gian.
+## 28|不得了|不得了|Đứng một mình: nguy rồi. Sau 得: vô cùng.
+他最近的表现好得不得了，老师都说他进步很大。|Gần đây cậu ấy thể hiện cực kỳ tốt, thầy cô đều nói tiến bộ nhiều.
+不得了了，厨房着火了！|Nguy rồi, bếp cháy rồi!
+## 29|用不着: không cần|用不着|Khẩu ngữ, như 不用.
+这点儿小病，用不着去医院。|Bệnh vặt thế này không cần đi bệnh viện.
+我们还有时间，你现在用不着着急。|Chúng ta còn thời gian, giờ bạn không cần sốt ruột.
+## 30|从……来看: xét từ|从……来看|Nêu góc nhìn hay căn cứ.
+从这次的考试成绩来看，大家都付出了很多努力。|Xét từ kết quả thi lần này, mọi người đều đã rất nỗ lực.
+从长远来看，掌握一门外语对个人发展很有帮助。|Về lâu dài, nắm vững một ngoại ngữ rất có ích cho sự phát triển cá nhân.
+## 31|A的A，B的B|A的A，B的B|Trong một nhóm, cái thì thế này, cái thì thế kia.
+这些汉字写得大的大、小的小，一点儿也不整齐。|Mấy chữ Hán này viết chữ to chữ nhỏ, chẳng ngay ngắn chút nào.
+广场上孩子们跑的跑，跳的跳，热闹极了。|Trên quảng trường bọn trẻ đứa chạy đứa nhảy, náo nhiệt vô cùng.
+## 33|(自)……以来: từ … đến nay|（自）……以来|Từ mốc quá khứ kéo dài đến hiện tại.
+自改革开放以来，中国社会发生了巨大的改变。|Từ cải cách mở cửa đến nay, xã hội Trung Quốc thay đổi to lớn.
+外公去世以来，我时常梦到他。|Từ khi ông ngoại mất, tôi hay mơ thấy ông.
+## 34|由……组成: gồm, do … hợp thành|由……组成|Tổng thể 由 các phần 组成.
+本课程由理论学习和实践操作两部分内容组成。|Khóa học này gồm hai phần: học lý thuyết và thực hành.
+项目团队由三位工程师组成。|Nhóm dự án gồm ba kỹ sư.
+## 35|X也不是，Y也不是|X也不是，Y也不是|Làm thế nào cũng không xong, lúng túng.
+马上就要面试了，他紧张得坐也不是，站也不是。|Sắp phỏng vấn rồi, anh ấy hồi hộp đứng ngồi không yên.
+公司已经三个月没有发工资了，他走也不是，留也不是，不知道怎么办好。|Công ty ba tháng chưa trả lương, anh ấy đi không được, ở cũng không xong, chẳng biết làm sao.
+## 36|X也X不得，Y也Y不得|X也X不得，Y也Y不得|Cả hai cách đều không làm được.
+对这个孩子他实在没办法，打也打不得，说也说不得。|Anh ấy hết cách với đứa bé này, đánh không được, mắng cũng không xong.
+听到消息后，她哭也哭不得，笑也笑不得。|Nghe tin xong, cô ấy dở khóc dở cười.
+## 37|X是它，Y也是它|X是它，Y也是它|Tốt xấu gì cũng là nó.
+好是它，坏也是它，你没有别的选择。|Tốt cũng là nó, xấu cũng là nó, bạn không có lựa chọn khác.
+成功是它，失败也是它，这个决定我绝对不后悔。|Thành cũng vậy, bại cũng vậy, tôi tuyệt đối không hối hận về quyết định này.
+## 38|X着也是X着|X着也是X着|Đằng nào cũng đang bỏ không, chi bằng…
+闲着也是闲着，明天我准备把车库打扫一遍。|Rảnh cũng là rảnh, mai tôi định quét dọn gara một lượt.
+那辆旧车你很少开，放着也是放着，要不卖了吧。|Chiếc xe cũ đó bạn ít đi, để không cũng thế, hay là bán đi.
+## 39|不管怎么说: dù nói thế nào|不管怎样说|Kết luận bất chấp mọi lý lẽ.
+不管怎么说，健康才是最重要的，要注意身体。|Dù sao thì sức khỏe vẫn quan trọng nhất, phải giữ gìn cơ thể.
+不管怎么说，用打骂的方法教育孩子是不对的。|Dù nói thế nào, dạy con bằng đánh mắng là không đúng.
+## 41|真有你的: bạn giỏi thật|真有你/他/她的|Khen, đôi khi mỉa.
+真有你的，这么难的题目都做对了！|Bạn giỏi thật, đề khó thế mà làm đúng hết!
+真有他的，一个人爬上了这么高的山！|Cậu ấy giỏi thật, một mình leo lên ngọn núi cao thế này!
+## 42|X什么X: … cái gì mà …|X什么X|Mắng, ngăn lại.
+吵什么吵，公共场所禁止大声说话！|Ồn ào cái gì, nơi công cộng cấm nói to!
+玩什么玩，作业还没写完呢！|Chơi bời gì, bài tập còn chưa xong kìa!
+## 43|什么X不X的|什么X不X（的）|Có gì mà … với không …
+什么谢不谢的，我们之间不用这么客气。|Cảm ơn gì chứ, giữa chúng ta không cần khách sáo thế.
+什么麻烦不麻烦的，朋友之间互相帮忙是应该的。|Phiền gì mà phiền, bạn bè giúp nhau là chuyện nên làm.
+## 44|不X白不X: tội gì không|不X白不X|Có lợi mà không làm thì phí.
+音乐会的门票是客户赠送的，咱们不听白不听。|Vé hòa nhạc khách hàng tặng, không nghe thì phí.
+这件衣服难得打折，不买白不买。|Áo này hiếm khi giảm giá, không mua thì phí.
+## 45|X来X去，都是 / 就是……|X来X去，都是/就是……|… mãi rồi vẫn chỉ …
+听来听去，都是一些差不多的意见。|Nghe đi nghe lại, toàn những ý kiến na ná nhau.
+大家商量来商量去，就是想不出什么好办法。|Mọi người bàn mãi mà vẫn không nghĩ ra cách nào hay.
+## 46|……什么就是什么|动词+什么（就）是什么|… gì là nấy.
+孩子长大了，不像以前，父母说什么就是什么。|Con lớn rồi, không như trước kia bố mẹ nói gì nghe nấy.
+工作要按照公司的规定执行，不能你想什么就是什么。|Công việc phải làm theo quy định công ty, không thể thích gì là làm nấy.
+## 47|Nhiều trạng ngữ liền nhau|多项状语|Thứ tự thường gặp: mục đích, thời gian, với ai, nơi chốn, cách thức, rồi động từ.
+他为了锻炼身体每天早上在公园里跑步。|Để rèn luyện sức khỏe, sáng nào anh ấy cũng chạy bộ trong công viên.
+他昨天晚上一个人在图书馆认真地复习了三个小时。|Tối qua một mình anh ấy chăm chú ôn bài ba tiếng ở thư viện.
+## 49|……不得: không được phép, không nên|动词+得/不得|Động từ + 不得: làm thì hỏng việc.
+伤害人的玩笑可开不得。|Trò đùa làm tổn thương người khác thì không được đùa.
+写论文这件事情急不得，你得多看多想。|Viết luận văn không vội được, bạn phải đọc nhiều nghĩ nhiều.
+## 50|……得不得了: vô cùng|形容词/心理动词+得+不得了|Tính từ, cảm xúc + 得不得了.
+收到大学的录取通知书，她激动得不得了。|Nhận giấy báo trúng tuyển đại học, cô ấy xúc động vô cùng.
+听到父亲被送去急诊的消息，她担心得不得了。|Nghe tin bố được đưa đi cấp cứu, cô ấy lo lắng vô cùng.
+## 51|Hướng chỉ trạng thái: 起来, 过来, 下来|趋向补语的引申用法：表示状态意义：动词/形容词+下来/下去/起来/过来/过去|起来 gom lại; 过来 trở về trạng thái tốt (醒过来); 过去 mất đi (昏过去); 下来 dần lắng, dừng lại.
+该睡觉了，快把你的玩具收拾起来。|Đến giờ ngủ rồi, mau dọn đồ chơi của con lại.
+在医生们的努力下，病人终于醒过来了。|Nhờ nỗ lực của các bác sĩ, bệnh nhân cuối cùng đã tỉnh lại.
+## 52|得 + cụm động từ|动词/形容词+得+动词短语|Đến mức làm gì.
+孩子们玩儿得忘了时间，直到天黑才回家。|Bọn trẻ chơi đến quên cả thời gian, tối mịt mới về nhà.
+面对自己喜欢的明星，他紧张得说不出话。|Trước ngôi sao mình thích, anh ấy hồi hộp không nói nên lời.
+## 53|得 + cả một vế câu|动词/形容词+得+主谓短语|Đến mức ai đó ra sao.
+他跑得全身是汗，终于按时到了公司。|Anh ấy chạy đến toàn thân đẫm mồ hôi, cuối cùng đến công ty đúng giờ.
+天气热得大家都不想出门。|Trời nóng đến nỗi ai cũng không muốn ra ngoài.
+## 54|得 + thành ngữ|动词/形容词+得+固定短语|上气不接下气 thở không ra hơi; 满头大汗 mồ hôi đầy đầu.
+快上课了，他跑得上气不接下气。|Sắp vào học, cậu ấy chạy đến thở không ra hơi.
+为了准备年夜饭，她累得满头大汗。|Để chuẩn bị bữa cơm tất niên, cô ấy mệt đến mồ hôi nhễ nhại.
+## 55|有着: có (văn viết)|表示存在、具有：主语+有+着+宾语|有着 + danh từ trừu tượng: quan hệ, mâu thuẫn, ý nghĩa.
+尽管是兄弟，但是他们心里有着很深的矛盾。|Tuy là anh em nhưng trong lòng họ có mâu thuẫn rất sâu.
+两国之间有着长期友好的关系。|Hai nước có quan hệ hữu nghị lâu dài.
+## 57|Động từ + 有|表示附着：主语+动词+有+宾语|挂有, 写有, 设有: trên đó có gắn, có ghi.
+门关着，墙上挂有“暂停营业”的牌子。|Cửa đóng, trên tường treo tấm biển "Tạm ngừng kinh doanh".
+这本书的第一页写有作者的名字。|Trang đầu quyển sách này ghi tên tác giả.
+## 58|把 + 一 + động từ|主语+把+宾语+一+动词|Một động tác nhanh, dứt khoát rồi sang việc khác.
+孩子把书包一扔，坐在地上哭了起来。|Đứa bé vứt cặp cái phịch, ngồi xuống đất khóc.
+经理把任务一说，员工们就开始干活了。|Giám đốc vừa giao việc xong, nhân viên bắt đầu làm ngay.
+## 59|把 với hai tân ngữ|主语+把+宾语1+动词+宾语2|把 + thứ này + động từ + thứ kia / người nhận.
+他把存款都买车了。|Anh ấy đem hết tiền tiết kiệm mua xe rồi.
+我把父母给的生活费借朋友了。|Tôi đem tiền sinh hoạt bố mẹ cho đưa bạn vay rồi.
+## 60|Hai động từ liền nhau có quan hệ nhân quả|前后两个动词性词语具有因果、转折、条件关系|Không cần từ nối, tự hiểu "nên, mà".
+她丈夫生病住院了。|Chồng cô ấy bị ốm phải nằm viện.
+王经理开会忘了带会议资料。|Giám đốc Vương đi họp mà quên mang tài liệu.
+## 61|他高我一头: so sánh không dùng 比|A+形容词+B+数量补语|A + tính từ + B + mức chênh. Văn viết hoặc rút gọn.
+他高我一头。|Anh ấy cao hơn tôi một cái đầu.
+姐姐重我两公斤。|Chị nặng hơn tôi hai cân.
+## 62|被……给……|主语+被/叫/让+宾语+给+动词+其他成分|Thêm 给 trước động từ cho giọng khẩu ngữ, nghĩa không đổi.
+我新买的衣服被他给洗坏了。|Bộ quần áo mới của tôi bị anh ấy giặt hỏng rồi.
+她的帽子叫风给吹跑了。|Mũ của cô ấy bị gió thổi bay mất rồi.
+## 63|……，便……|……，便……|便 = 就 trong văn viết.
+领导还没讲完，他便提前离开了。|Lãnh đạo chưa nói xong, anh ấy đã bỏ về trước.
+他看我心情不好，便陪我聊了半天。|Anh ấy thấy tôi buồn liền ngồi nói chuyện với tôi cả buổi.
+## 65|或是……，或是……|或是……，或是……|Hoặc … hoặc …
+晚餐我或是吃面条儿，或是喝粥。|Bữa tối tôi hoặc ăn mì, hoặc húp cháo.
+假期他或是去海边度假，或是去爬山。|Kỳ nghỉ anh ấy hoặc đi biển, hoặc đi leo núi.
+## 66|一旦……，就……|一旦……，就……|Một khi … thì …
+一旦养成坏习惯，就很难改变。|Một khi hình thành thói quen xấu thì rất khó thay đổi.
+孩子一旦发烧，就赶快送去医院。|Trẻ hễ sốt thì mau đưa đi bệnh viện.
+## 67|假如……，就……|假如……，（就）……|Giả sử … thì …
+假如他们也同意，我们就按照计划开展工作。|Nếu họ cũng đồng ý, chúng ta sẽ triển khai theo kế hoạch.
+假如有一天你当了校长，你会制定什么规则？|Giả sử một ngày bạn làm hiệu trưởng, bạn sẽ đặt ra quy định gì?
+## 68|万一……，就……|万一……，（就）……|Lỡ như … thì … (khả năng nhỏ, không mong muốn).
+万一他不配合，我们就要想其他办法。|Lỡ anh ta không hợp tác, chúng ta phải nghĩ cách khác.
+万一失败了，你考虑过后果吗？|Lỡ thất bại, bạn đã nghĩ đến hậu quả chưa?
+## 69|要不然 / 不然|……，要不然/不然……|Nếu không thì; khẩu ngữ hơn 否则.
+公司需要敢想敢干的年轻人，要不然就很难有发展。|Công ty cần người trẻ dám nghĩ dám làm, không thì rất khó phát triển.
+还好我反应快，不然孩子就摔倒了。|May mà tôi phản ứng nhanh, không thì đứa bé ngã rồi.
+## 70|因而: do đó|……，因而……|Văn viết, nêu kết quả.
+她上课坚持认真听讲，因而成绩始终非常优秀。|Cô ấy luôn chăm chú nghe giảng, do đó thành tích luôn rất xuất sắc.
+我和他认识很多年了，因而很了解他的性格。|Tôi quen anh ấy nhiều năm rồi, nên rất hiểu tính anh ấy.
+## 71|可见: đủ thấy|……，可见……|Rút ra kết luận từ sự thật vế trước.
+这个项目完成得如此顺利，可见团队的合作非常有效。|Dự án này hoàn thành thuận lợi như vậy, đủ thấy nhóm hợp tác rất hiệu quả.
+他每天都在图书馆学习，可见他对考试非常重视。|Ngày nào anh ấy cũng học ở thư viện, đủ thấy anh ấy rất coi trọng kỳ thi.
+## 73|哪怕……，也……|哪怕……，也……|Cho dù … cũng …
+哪怕时间再紧张，也要按时完成任务。|Dù thời gian gấp đến đâu cũng phải hoàn thành nhiệm vụ đúng hạn.
+哪怕租金继续提高，也仍然有很多人愿意住在这里。|Dù tiền thuê tiếp tục tăng, vẫn có nhiều người muốn ở đây.
+## 74|不但不……，反而……|不但不/不但没有……，反而……|Không những không … mà ngược lại còn …
+他不但不改正错误，反而继续犯更大的错误。|Anh ta không những không sửa sai mà còn phạm lỗi lớn hơn.
+火不但没有灭，反而越来越大了。|Lửa không những không tắt mà còn cháy to hơn.
+## 75|不是……，还……|不是……，还/还是……|Không chỉ thế là đủ, còn phải…
+不是光有目标就可以，还要行动起来。|Không phải chỉ có mục tiêu là được, còn phải bắt tay vào làm.
+这个问题不是我一个人就能解决的，还是需要大家积极配合。|Vấn đề này không phải một mình tôi giải quyết được, vẫn cần mọi người tích cực phối hợp.
+## 76|……，为的是……|……，为的是……|Làm vế trước là để …
+他每天早起锻炼，为的是保持健康。|Ngày nào anh ấy cũng dậy sớm tập luyện, để giữ sức khỏe.
+她每天都练习中文，为的是将来能够来中国留学。|Ngày nào cô ấy cũng luyện tiếng Trung, để sau này có thể sang Trung Quốc du học.
+## 77|没有……就没有……|没有……就没有……|Không có A thì không có B.
+没有老师的努力付出就没有我们今天的成绩。|Không có công sức thầy cô bỏ ra thì không có thành tích hôm nay của chúng em.
+没有汗水就没有收获。|Không có mồ hôi thì không có thu hoạch.
+## 78|不……不……|不……不……|Không … thì không …
+不尝不知道，这种水果的味道果然很独特。|Không nếm không biết, vị loại quả này quả nhiên rất đặc biệt.
+毛病虽然不大，但还是应该修理一下，不修不安全。|Tuy lỗi không lớn nhưng vẫn nên sửa, không sửa không an toàn.
+## 79|再……也……|再……也……|Dù … đến đâu cũng …
+这首歌再听多少遍也不会烦。|Bài hát này nghe bao nhiêu lần cũng không chán.
+困难再大也要坚持下去。|Khó khăn lớn đến đâu cũng phải kiên trì.

@@ -63,7 +63,7 @@
 参观|tham quan
 参赛|dự thi
 餐厅|nhà hàng, phòng ăn
-操场|sân vận động (trường)
+操场|sân trường, sân thể dục (trường học)
 厕所|nhà vệ sinh
 查看|xem xét, kiểm tra
 茶叶|lá trà
@@ -122,7 +122,7 @@
 打折|giảm giá
 打针|tiêm
 大巴|xe khách
-大大|rất nhiều, to lớn
+大大|rất nhiều, đáng kể
 大夫|bác sĩ
 大量|số lượng lớn
 大赛|cuộc thi lớn
@@ -175,7 +175,7 @@
 对方|đối phương
 对面|đối diện
 对于|đối với
-队员|đội viên
+队员|thành viên đội, cầu thủ
 队长|đội trưởng
 顿|bữa, trận (lượng từ)
 多么|biết bao
@@ -229,7 +229,7 @@
 赶快|mau lên
 感情|tình cảm
 感人|gây cảm động
-赶上|đuổi kịp
+赶上|đuổi kịp; kịp (giờ, chuyến xe)
 感受|cảm nhận
 感谢|cảm ơn
 干活儿|làm việc (chân tay)
@@ -247,9 +247,9 @@
 各个|từng, các
 各位|các vị, mọi người
 各种|các loại
-更加|càng, hơn nữa
+更加|càng, càng thêm, hơn
 工厂|nhà máy
-功夫|võ thuật; công phu
+功夫|võ thuật; công sức, thời gian
 公共|công cộng
 功课|bài vở
 公里|ki-lô-mét
@@ -327,7 +327,7 @@
 即使|cho dù
 既|đã, vừa (đi với 又, 也)
 寄|gửi (bưu điện)
-计划|kế hoạch
+计划|kế hoạch; dự định, lên kế hoạch
 既然|đã… thì
 技术|kỹ thuật
 继续|tiếp tục
@@ -350,7 +350,7 @@
 减|giảm, trừ
 减轻|giảm nhẹ
 减少|giảm bớt
-健身|tập thể hình
+健身|tập gym, rèn luyện sức khỏe
 健身房|phòng gym
 建议|đề nghị, góp ý
 江|sông lớn
@@ -364,7 +364,7 @@
 降低|hạ thấp
 降价|giảm giá
 降落|hạ cánh
-降温|hạ nhiệt độ
+降温|hạ nhiệt độ; trời trở lạnh
 交|nộp, giao; kết (bạn)
 骄傲|tự hào; kiêu ngạo
 交警|cảnh sát giao thông
@@ -413,7 +413,7 @@
 举行|cử hành, tổ chức
 聚|tụ họp
 聚餐|liên hoan ăn uống
-聚会|tụ họp
+聚会|tụ họp; buổi gặp mặt, buổi tiệc
 拒绝|từ chối
 距离|khoảng cách; cách
 剧院|nhà hát
@@ -438,7 +438,7 @@
 空气|không khí
 恐怕|e rằng
 空(kòng)|chỗ trống; thời gian rảnh
-口语|khẩu ngữ
+口语|khẩu ngữ, văn nói; kỹ năng nói
 苦|đắng; khổ
 快餐|đồ ăn nhanh
 快递|chuyển phát nhanh
@@ -460,8 +460,8 @@
 冷静|bình tĩnh
 理发|cắt tóc
 理解|hiểu, thông cảm
-礼貌|lễ phép
-理想|lý tưởng
+礼貌|lịch sự, lễ phép; phép lịch sự
+理想|lý tưởng, ước mơ; như ý
 厉害|giỏi, lợi hại; dữ dội
 力气|sức lực
 例如|ví dụ như
@@ -480,7 +480,7 @@
 零食|đồ ăn vặt
 另|khác
 另外|ngoài ra; khác
-留|ở lại, giữ lại
+留|ở lại, giữ lại; để lại
 流|chảy
 流利|lưu loát
 留下|để lại; ở lại
@@ -573,7 +573,7 @@
 汽水|nước ngọt có ga
 气温|nhiệt độ không khí
 千克|ki-lô-gam
-千万|nhất thiết, dù sao cũng
+千万|nhất định, tuyệt đối (lời dặn dò)
 签证|thị thực, visa
 前方|phía trước
 前后|trước sau; khoảng
@@ -646,7 +646,7 @@
 甚至|thậm chí
 生1|sinh, đẻ; mọc
 生2|sống, chưa chín; lạ
-生命|sinh mệnh
+生命|sự sống, tính mạng
 生意|việc buôn bán
 省1|tỉnh
 剩|còn thừa
@@ -775,7 +775,7 @@
 卫生|vệ sinh
 温度|nhiệt độ
 闻|ngửi; nghe
-文件|văn kiện, tệp
+文件|tài liệu, giấy tờ; tệp (máy tính)
 文章|bài viết
 文字|chữ viết
 污染|ô nhiễm
@@ -843,9 +843,9 @@
 亚洲|châu Á
 烟|khói; thuốc lá
 盐|muối
-严格|nghiêm khắc
+严格|nghiêm khắc; nghiêm ngặt, chặt chẽ
 研究|nghiên cứu
-研究生|nghiên cứu sinh, học viên cao học
+研究生|học viên cao học, nghiên cứu sinh
 严重|nghiêm trọng
 演|diễn
 演唱|biểu diễn hát
@@ -891,7 +891,7 @@
 友情|tình bạn
 有趣|thú vị
 有效|có hiệu quả, có hiệu lực
-友谊|tình hữu nghị
+友谊|tình bạn, tình hữu nghị
 有着|có, mang
 愉快|vui vẻ
 于是|thế là
@@ -902,7 +902,7 @@
 原谅|tha thứ
 原因|nguyên nhân
 远离|tránh xa
-院长|viện trưởng
+院长|viện trưởng; giám đốc bệnh viện
 院子|sân nhà
 约|hẹn; khoảng
 约会|hẹn hò
@@ -934,14 +934,14 @@
 正好|vừa vặn, đúng lúc
 证件|giấy tờ
 证明|chứng minh
-正确|chính xác
+正确|đúng, đúng đắn, chính xác
 正式|chính thức
 之1|của (văn viết, như 的)
 支持|ủng hộ
 支付|thanh toán
 之后|sau khi, sau đó
 之间|giữa
-之前|trước khi
+之前|trước khi; trước đây, trước đó
 知识|kiến thức
 之中|trong số
 值|đáng (giá)
@@ -949,7 +949,7 @@
 直接|trực tiếp
 植物|thực vật
 职业|nghề nghiệp
-指|chỉ
+指|chỉ, trỏ (vào); chỉ, nói đến
 指出|chỉ ra
 只好|đành phải
 纸巾|khăn giấy
@@ -959,10 +959,10 @@
 中年|trung niên
 种|trồng
 重(zhòng)|nặng
-重点|trọng điểm
+重点|trọng tâm, điểm chính; tập trung vào
 重视|coi trọng
 周围|xung quanh
-主意|ý kiến, cách
+主意|ý tưởng, ý hay, cách
 祝|chúc
 祝贺|chúc mừng
 著名|nổi tiếng
@@ -994,7 +994,7 @@
 作家|nhà văn
 做梦|nằm mơ
 作品|tác phẩm
-作为1|với tư cách là
+作为1|coi là, lấy làm; với tư cách là
 座位|chỗ ngồi
 作文|bài văn
 作用|tác dụng

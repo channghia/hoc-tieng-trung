@@ -7,13 +7,13 @@
 癌症|ung thư
 爱不释手|thích đến mức không rời tay
 爱戴|yêu mến, kính trọng
-暧昧|mơ hồ; không rõ ràng
-爱慕|ngưỡng mộ; khâm phục
+暧昧|mập mờ, không rõ ràng; mờ ám (quan hệ nam nữ)
+爱慕|yêu mến, ái mộ, thầm yêu
 碍事|gây cản trở; là trở ngại
 爱惜|trân trọng, giữ gìn
 艾滋病|AIDS
-安定|ổn định; bình tĩnh
-安抚|xoa dịu; dẹp yên
+安定|ổn định, yên ổn; làm yên, trấn an
+安抚|xoa dịu, vỗ về, trấn an
 安眠药|thuốc ngủ
 安宁|yên bình; yên tĩnh
 安稳|vững vàng; ổn định
@@ -26,7 +26,7 @@
 按理|theo lý mà nói
 按钮|nút bấm
 按说|theo lẽ thường
-暗中|trong bóng tối; bí mật
+暗中|ngấm ngầm, bí mật; trong bóng tối
 凹|lõm
 熬|nấu nhừ; chịu đựng, thức (đêm)
 傲|kiêu ngạo
@@ -55,15 +55,15 @@
 掰|bẻ (bằng tay)
 百般|đủ mọi cách
 摆动|đung đưa
-百分比|phần trăm
+百分比|tỷ lệ phần trăm
 百合|hoa loa kèn, bách hợp
 百科全书|bách khoa toàn thư
 摆平|dàn xếp ổn thỏa
 摆设|đồ bày biện
 柏树|cây bách
-败坏|làm bại hoại
+败坏|hủy hoại, làm hỏng (danh tiếng); đồi bại
 拜会|đến gặp (trang trọng)
-拜见|bái kiến
+拜见|đến gặp, ra mắt (người bề trên)
 拜托|nhờ vả; làm ơn
 扳|vặn, bẻ, gạt
 颁布|ban hành; công bố
@@ -84,19 +84,19 @@
 绊脚石|vật cản đường
 半径|bán kính
 伴侣|bạn đồng hành; bạn đời
-办事处|văn phòng; cơ quan
+办事处|văn phòng đại diện, văn phòng làm việc
 半数|một nửa số; một nửa
 半途而废|bỏ dở giữa chừng
 半信半疑|nửa tin nửa ngờ; nghi ngờ
 办学|mở trường, làm giáo dục
 伴奏|đệm nhạc
-帮手|người giúp việc
+帮手|người phụ giúp, trợ thủ
 绑|trói, buộc
 绑架|bắt cóc
 磅|pao (cân Anh); cân bàn
 煲|nồi hầm; hầm
 剥|bóc, lột
-包庇|che giấu; chứa chấp
+包庇|bao che, che giấu (tội lỗi)
 褒贬|khen chê
 包袱|tay nải; gánh nặng tâm lý
 包罗万象|bao quát mọi thứ; toàn diện
@@ -104,7 +104,7 @@
 包围|bao vây
 包扎|băng bó; gói
 饱和|bão hòa
-饱经沧桑|nếm trải bao dâu bể
+饱经沧桑|trải qua bao thăng trầm, dãi dầu sương gió
 宝库|kho báu; kho tàng
 堡垒|pháo đài
 饱满|đầy đặn, căng tràn
@@ -112,9 +112,9 @@
 保姆|bảo mẫu, người giúp việc
 宝石|đá quý; ngọc
 保守|bảo thủ; giữ (bí mật)
-保卫|phòng thủ; bảo vệ
+保卫|bảo vệ, giữ gìn (đất nước, an ninh)
 保鲜|giữ cho tươi
-保养|bảo dưỡng
+保养|bảo dưỡng; chăm sóc (da, sức khỏe)
 保佑|phù hộ và bảo vệ; phù hộ
 宝藏|kho báu
 保重|giữ gìn sức khỏe
@@ -131,20 +131,20 @@
 曝光|phơi bày, bị lộ
 暴利|lãi kếch xù
 爆满|chật kín
-报销|thanh toán công tác phí
+报销|thanh toán lại chi phí (công tác phí, viện phí)
 暴躁|nóng nảy; dễ cáu
 爆竹|pháo
-碑|bia
+碑|bia đá, tấm bia
 悲哀|đau buồn; sầu thảm
 卑鄙|hèn hạ; đê tiện
 悲惨|bi thảm
 背负|gánh vác
 悲欢离合|vui buồn hợp tan
 悲痛|đau buồn; đau khổ
-卑微|thấp kém; khiêm nhường
+卑微|thấp hèn, hèn mọn, nhỏ bé
 备|chuẩn bị, có sẵn
 备份|sao lưu
-被告|bị cáo
+被告|bị cáo, bị đơn
 贝壳|vỏ sò
 备课|soạn bài
 背面|mặt sau; mặt trái
@@ -152,11 +152,11 @@
 背诵|đọc thuộc lòng
 备忘录|bản ghi nhớ
 背影|bóng lưng
-备战|chuẩn bị cho chiến tranh
+备战|chuẩn bị chiến tranh; chuẩn bị thi đấu, thi cử
 奔波|chạy đôn chạy đáo
 奔驰|phi nhanh
 奔赴|lên đường đến
-本分|bổn phận
+本分|bổn phận; an phận, đúng mực
 本钱|vốn liếng
 本色|bản sắc, chất thật
 本事|bản lĩnh, tài cán
@@ -169,7 +169,7 @@
 笨拙|vụng về; lúng túng
 绷|căng; bật ra
 绷带|băng gạc
-崩溃|sụp đổ; sụp
+崩溃|sụp đổ; suy sụp (tinh thần)
 蹦|nhảy, bật
 迸发|bùng ra, bắn ra
 逼近|áp sát
@@ -187,7 +187,7 @@
 壁画|tranh tường; bích họa
 必将|ắt sẽ
 壁垒|rào cản
-碧绿|xanh thẫm
+碧绿|xanh biếc
 避难|lánh nạn
 避让|nhường đường, tránh
 毕生|cả đời; trọn đời
@@ -213,7 +213,7 @@
 辨别|phân biệt; phân định
 遍布|có khắp nơi
 便饭|bữa cơm thường
-变革|biến cách, cải cách
+变革|cải cách, thay đổi lớn (về xã hội)
 变更|thay đổi; sửa đổi
 变故|biến cố
 辩护|biện hộ
@@ -223,10 +223,10 @@
 辩论|tranh luận; lập luận
 变迁|thay đổi; thăng trầm
 辨认|nhận ra; xác định
-变通|linh hoạt
+变通|linh hoạt thay đổi, xoay xở (cho hợp tình hình)
 便携式|loại xách tay
 变形|bị biến dạng; thay đổi hình dạng
-变异|biến dị
+变异|đột biến, biến dị
 辩证|biện chứng
 辫子|bím tóc; tóc tết
 标|đánh dấu
@@ -252,7 +252,7 @@
 别墅|biệt thự
 别说|đừng nói là, huống chi
 别致|độc đáo
-别扭|khó chịu; giận dỗi
+别扭|gượng gạo, khó chịu; giận dỗi, bất hòa
 彬彬有礼|nhã nhặn lịch sự
 缤纷|rực rỡ nhiều màu
 濒临|bên bờ (nguy cơ)
@@ -261,18 +261,18 @@
 冰棍儿|kem que
 冰山一角|phần nổi của tảng băng chìm
 冰天雪地|trời băng đất tuyết
-丙|thứ ba; bính
+丙|Bính (can thứ ba); hạng ba, loại C
 秉承|kế thừa và làm theo
 秉持|giữ vững (nguyên tắc)
 并发症|biến chứng
-并非|hoàn toàn không phải
+并非|không phải, chẳng phải
 并购|mua bán sáp nhập
 并肩|kề vai
 病历|bệnh án
 并列|ngang hàng, đồng hạng
 并行|song song tiến hành
 病症|chứng bệnh
-拨|gạt, quay (số), cấp (tiền)
+拨|gạt, quay (số), cấp (tiền); tốp, đợt (người)
 波动|dao động
 剥夺|tước đoạt
 波及|lan tới, ảnh hưởng tới
@@ -300,7 +300,7 @@
 不妙|không ổn
 不慎|sơ ý
 不下|không ít hơn
-不像话|chẳng ra làm sao
+不像话|quá đáng, chẳng ra thể thống gì
 不肖|bất hiếu, hư hỏng
 不屑|khinh, không thèm
 不懈|không mệt mỏi
@@ -335,7 +335,7 @@
 不假思索|không cần nghĩ ngợi
 不解|không hiểu
 不景气|ế ẩm, suy thoái
-布局|bố cục
+布局|bố trí, sắp đặt; bố cục
 不堪|không chịu nổi; hết sức (tệ)
 不可或缺|không thể thiếu
 不可思议|khó tin, không thể tưởng tượng
@@ -363,7 +363,7 @@
 才干|khả năng; năng lực
 财经|tài chính và kinh tế
 裁决|phân xử
-财力|tài lực
+财力|khả năng tài chính, tiềm lực tài chính
 裁员|cắt giảm nhân sự
 财政|tài chính nhà nước
 采|hái, thu thập
@@ -374,7 +374,7 @@
 参谋|tham mưu
 参照|đối chiếu tham khảo
 残|tàn tật, khuyết
-残酷|tàn nhẫn
+残酷|tàn khốc, khắc nghiệt; tàn nhẫn
 惭愧|xấu hổ
 残留|còn sót lại
 残缺|sứt mẻ, không trọn vẹn
@@ -394,17 +394,17 @@
 藏身|ẩn náu
 操控|kiểm soát; thao túng
 操劳|vất vả lo toan
-操练|thao luyện
+操练|luyện tập, thao luyện (quân sự, thể thao)
 操心|bận tâm, lo nghĩ
-操纵|vận hành; kiểm soát
+操纵|điều khiển, vận hành; thao túng
 嘈杂|ồn ào; ầm ĩ
 草案|dự thảo
-草丛|bụi rậm
+草丛|bụi cỏ
 草坪|bãi cỏ
 草率|cẩu thả; thiếu trách nhiệm
 草药|thuốc thảo dược
-测定|xác định
-侧面|mặt bên
+测定|đo đạc, xác định (bằng đo, xét nghiệm)
+侧面|mặt bên; khía cạnh, gián tiếp
 测算|đo và tính
 测验|bài kiểm tra; kiểm tra
 侧重|thiên về, chú trọng
@@ -412,12 +412,12 @@
 蹭|cọ; ăn ké, dùng nhờ
 差错|lỗi; sai sót
 差额|khoản chênh lệch
-插曲|nhạc chen; sự việc xen ngang
+插曲|bài hát trong phim; chuyện xen ngang
 插手|nhúng tay
 插图|hình minh họa
 插嘴|nói chen
 查处|điều tra xử lý
-查获|truy bắt, thu giữ
+查获|phát hiện và thu giữ, bắt được
 察觉|nhận ra
 察看|quan sát; nhìn kỹ
 查明|điều tra rõ
@@ -435,7 +435,7 @@
 产权|quyền sở hữu
 阐释|giải thích; diễn giải
 阐述|trình bày rõ
-产物|sản vật, kết quả
+产物|sản phẩm, kết quả (của thời đại, hoàn cảnh)
 产业链|chuỗi ngành nghề
 产值|giá trị sản lượng
 颤抖|run rẩy
@@ -458,11 +458,11 @@
 钞票|tiền giấy; tờ tiền
 超前|đi trước thời đại
 抄袭|đạo văn; sao chép
-潮|thủy triều; ẩm
+潮|thủy triều; ẩm; sành điệu, hợp mốt
 嘲弄|chế giễu; chọc ghẹo
 潮水|thủy triều
 巢穴|hang ổ; tổ
-炒作|thổi phồng, tạo nhiệt
+炒作|thổi phồng, lăng xê, tạo cơn sốt
 车间|phân xưởng
 扯|kéo, xé; nói lan man
 撤|rút lui, gỡ bỏ
@@ -487,10 +487,10 @@
 趁早|nhân lúc còn sớm
 呈|hiện ra; trình
 承包|nhận thầu
-成才|thành đạt
+成才|thành tài
 成家|lập gia đình
 成家立业|lập gia đình, gây dựng sự nghiệp
-承接|tiếp nhận; chấp nhận
+承接|nhận làm (công trình, đơn hàng); nối tiếp
 诚恳|chân thành; thật thà
 成年2|quanh năm
 成品|thành phẩm
@@ -503,7 +503,7 @@
 成型|thành hình
 诚意|thành ý
 承载|chịu tải, gánh
-诚挚|chân thành; thân mật
+诚挚|chân thành, tha thiết
 逞强|ra vẻ mạnh mẽ
 秤|cái cân
 痴呆|sa sút trí tuệ
@@ -525,12 +525,12 @@
 持之以恒|kiên trì bền bỉ
 尺度|thước đo, chừng mực
 耻辱|nỗi nhục
-耻笑|chế nhạo ai; chế giễu
+耻笑|chê cười, chế giễu
 赤道|xích đạo
 赤字|thâm hụt
 充|đổ đầy, sạc; giả làm
 充斥|đầy rẫy; ngập tràn
-冲刺|nước rút
+冲刺|chạy nước rút; dồn sức giai đoạn cuối
 充当|đóng vai, làm
 憧憬|mơ ước, hướng tới
 冲浪|lướt sóng
@@ -561,13 +561,13 @@
 筹措|huy động (tiền)
 仇恨|thù hận
 筹划|trù tính
-筹集|quyên góp; gây quỹ
+筹集|huy động, gom góp (tiền, vốn)
 筹码|con bài mặc cả; thẻ chip
 愁眉苦脸|mặt ủ mày chau
 稠密|dày đặc
 仇人|kẻ thù
 瞅|nhìn, ngó
-丑恶|xấu xí; đáng ghét
+丑恶|xấu xa, ghê tởm
 丑陋|xấu xí
 丑闻|bê bối
 出厂|xuất xưởng
@@ -597,15 +597,15 @@
 出走|bỏ đi
 锄|cuốc
 橱窗|tủ kính trưng bày
-除去|loại bỏ; gỡ bỏ
-除外|loại trừ
+除去|loại bỏ, gỡ bỏ; trừ ... ra, ngoài ... ra
+除外|trừ ra, không tính
 储备|dự trữ; nguồn dự trữ
 处方|đơn thuốc
 处分|kỷ luật
 处境|hoàn cảnh, tình cảnh
 储量|trữ lượng
-处事|cách xử sự
-处置|xử lý; chăm sóc
+处事|xử sự, giải quyết công việc
+处置|xử lý, giải quyết; xử phạt
 触动|chạm vào, làm xúc động
 触犯|vi phạm; xúc phạm
 触觉|xúc giác
@@ -618,7 +618,7 @@
 踹|đạp
 川流不息|nườm nượp không ngớt
 穿梭|qua lại như con thoi
-穿越|xuyên qua
+穿越|băng qua, xuyên qua; xuyên không
 穿着|cách ăn mặc
 船舶|tàu thuyền
 传单|tờ rơi; tờ quảng cáo
@@ -644,8 +644,8 @@
 垂头丧气|cúi đầu ủ rũ
 纯粹|thuần túy
 醇厚|đậm đà
-纯洁|thuần khiết
-纯朴|thuần phác
+纯洁|trong sáng, thuần khiết
+纯朴|chất phác, mộc mạc
 淳朴|giản dị và thật thà; chất phác
 蠢|ngu xuẩn
 戳|chọc; con dấu
@@ -659,7 +659,7 @@
 辞退|sa thải; cho nghỉ việc
 慈祥|hiền lành; nhân từ
 雌性|giống cái
-此起彼伏|lên xuống liên tiếp
+此起彼伏|liên tiếp nối nhau, chỗ này lắng chỗ kia dậy
 此致|trân trọng (cuối thư)
 赐|ban cho
 刺耳|chói tai
@@ -682,7 +682,7 @@
 凑合|tạm được; dùng tạm
 凑巧|tình cờ; may mắn
 粗暴|thô lỗ; cục cằn
-粗糙|thô; không mịn
+粗糙|thô ráp; cẩu thả, sơ sài
 粗鲁|thô lỗ
 粗略|sơ lược
 粗心大意|bất cẩn; cẩu thả
@@ -726,7 +726,7 @@
 打猎|đi săn
 打磨|đánh bóng, mài giũa
 打消|xua tan, bỏ (ý định)
-大不了|cùng lắm thì
+大不了|cùng lắm thì; nghiêm trọng, ghê gớm
 大大咧咧|xuề xòa, vô tư
 大纲|đề cương
 大公无私|chí công vô tư
@@ -764,7 +764,7 @@
 单薄|mỏng manh
 担当|gánh vác
 单方面|đơn phương
-担负|gánh vác; chịu đựng
+担负|gánh vác, đảm nhận
 耽搁|chậm trễ; trì hoãn
 单价|đơn giá
 单身|độc thân
@@ -781,7 +781,7 @@
 当即|ngay lập tức
 当机立断|quyết đoán kịp thời
 当日|ngày hôm đó
-当事人|đương sự
+当事人|người trong cuộc, đương sự
 当务之急|việc cấp bách trước mắt
 当心|cẩn thận
 当之无愧|hoàn toàn xứng đáng
@@ -800,7 +800,7 @@
 导向|định hướng
 岛屿|đảo
 盗|ăn trộm
-盗版|hàng lậu, bản lậu
+盗版|in lậu, sao chép lậu; bản lậu
 道别|nói lời tạm biệt; chào tạm biệt
 稻草|rơm rạ
 倒计时|đếm ngược
@@ -818,7 +818,7 @@
 得失|được và mất
 得手|trót lọt
 得体|đúng mực
-得天独厚|được trời phú
+得天独厚|được thiên nhiên ưu đãi, được trời phú
 得心应手|thuận tay, thành thạo
 得益|được lợi nhờ
 得意扬扬|dương dương tự đắc
@@ -850,14 +850,14 @@
 抵消|triệt tiêu, bù trừ
 抵押|thế chấp
 抵御|chống cự; chống lại
-底蕴|chiều sâu nội hàm
+底蕴|bề dày, chiều sâu (văn hóa, tri thức)
 抵制|tẩy chay
 底子|nền tảng
 地板|sàn nhà
 地步|mức, nông nỗi
 地带|vùng
 地道|đường hầm
-地段|đoạn, khu đất
+地段|khu vực, vị trí (đường, đất)
 帝国|đế quốc
 递交|đệ trình, trao
 地势|địa thế
@@ -883,7 +883,7 @@
 淀粉|tinh bột
 惦记|nhớ, lo nghĩ đến
 电台|đài phát thanh
-殿堂|điện đường, lâu đài
+殿堂|cung điện; thánh đường (nghệ thuật, tri thức)
 电网|lưới điện
 电线|dây điện
 电信|viễn thông
@@ -893,11 +893,11 @@
 雕|chạm khắc
 雕刻|khắc; chạm khắc
 刁难|gây khó dễ
-雕塑|điêu khắc
+雕塑|điêu khắc; tượng, tác phẩm điêu khắc
 雕像|tượng
 凋谢|héo úa; tàn úa
 调2|giọng, điệu
-调度|điều độ, điều phối
+调度|điều phối, điều động; người điều phối
 掉队|tụt lại phía sau
 掉头|quay đầu
 吊销|thu hồi (giấy phép)
@@ -920,7 +920,7 @@
 订立|ký kết
 定律|định luật
 定论|kết luận cuối cùng
-定向|định hướng; có tính hướng dẫn
+定向|định hướng, theo hướng hoặc đối tượng định sẵn
 定心丸|thứ giúp yên tâm
 订阅|đặt mua dài hạn, theo dõi
 定做|đặt may, đặt làm
@@ -937,7 +937,7 @@
 董事长|chủ tịch hội đồng quản trị
 动不动|hở một tí là
 动荡|rối ren, bất ổn
-动感|sinh động, sôi động
+动感|cảm giác sống động, nét chuyển động
 动工|khởi công
 冻结|đóng băng
 动静|động tĩnh
@@ -949,7 +949,7 @@
 洞穴|hang động
 动摇|lung lay; do dự
 动用|huy động, dùng đến
-动员|động viên, huy động
+动员|huy động, vận động (tham gia)
 兜|túi; đựng, bọc
 兜售|rao bán; bán dạo
 抖|run; giũ
@@ -965,13 +965,13 @@
 独家|độc quyền
 毒品|ma túy
 独身|chưa kết hôn; độc thân
-读物|sách báo đọc
+读物|sách báo, tài liệu đọc
 独一无二|độc nhất vô nhị
 赌|đánh bạc, cược
 赌博|đánh bạc
 堵塞|tắc nghẽn
 杜绝|chấm dứt
-端正|ngay ngắn, đoan chính
+端正|ngay ngắn, đoan chính; chấn chỉnh (thái độ)
 短暂|ngắn ngủi
 断定|kết luận; xác định
 断断续续|đứt quãng
@@ -988,7 +988,7 @@
 对策|đối sách
 对得起|xứng đáng với
 对付|xử lý; đối phó
-兑换|chuyển đổi; trao đổi
+兑换|đổi (tiền, điểm, quà)
 对联|câu đối
 对流|đối lưu
 对牛弹琴|đàn gảy tai trâu
@@ -1002,10 +1002,10 @@
 敦厚|đôn hậu
 炖|hầm
 多年来|nhiều năm nay
-多半|phần lớn; phần nhiều
+多半|phần lớn, quá nửa; có lẽ, chắc là
 多边|đa phương
 哆嗦|run lập cập
-多心|đa nghi
+多心|hay nghĩ ngợi, đa nghi
 夺冠|giành chức vô địch
 夺魁|đoạt giải nhất
 堕落|sa đọa
@@ -1055,8 +1055,8 @@
 法人|pháp nhân
 法庭|tòa án
 法则|luật; quy tắc
-法制|pháp chế
-法治|pháp trị
+法制|hệ thống pháp luật, pháp chế
+法治|pháp quyền, quản lý bằng pháp luật
 发型|kiểu tóc
 帆|buồm
 帆船|thuyền buồm
@@ -1077,12 +1077,12 @@
 反差|độ tương phản
 反常|bất thường; khác thường
 反倒|ngược lại
-反感|ác cảm
+反感|ác cảm; thấy phản cảm, khó chịu
 返还|hoàn trả
 反击|phản kích; đánh trả
 反抗|kháng cự; nổi loạn
-反面|mặt trái; mặt sau
-反射|phản chiếu
+反面|mặt trái, mặt sau; phản diện, tiêu cực
+反射|phản chiếu; phản xạ
 反弹|bật lại, tăng trở lại
 反问|hỏi vặn lại
 反响|tiếng vang
@@ -1091,7 +1091,7 @@
 犯愁|lo lắng
 范畴|phạm trù
 犯规|phạm luật; phá vỡ quy tắc
-泛滥|tràn lan
+泛滥|ngập lụt, tràn bờ; tràn lan
 贩卖|buôn bán
 饭碗|bát cơm; kế sinh nhai
 犯罪|phạm tội; tội phạm
@@ -1100,8 +1100,8 @@
 方针|phương châm
 防盗|chống trộm
 房地产|bất động sản
-防范|cảnh giác; phòng bị
-防护|phòng thủ; bảo vệ
+防范|phòng ngừa, đề phòng
+防护|bảo hộ, bảo vệ, che chắn
 防火墙|tường lửa
 防守|phòng thủ
 防卫|phòng vệ
@@ -1111,17 +1111,17 @@
 仿|bắt chước, phỏng theo
 仿真|mô phỏng y thật
 仿制|làm nhái, phỏng chế
-纺织|dệt may
+纺织|dệt, kéo sợi dệt vải
 放过|bỏ qua, tha
 放宽|nới lỏng
-放射|phóng xạ, tỏa ra
+放射|phát ra, tỏa ra (tia, ánh sáng); phóng xạ
 放水|xả nước; cố tình thua
 放肆|càn rỡ
 放映|chiếu (phim)
 放置|đặt, để
 放纵|buông thả, dung túng
-非|không phải; phi (tiền tố)
-飞船|phi thuyền
+非|không phải; phi (tiền tố); cứ, nhất định phải
+飞船|tàu vũ trụ, phi thuyền
 非但|không những
 非得|nhất định phải
 飞碟|đĩa bay
@@ -1133,17 +1133,17 @@
 飞跃|nhảy vọt
 肥料|phân bón
 肥皂|xà phòng
-诽谤|phỉ báng
+诽谤|vu khống, nói xấu, bôi nhọ
 废|bỏ; phế, hỏng
 废除|bãi bỏ
 沸沸扬扬|xôn xao bàn tán
 废话|lời thừa
 费劲|tốn sức
 费力|tốn sức
-废品|phế phẩm
+废品|phế phẩm; phế liệu, đồng nát
 废弃|vứt bỏ không dùng
 废寝忘食|quên ăn quên ngủ
-沸腾|sôi sục
+沸腾|sôi; sôi sục
 废物|đồ bỏ; đồ vô dụng
 废墟|đống đổ nát
 分辨|phân biệt
@@ -1175,7 +1175,7 @@
 奋力|gắng sức
 分量|trọng lượng, sức nặng
 分外|hết sức; ngoài phận sự
-奋勇|dũng mãnh
+奋勇|hăng hái, dũng cảm xông lên
 疯|điên
 风暴|giông bão
 风波|sóng gió, rắc rối
@@ -1195,11 +1195,11 @@
 锋利|sắc bén
 风流|phong lưu; lăng nhăng
 丰满|đầy đặn
-风貌|phong mạo, diện mạo
+风貌|diện mạo, nét đặc trưng
 蜂蜜|mật ong
 封面|trang bìa
 风气|nếp sống, thói
-风情|phong tình, nét phong vị
+风情|nét đặc sắc, phong vị (của một vùng); vẻ quyến rũ
 风趣|dí dỏm
 风沙|gió cát
 风尚|thói quen đang thịnh
@@ -1208,8 +1208,8 @@
 丰硕|to lớn, bội thu
 封锁|phong tỏa
 风土人情|phong thổ, tập quán
-风味|phong vị
-风云|phong vân, thời cuộc
+风味|hương vị đặc trưng, phong vị
+风云|thời cuộc biến động, tình thế
 风雨无阻|mưa gió không ngại
 风筝|diều
 疯子|người điên
@@ -1230,15 +1230,15 @@
 浮动|thả nổi, dao động
 俘获|bắt được
 浮力|sức nổi
-俘虏|tù binh; bắt tù
-福气|phúc khí
+俘虏|bắt làm tù binh; tù binh
+福气|phúc, may mắn
 服气|tâm phục
 辐射|bức xạ; lan tỏa
 服饰|trang phục, trang sức
 服务器|máy chủ
 浮现|hiện lên
 浮躁|hấp tấp, nông nổi
-腐败|hủ bại, tham nhũng
+腐败|tham nhũng, hủ bại; thối rữa
 腐烂|thối rữa
 抚摸|vuốt ve
 腐蚀|ăn mòn
@@ -1248,7 +1248,7 @@
 抚恤|trợ cấp cho thân nhân
 抚养|nuôi dưỡng
 斧子|cái rìu
-负|gánh, chịu; âm (số)
+负|gánh, chịu; thua; âm (số)
 附|kèm theo
 赴|đi đến, dự
 腹|bụng
@@ -1257,7 +1257,7 @@
 附带|kèm theo
 复发|tái phát
 富含|giàu (chất)
-富豪|phú hào
+富豪|đại gia, người giàu có
 复合|phức hợp; tái hợp
 附和|hùa theo
 复活|sống lại
@@ -1265,39 +1265,39 @@
 富强|giàu mạnh
 附属|phụ thuộc, trực thuộc
 复苏|hồi phục
-富翁|phú ông
+富翁|người giàu, triệu phú
 腹泻|tiêu chảy
 复兴|phục hưng
 复原|phục hồi
 负重|mang vật nặng
 富足|sung túc
 副作用|tác dụng phụ
-改版|đổi giao diện, bản mới
+改版|đổi mới bản in, giao diện; ra bản mới
 改动|sửa đổi
 改观|đổi khác
-改良|cải lương, cải tiến
+改良|cải tiến, cải thiện
 改日|hôm khác
 改邪归正|cải tà quy chính
-改装|cải trang, độ lại
+改装|độ lại, cải tạo (xe, máy); cải trang
 钙|canxi
 概|nhất loạt
 概况|tình hình chung
-概论|khái luận
+概论|đại cương, khái quát (môn học)
 干戈|can qua, chiến tranh
 干枯|khô héo
 干涉|can thiệp
 甘心|cam lòng
-干预|can dự
+干预|can thiệp
 杆|cán, gậy, cây
 感触|xúc cảm
 感恩|biết ơn
 赶赴|gấp rút đến
-感慨|cảm khái
+感慨|xúc động, bùi ngùi
 感叹|cảm thán
-感悟|cảm ngộ
+感悟|cảm nhận và ngộ ra
 感性|cảm tính
 干部|cán bộ
-干劲|hăng hái làm việc
+干劲|lòng hăng hái, nhiệt huyết làm việc
 干事|cán sự
 缸|vại, chum
 纲领|cương lĩnh
@@ -1306,7 +1306,7 @@
 港|cảng
 港湾|bến cảng
 杠杆|đòn bẩy
-高额|số tiền lớn
+高额|(số tiền) lớn, cao
 高昂|cao vút; đắt đỏ
 高傲|kiêu ngạo
 高潮|cao trào
@@ -1325,7 +1325,7 @@
 告|kiện; báo
 告辞|cáo từ
 告诫|răn bảo
-告示|cáo thị
+告示|thông báo, yết thị
 告知|cho biết
 告状|mách, kiện
 搁|đặt, gác lại
@@ -1368,14 +1368,14 @@
 供|cung cấp
 公办|công lập
 供不应求|cung không đủ cầu
-功臣|công thần
+功臣|người có công lớn, công thần
 公道|công bằng, phải chăng
 功底|nền tảng tay nghề
 宫殿|cung điện
 攻读|theo học chuyên sâu
-公费|công phí
+公费|kinh phí nhà nước; do nhà nước chi trả
 公关|quan hệ công chúng
-攻关|vượt cửa ải khó
+攻关|công phá khâu khó, giải quyết vấn đề then chốt
 工会|công đoàn
 工匠|thợ thủ công
 恭敬|cung kính
@@ -1384,8 +1384,8 @@
 公款|công quỹ
 功劳|công lao
 公立|công lập
-功力|công lực
-功利|công lợi, thực dụng
+功力|trình độ, bản lĩnh nghề nghiệp
+功利|vụ lợi, thực dụng
 功率|công suất
 公墓|nghĩa trang
 供暖|cấp nhiệt sưởi
@@ -1407,7 +1407,7 @@
 公约|công ước
 公证|công chứng
 工整|ngay ngắn (chữ)
-公职|công chức, chức vụ công
+公职|chức vụ trong cơ quan nhà nước
 拱|ủi, đùn; vòm
 供奉|thờ cúng
 共和国|nước cộng hòa
@@ -1421,9 +1421,9 @@
 勾勒|phác họa
 构建|xây dựng
 够呛|quá sức, khó lòng
-构思|cấu tứ
+构思|lên ý tưởng, xây dựng bố cục (tác phẩm)
 构想|ý tưởng
-孤单|đơn độc
+孤单|cô đơn, lẻ loi
 孤儿|trẻ mồ côi
 辜负|phụ lòng
 孤立|cô lập
@@ -1454,10 +1454,10 @@
 顾虑|lo ngại
 顾名思义|nghe tên là hiểu nghĩa
 顾全大局|lo cho đại cục
-固然|cố nhiên
+固然|đúng là, tất nhiên (… nhưng)
 雇佣|thuê
 固有|vốn có
-雇员|người làm thuê
+雇员|nhân viên, người làm thuê
 固执|cố chấp
 雇主|chủ thuê
 瓜分|chia chác
@@ -1470,16 +1470,16 @@
 乖|ngoan
 乖巧|ngoan ngoãn lanh lợi
 拐杖|gậy chống
-怪不得|thảo nào
+怪不得|thảo nào; không trách được
 怪物|quái vật
 怪异|quái dị
 官兵|sĩ quan và binh lính
 棺材|quan tài
-观测|quan trắc
+观测|quan sát, đo đạc; quan trắc
 观感|cảm nhận khi xem
 关节|khớp; khâu then chốt
 官吏|quan lại
-官僚|quan liêu
+官僚|quan chức; thói quan liêu
 观摩|dự, xem để học hỏi
 关切|quan tâm tha thiết
 关税|thuế quan
@@ -1489,11 +1489,11 @@
 关照|chiếu cố, giúp đỡ
 管家|quản gia
 管教|dạy dỗ
-管辖|quản hạt
+管辖|quản lý, cai quản (theo thẩm quyền)
 管用|có tác dụng
 惯|quen; nuông chiều
 灌|tưới, rót đầy
-贯彻|quán triệt
+贯彻|thực hiện triệt để, quán triệt
 贯穿|xuyên suốt
 灌溉|tưới tiêu
 惯例|thông lệ
@@ -1505,19 +1505,19 @@
 光顾|ghé mua
 光滑|trơn nhẵn
 光环|hào quang
-光辉|ánh hào quang
+光辉|ánh hào quang; huy hoàng, rực rỡ
 光缆|cáp quang
 光芒|tia sáng
 光明磊落|quang minh lỗi lạc
 光盘|đĩa CD; ăn sạch đĩa
-光荣|quang vinh
+光荣|vinh quang, vẻ vang; niềm vinh dự
 光泽|độ bóng
 广义|nghĩa rộng
 龟|rùa
 瑰宝|báu vật
 规格|quy cách
 归根到底|suy cho cùng
-归结|quy lại
+归结|quy về, tóm lại
 归来|trở về
 归纳|quy nạp, tóm lại
 闺女|con gái
@@ -1526,7 +1526,7 @@
 归于|thuộc về, quy về
 规章|quy chế
 鬼|ma, quỷ
-轨迹|quỹ tích, dấu vết
+轨迹|quỹ đạo, đường đi; quá trình (cuộc đời, phát triển)
 诡计|quỷ kế
 贵宾|khách quý
 桂花|hoa mộc, hoa quế
@@ -1580,24 +1580,24 @@
 酣睡|ngủ say
 函|thư, công văn
 寒带|hàn đới
-涵盖|bao trùm
+涵盖|bao gồm, bao quát
 含糊|mập mờ
 含蓄|kín đáo, hàm súc
 寒暄|hỏi han xã giao
 汉服|Hán phục
-汗马功劳|công lao hãn mã
+汗马功劳|công lao to lớn
 捍卫|bảo vệ (quyền, đất)
 夯实|nện chắc, củng cố
 航海|hàng hải
 行家|người trong nghề
 行列|hàng ngũ
 行情|giá thị trường
-航天|hàng không vũ trụ
+航天|du hành vũ trụ, hàng không vũ trụ
 航天员|phi hành gia
 航行|đi (tàu, máy bay)
 航运|vận tải thủy
 豪华|sang trọng
-豪迈|hào sảng
+豪迈|hào hùng, khí phách
 好比|giống như
 好歹|tốt xấu; dù sao cũng
 好受|dễ chịu
@@ -1616,10 +1616,10 @@
 呵|hà hơi; quở
 呵护|chăm chút, che chở
 何|gì, nào (văn viết)
-和2|hòa; ấm áp
+和2|ôn hòa, hòa thuận; hòa (thi đấu)
 核|hạt nhân, lõi
 和蔼|hòa nhã
-何必|hà tất
+何必|cần gì phải, hà tất
 核查|kiểm tra đối chiếu
 合唱|hợp xướng
 何等|biết bao
@@ -1638,7 +1638,7 @@
 核能|năng lượng hạt nhân
 河畔|bờ sông
 和平共处|chung sống hòa bình
-和气|hòa nhã
+和气|hòa nhã; hòa khí
 和尚|nhà sư
 核实|xác minh
 核桃|quả óc chó
@@ -1646,7 +1646,7 @@
 合约|hợp đồng
 何止|đâu chỉ
 合资|liên doanh
-喝彩|reo hò khen
+喝彩|reo hò khen ngợi, hoan hô
 贺电|điện mừng
 鹤立鸡群|hạc giữa bầy gà
 赫然|sừng sững, hiển hiện
@@ -1656,7 +1656,7 @@
 黑名单|danh sách đen
 恨不得|chỉ muốn (ngay)
 哼|hừ; ngân nga
-横|ngang ngược
+横|ngang, nằm ngang; ngang dọc, lộn xộn
 横向|chiều ngang
 恒星|ngôi sao, định tinh
 轰|ầm; nổ, đuổi
@@ -1669,13 +1669,13 @@
 轰炸|ném bom
 宏观|vĩ mô
 红火|phát đạt
-红利|lợi tức
+红利|cổ tức, tiền chia lãi; lợi ích
 洪亮|vang rền
 红扑扑|đỏ hây hây
 红润|hồng hào
 红薯|khoai lang
-宏伟|hùng vĩ
-弘扬|hoằng dương, phát huy
+宏伟|hùng vĩ, to lớn
+弘扬|phát huy, đề cao
 哄|dỗ; lừa
 喉咙|cổ họng
 吼|gầm, thét
@@ -1686,7 +1686,7 @@
 后顾之忧|nỗi lo phía sau
 后勤|hậu cần
 后世|hậu thế
-后台|hậu trường; chỗ dựa
+后台|hậu trường; chỗ dựa; hệ thống quản trị, chạy nền
 后续|tiếp theo
 候选人|ứng cử viên
 后裔|hậu duệ
@@ -1715,11 +1715,11 @@
 花卉|hoa cỏ
 花蕾|nụ hoa
 花纹|hoa văn
-花样|kiểu dáng; trò
-划不来|không bõ
+花样|kiểu dáng, kiểu cách; trò, mánh khóe
+划不来|không đáng, không bõ công
 划得来|đáng, bõ công
 滑稽|buồn cười
-华丽|hoa lệ
+华丽|lộng lẫy, hoa lệ
 华侨|Hoa kiều
 哗然|xôn xao
 华人|người Hoa
@@ -1729,8 +1729,8 @@
 画册|tập tranh
 化肥|phân hóa học
 化解|hóa giải
-画龙点睛|vẽ rồng điểm mắt
-化身|hóa thân
+画龙点睛|vẽ rồng điểm mắt; thêm nét then chốt cho nổi bật
+化身|hiện thân, hóa thân
 画蛇添足|vẽ rắn thêm chân
 划时代|mở ra thời đại mới
 化险为夷|biến nguy thành an
@@ -1739,15 +1739,15 @@
 怀抱|vòng tay; ôm ấp
 怀旧|hoài cổ
 槐树|cây hòe
-欢呼|hoan hô
+欢呼|reo hò, hoan hô
 欢聚|sum vầy
 欢快|vui tươi
 欢声笑语|tiếng nói cười vui
 环比|so với kỳ trước
-环球|toàn cầu
+环球|vòng quanh thế giới; toàn cầu
 环绕|bao quanh
 缓|chậm lại, hoãn
-缓和|hòa hoãn
+缓和|dịu đi, hòa hoãn; làm dịu
 焕发|tỏa sáng, bừng lên
 幻觉|ảo giác
 唤起|khơi dậy
@@ -1768,7 +1768,7 @@
 皇后|hoàng hậu
 黄昏|hoàng hôn
 皇上|hoàng thượng
-皇室|hoàng thất
+皇室|hoàng gia, hoàng tộc
 晃(huǎng)|lóa; lướt qua
 谎话|lời nói dối
 恍然大悟|chợt vỡ lẽ
@@ -1791,7 +1791,7 @@
 回应|đáp lại
 毁|phá hủy
 悔恨|hối hận
-毁坏|phá hoại
+毁坏|làm hư hại, phá hỏng
 毁灭|hủy diệt
 会场|hội trường
 汇合|hợp lại
@@ -1801,7 +1801,7 @@
 会面|gặp mặt
 绘声绘色|(kể) sống động như thật
 会谈|hội đàm
-会晤|hội ngộ, gặp gỡ
+会晤|hội kiến, gặp gỡ (trang trọng)
 会意|hiểu ý; chữ hội ý
 会诊|hội chẩn
 绘制|vẽ (bản đồ, bản vẽ)
@@ -1816,7 +1816,7 @@
 豁出去|liều một phen
 活该|đáng đời
 活期|không kỳ hạn
-火爆|nóng nảy; đắt khách
+火爆|sôi động, đắt khách; nóng nảy
 火候|độ lửa; độ chín
 火花|tia lửa
 火箭|tên lửa
@@ -1828,7 +1828,7 @@
 火速|hỏa tốc
 火腿|giăm bông
 火焰|ngọn lửa
-豁达|khoáng đạt
+豁达|rộng lượng, cởi mở, phóng khoáng
 或多或少|ít nhiều
 祸害|tai họa; gây hại
 获悉|được biết
@@ -1836,19 +1836,19 @@
 积|tích lũy
 基本功|kỹ năng cơ bản
 机舱|khoang máy bay
-基层|cơ sở
+基层|cấp cơ sở
 激荡|dâng trào
 积淀|tích tụ, bồi đắp
-机动|cơ động
+机动|cơ động, linh hoạt; chạy bằng động cơ
 肌肤|làn da
 机关|cơ quan
 激光|tia laser
 激化|làm gay gắt thêm
 激活|kích hoạt
 基建|xây dựng hạ tầng
-基金会|quỹ, hội
+基金会|quỹ (tổ chức từ thiện, tài trợ)
 机灵|lanh lợi
-机密|cơ mật
+机密|bí mật, tuyệt mật
 激起|dấy lên
 激素|hoóc-môn
 讥笑|chê cười
@@ -1866,31 +1866,31 @@
 嫉妒|ghen ghét
 急功近利|nóng vội cầu lợi
 籍贯|quê quán
-集会|mít tinh
+集会|tụ họp, mít tinh; cuộc mít tinh
 急剧|nhanh và mạnh
 即可|là được
 吉利|may mắn
-极力|cật lực
+极力|hết sức, ra sức
 急迫|cấp bách
 汲取|rút lấy, tiếp thu
-即日|ngay trong ngày
+即日|ngay hôm nay; trong ngày
 即时|tức thời
 集市|chợ phiên
 棘手|nan giải
 集思广益|góp trí tuệ tập thể
 吉他|đàn ghi-ta
-极限|cực hạn
+极限|giới hạn, mức tối đa
 吉祥物|linh vật
 急性|cấp tính
 急于|nóng lòng
-急于求成|nóng vội muốn thành
+急于求成|nóng vội muốn thành công ngay
 急躁|nóng nảy
 及早|sớm
 急中生智|cái khó ló cái khôn
 集装箱|công-ten-nơ
 集资|góp vốn
-脊梁|sống lưng
-挤压|chèn ép
+脊梁|sống lưng; trụ cột
+挤压|ép, nén; chèn ép
 计|tính; kế
 忌|kiêng
 剂|liều, thuốc
@@ -1909,7 +1909,7 @@
 忌口|kiêng ăn
 剂量|liều lượng
 继母|mẹ kế
-纪念碑|đài kỷ niệm
+纪念碑|đài tưởng niệm, bia kỷ niệm
 纪实|ghi chép người thật việc thật
 祭祀|tế lễ
 寄托|gửi gắm
@@ -1943,7 +1943,7 @@
 架势|tư thế, dáng
 价位|mức giá
 驾驭|điều khiển, chế ngự
-价值观|giá trị quan
+价值观|quan niệm về giá trị, hệ giá trị
 嫁妆|của hồi môn
 架子|cái giá; vẻ ta đây
 兼|kiêm
@@ -1954,7 +1954,7 @@
 肩负|gánh vác
 兼顾|lo được cả hai
 监管|giám sát quản lý
-坚果|quả hạch
+坚果|các loại hạt (óc chó, hạnh nhân...)
 监护|giám hộ
 艰巨|gian khổ nặng nề
 监控|giám sát (camera)
@@ -1966,7 +1966,7 @@
 坚实|vững chắc
 监视|theo dõi
 坚守|giữ vững
-艰险|gian hiểm
+艰险|gian nan, hiểm trở
 坚信|tin chắc
 监狱|nhà tù
 奸诈|gian trá
@@ -1992,23 +1992,23 @@
 间谍|gián điệp
 间断|gián đoạn
 见多识广|hiểu rộng biết nhiều
-见解|kiến giải
+见解|quan điểm, cách nhìn nhận
 见利忘义|thấy lợi quên nghĩa
 健美|khỏe đẹp
 见仁见智|mỗi người một ý
 鉴赏|thẩm định thưởng thức
-见识|hiểu biết
+见识|mở mang tầm mắt; hiểu biết, sự từng trải
 建树|đóng góp, thành tích
 践踏|giẫm đạp
 见外|khách sáo, coi như người ngoài
 见闻|điều mắt thấy tai nghe
-间隙|khe hở
+间隙|khe hở; lúc ngơi giữa chừng
 见效|có hiệu quả
 间歇|ngắt quãng
 见义勇为|thấy việc nghĩa thì làm
 鉴于|xét thấy
-见证|chứng kiến
-健壮|tráng kiện
+见证|chứng kiến; nhân chứng, bằng chứng
+健壮|khỏe mạnh, vạm vỡ
 姜|gừng
 僵|cứng đờ; bế tắc
 僵化|cứng nhắc
@@ -2024,19 +2024,19 @@
 降临|giáng lâm, buông xuống
 焦|cháy sém; sốt ruột
 交叉|giao nhau, chéo
-交代|dặn dò; khai báo
+交代|dặn dò; bàn giao; khai báo, giải thích rõ
 交锋|giao chiến
 交付|bàn giao
 娇惯|nuông chiều
 交互|tương tác
-交集|giao điểm, giao nhau
+交集|đan xen (cảm xúc); giao nhau, điểm chung
 焦急|sốt ruột
 交界|giáp ranh
 交接|bàn giao
 交纳|đóng, nộp
 胶囊|viên nang
 娇气|yếu đuối, tiểu thư
-交情|giao tình
+交情|tình bạn, mối thân tình
 交涉|giao thiệp, thương lượng
 礁石|đá ngầm
 交替|luân phiên thay nhau
@@ -2062,7 +2062,7 @@
 教科书|sách giáo khoa
 较量|so tài
 教条|giáo điều
-教养|giáo dưỡng, nếp dạy
+教养|sự có giáo dục, phép lịch sự; nuôi dạy
 皆|đều
 揭|bóc, vạch trần
 接二连三|liên tiếp
@@ -2097,8 +2097,8 @@
 竭力|ra sức
 节气|tiết khí
 截然不同|khác hẳn
-结识|quen biết
-结算|quyết toán
+结识|làm quen, kết giao
+结算|thanh toán, quyết toán
 节衣缩食|thắt lưng buộc bụng
 节制|tiết chế
 解除|gỡ bỏ
@@ -2120,13 +2120,13 @@
 介入|can dự vào
 届时|đến lúc đó
 借条|giấy vay
-界限|giới hạn
+界限|ranh giới, giới hạn
 界线|đường ranh giới
 介意|để bụng
 借用|mượn dùng
 介于|nằm giữa
 筋|gân
-禁不住|không kìm được
+禁不住|không kìm được; không chịu nổi
 津津有味|ngon lành, say sưa
 尽|cố hết mức
 紧凑|chặt chẽ, gọn
@@ -2144,7 +2144,7 @@
 进军|tiến quân
 浸泡|ngâm
 尽情|thỏa thích
-进取|tiến thủ
+进取|cầu tiến, vươn lên
 禁区|khu cấm
 晋升|thăng chức
 尽头|điểm tận cùng
@@ -2156,27 +2156,27 @@
 鲸|cá voi
 精彩纷呈|đặc sắc muôn vẻ
 精打细算|tính toán chi li
-惊动|kinh động
+惊动|làm kinh động, làm phiền
 经度|kinh độ
 精度|độ chính xác
 经费|kinh phí
 精华|tinh hoa
 惊慌|hoảng sợ
 惊慌失措|hoảng hốt luống cuống
-荆棘|chông gai
+荆棘|bụi gai; chông gai
 精简|tinh giản
 兢兢业业|cần mẫn tận tụy
 经久不息|kéo dài không dứt
 精练|ngắn gọn súc tích
 经贸|kinh tế thương mại
 精密|chính xác, tinh vi
-精妙|tinh diệu
+精妙|tinh tế, tài tình
 精明|khôn khéo
 精疲力竭|kiệt sức
-精品|hàng tinh phẩm
+精品|hàng cao cấp, tác phẩm chọn lọc
 惊奇|ngạc nhiên
 精巧|tinh xảo
-精神|tinh thần; hoạt bát (jīngshen)
+精神|tinh thần
 精神病|bệnh tâm thần
 经受|chịu đựng, trải qua
 精髓|tinh túy
@@ -2185,9 +2185,9 @@
 精细|tỉ mỉ
 惊吓|làm hoảng sợ
 惊险|nguy hiểm nghẹt thở
-惊心动魄|kinh tâm động phách
+惊心动魄|hồi hộp nghẹt thở, kinh hồn bạt vía
 晶莹|long lanh
-精英|tinh anh
+精英|người ưu tú, tinh hoa
 精益求精|đã giỏi còn muốn giỏi hơn
 精湛|điêu luyện
 警报|báo động
@@ -2204,11 +2204,11 @@
 境地|tình cảnh
 净化|làm sạch, thanh lọc
 竞技|thi đấu
-境界|cảnh giới
+境界|trình độ, tầm (đạt tới), cảnh giới
 敬礼|chào (nghiêm), kính chào
 境内|trong nước
 敬佩|kính phục
-敬请|kính mời
+敬请|kính mời, kính mong
 境外|ngoài nước
 敬畏|kính sợ
 竞相|tranh nhau
@@ -2216,7 +2216,7 @@
 敬业|yêu nghề, tận tụy
 敬意|lòng kính trọng
 境遇|cảnh ngộ
-径直|đi thẳng
+径直|thẳng một mạch, đi thẳng đến
 静止|đứng yên
 敬重|kính trọng
 窘迫|túng quẫn, khó xử
@@ -2231,7 +2231,7 @@
 救济|cứu tế
 就近|ở gần đó
 就任|nhậm chức
-救死扶伤|cứu người bệnh tật
+救死扶伤|cứu chữa người bệnh, người bị thương
 就绪|sẵn sàng
 就医|đi khám bệnh
 就诊|đến khám
@@ -2245,7 +2245,7 @@
 拘束|gò bó
 居于|ở vào (vị trí)
 局部|cục bộ
-局势|thế cục
+局势|tình hình, cục diện
 举报|tố cáo
 举措|biện pháp, động thái
 咀嚼|nhai; nghiền ngẫm
@@ -2257,7 +2257,7 @@
 举重|cử tạ
 举足轻重|có vai trò then chốt
 剧变|biến đổi dữ dội
-巨额|số tiền khổng lồ
+巨额|khổng lồ (số tiền)
 聚焦|tập trung vào
 聚精会神|chăm chú
 剧目|vở diễn
@@ -2271,7 +2271,7 @@
 圈(juàn)|chuồng
 绝|cạn, hết; tuyệt
 绝技|tuyệt kỹ
-绝迹|tuyệt tích
+绝迹|biến mất hẳn, không còn dấu vết
 倔强|bướng bỉnh
 崛起|trỗi dậy
 诀窍|bí quyết
@@ -2285,11 +2285,11 @@
 均|đều
 军官|sĩ quan
 均衡|cân đối
-军舰|quân hạm
+军舰|tàu chiến, chiến hạm
 军事|quân sự
 君子|quân tử
 俊|khôi ngô
-竣工|hoàn công
+竣工|hoàn thành công trình, xây xong
 骏马|tuấn mã
 俊俏|khôi ngô, xinh
 卡车|xe tải
@@ -2307,7 +2307,7 @@
 开阔|rộng mở
 开朗|cởi mở, vui tính
 开明|tiến bộ, cởi mở
-开辟|mở ra (đường)
+开辟|mở ra, khai phá (đường, thị trường)
 开天辟地|khai thiên lập địa
 开庭|mở phiên tòa
 开拓|khai phá
@@ -2323,10 +2323,10 @@
 勘探|thăm dò
 刊物|ấn phẩm định kỳ
 砍伐|chặt cây
-侃侃而谈|nói năng thao thao
+侃侃而谈|nói năng tự tin, lưu loát
 坎坷|gập ghềnh, lận đận
 看台|khán đài
-慷慨|khảng khái, hào phóng
+慷慨|hào phóng; khảng khái
 看管|trông coi
 扛|vác
 抗衡|chống chọi ngang ngửa
@@ -2338,7 +2338,7 @@
 考量|cân nhắc
 靠拢|xích lại gần
 磕|va đập, dập
-苛刻|hà khắc
+苛刻|khắt khe, hà khắc
 颗粒|hạt
 壳|vỏ
 可悲|đáng buồn
@@ -2373,10 +2373,10 @@
 空军|không quân
 空难|tai nạn máy bay
 空前|chưa từng có
-空想|không tưởng
+空想|mơ tưởng hão huyền; ảo tưởng
 空虚|trống vắng
 孔|lỗ
-恐怖|khủng bố, kinh dị
+恐怖|đáng sợ, kinh dị; khủng bố
 恐吓|đe dọa
 恐慌|hoảng loạn
 恐龙|khủng long
@@ -2391,7 +2391,7 @@
 口径|đường kính miệng; cách nói thống nhất
 口令|khẩu lệnh
 口气|giọng điệu; hơi thở
-口哨儿|huýt sáo
+口哨儿|tiếng huýt sáo
 口水|nước bọt
 口头禅|câu cửa miệng
 口香糖|kẹo cao su
@@ -2408,18 +2408,18 @@
 枯萎|héo khô
 哭笑不得|dở khóc dở cười
 苦尽甘来|khổ tận cam lai
-苦难|khổ nạn
-苦恼|khổ não
+苦难|đau khổ, cực khổ, hoạn nạn
+苦恼|phiền muộn, khổ tâm
 苦涩|đắng chát
 苦笑|cười gượng
-苦心|khổ tâm, dày công
+苦心|tâm huyết, công sức bỏ ra; dày công
 库存|tồn kho
 酷似|giống hệt
 夸大|phóng đại
 夸夸其谈|ba hoa khoác lác
 夸耀|khoe khoang
 垮|sụp đổ
-挎|khoác, xách tay
+挎|khoác, đeo (trên vai, trên cánh tay)
 跨|bước qua, vượt
 跨度|nhịp, khoảng cách
 跨国|xuyên quốc gia
@@ -2428,7 +2428,7 @@
 宽敞|rộng rãi
 宽泛|rộng, chung chung
 宽广|rộng lớn
-宽厚|khoan hậu
+宽厚|khoan dung, độ lượng
 宽阔|rộng rãi, thênh thang
 宽容|khoan dung
 宽恕|tha thứ
@@ -2437,7 +2437,7 @@
 款项|khoản tiền
 筐|sọt, giỏ
 狂|điên cuồng
-狂欢|cuồng hoan, vui thả ga
+狂欢|vui chơi thả ga, ăn mừng cuồng nhiệt
 狂热|cuồng nhiệt
 矿|mỏ, quặng
 框|khung
@@ -2450,24 +2450,24 @@
 亏待|đối xử tệ
 捆|trói, bó
 困惑|bối rối, không hiểu
-困境|khốn cảnh
+困境|tình cảnh khó khăn, thế bí
 扩|mở rộng
 扩充|mở rộng, bổ sung
 阔绰|ăn tiêu hào phóng
 括号|dấu ngoặc
 扩建|mở rộng (công trình)
-扩散|khuếch tán
+扩散|lan rộng, khuếch tán
 扩张|bành trướng
 拉动|kéo, thúc đẩy
 啦啦队|đội cổ vũ
 拉链|khóa kéo
 拉拢|lôi kéo
-喇叭|kèn, loa
+喇叭|loa; còi (xe); kèn
 蜡|nến, sáp
 腊月|tháng Chạp
 蜡烛|nến
 来宾|khách mời
-来电|gọi đến
+来电|gọi điện đến; cuộc gọi đến
 来访|đến thăm
 来回|đi về, qua lại
 来历|lai lịch
@@ -2484,7 +2484,7 @@
 滥用|lạm dụng
 狼狈|thảm hại, nhếch nhác
 狼吞虎咽|ăn ngấu nghiến
-朗诵|ngâm đọc diễn cảm
+朗诵|đọc diễn cảm, ngâm (thơ)
 捞|vớt; kiếm chác
 唠叨|lải nhải
 牢固|vững chắc
@@ -2492,10 +2492,10 @@
 劳驾|làm phiền (nhờ vả)
 牢牢|chắc chắn, chặt
 劳累|mệt nhọc
-牢骚|ca thán
-劳务|lao vụ
+牢骚|lời phàn nàn, lời ca thán
+劳务|dịch vụ lao động, lao động làm thuê
 老伴儿|bạn đời (tuổi già)
-老大|anh cả; đại ca
+老大|anh cả; đại ca; rất, vô cùng
 老化|lão hóa
 老人家|cụ (kính trọng)
 老乡|đồng hương
@@ -2513,13 +2513,13 @@
 棱角|góc cạnh
 冷淡|lạnh nhạt
 冷冻|đông lạnh
-冷酷|lạnh lùng
+冷酷|tàn nhẫn, lạnh lùng
 冷落|lạnh nhạt; vắng vẻ
-冷门|ít người để ý
+冷门|lĩnh vực ít người quan tâm; kết quả bất ngờ (thi đấu)
 冷漠|thờ ơ
 冷气|khí lạnh, điều hòa
 冷却|làm nguội
-冷战|chiến tranh lạnh
+冷战|chiến tranh lạnh; giận nhau không nói chuyện
 愣|ngẩn người; liều
 黎明|bình minh
 离谱儿|quá đáng, vô lý
@@ -2528,17 +2528,17 @@
 里程碑|cột mốc
 礼服|lễ phục
 理会|để ý tới
-礼节|lễ tiết
+礼节|phép lịch sự, nghi thức xã giao
 礼品|quà tặng
 礼尚往来|có đi có lại
 理事|ủy viên quản trị
 理所当然|lẽ đương nhiên
 礼堂|hội trường
-礼仪|lễ nghi
+礼仪|lễ nghi, phép lịch sự, nghi thức xã giao
 鲤鱼|cá chép
 理智|lý trí
 理直气壮|lý lẽ đàng hoàng, mạnh dạn
-立案|lập án
+立案|lập hồ sơ vụ án, thụ lý
 利弊|lợi và hại
 力不从心|lực bất tòng tâm
 历程|chặng đường đã qua
@@ -2547,7 +2547,7 @@
 立方|lập phương; khối
 立方米|mét khối
 立功|lập công
-利害|lợi hại
+利害|lợi và hại, được mất
 立交桥|cầu vượt
 历届|các khóa, các kỳ
 历来|từ trước đến nay
@@ -2571,7 +2571,7 @@
 连绵|trùng điệp, kéo dài
 连年|liền mấy năm
 连任|tái nhiệm
-联赛|giải vô địch, league
+联赛|giải đấu nhiều đội (theo mùa), giải vô địch quốc gia
 联手|bắt tay hợp tác
 连锁|dây chuyền, chuỗi
 连同|cùng với
@@ -2605,7 +2605,7 @@
 疗养|an dưỡng
 了结|giải quyết xong
 料理|thu xếp; món ăn
-咧嘴|nhếch miệng
+咧嘴|toét miệng, nhe răng
 裂|nứt
 裂缝|vết nứt
 裂痕|vết rạn
@@ -2622,7 +2622,7 @@
 临街|mặt phố
 临近|đến gần
 吝啬|keo kiệt
-灵|linh, nhạy; thiêng
+灵|nhạy, nhanh nhạy; linh nghiệm, hiệu nghiệm
 灵感|cảm hứng
 灵魂|linh hồn
 零件|linh kiện
@@ -2641,7 +2641,7 @@
 领事|lãnh sự
 领事馆|lãnh sự quán
 领土|lãnh thổ
-领悟|lĩnh ngộ
+领悟|hiểu ra, lĩnh hội
 领袖|lãnh tụ
 领养|nhận nuôi
 溜|chuồn; trượt
@@ -2676,7 +2676,7 @@
 搂|ôm
 露面|lộ diện
 炉子|bếp lò
-鲁莽|lỗ mãng
+鲁莽|hấp tấp, liều lĩnh, thiếu suy nghĩ
 卤味|đồ kho tẩm vị
 鹿|hươu, nai
 露2|sương
@@ -2702,10 +2702,10 @@
 抡|vung
 轮换|thay phiên
 轮廓|đường viền, nét chính
-伦理|luân lý
+伦理|đạo đức, luân lý
 轮胎|lốp xe
-论述|luận thuật
-论证|luận chứng
+论述|trình bày và phân tích, bàn luận
+论证|lập luận, chứng minh; luận chứng
 啰唆|dài dòng
 萝卜|củ cải
 螺丝|ốc vít
@@ -2722,8 +2722,8 @@
 麻痹|tê liệt; lơ là
 麻将|mạt chược
 麻辣|cay tê
-麻木|tê dại
-麻醉|gây mê
+麻木|tê dại; thờ ơ, chai sạn
+麻醉|gây mê, gây tê
 码1|việc (一码事); yard
 码2|xếp chồng
 马后炮|xong việc mới nói
@@ -2731,13 +2731,13 @@
 马桶|bồn cầu
 埋藏|chôn giấu
 埋伏|mai phục
-埋没|chôn vùi
+埋没|vùi lấp; làm mai một (tài năng)
 埋头苦干|cắm cúi làm việc
 埋葬|mai táng
 脉搏|mạch đập
-脉络|mạch lạc
+脉络|mạch, trình tự (của bài viết, sự việc); mạch máu
 瞒|giấu
-埋怨|oán trách
+埋怨|trách móc, phàn nàn
 满怀|tràn đầy trong lòng
 漫|tràn
 慢性|mạn tính
@@ -2748,9 +2748,9 @@
 茫茫|mênh mông mù mịt
 盲目|mù quáng
 茫然|ngơ ngác
-矛头|mũi nhọn
+矛头|mũi dùi (công kích)
 冒充|mạo danh
-冒犯|mạo phạm
+冒犯|xúc phạm, mạo phạm
 冒昧|mạo muội
 茂密|rậm rạp
 茂盛|xanh tốt
@@ -2765,7 +2765,7 @@
 没准儿|không chừng
 美德|đức tính tốt
 美化|làm đẹp, tô hồng
-美满|mỹ mãn
+美满|hạnh phúc trọn vẹn, viên mãn
 美妙|tuyệt diệu
 美容|làm đẹp
 美学|mỹ học
@@ -2774,33 +2774,33 @@
 美滋滋|vui sướng lâng lâng
 闷(mēn)|ngột ngạt; hãm (trà)
 闷热|oi bức
-门槛|ngưỡng cửa
-门路|mối quen, cách
+门槛|ngưỡng cửa; điều kiện tối thiểu, rào cản
+门路|cách làm, đường đi nước bước; mối quen biết
 闷(mèn)|buồn chán
 蒙(mēng)|lừa; đoán mò; choáng
 蒙(méng)|che phủ
-萌发|nảy mầm
+萌发|nảy mầm; nảy sinh (ý nghĩ, tình cảm)
 朦胧|mờ ảo
-萌芽|manh nha
+萌芽|nảy mầm; manh nha, mầm mống
 盟友|đồng minh
 猛|mạnh, dữ dội
-猛烈|mãnh liệt
+猛烈|dữ dội, mãnh liệt
 猛然|đột nhiên
-梦幻|mộng ảo
+梦幻|cõi mộng, giấc mơ huyền ảo
 梦寐以求|hằng mơ ước
-眯|lim dim, chợp mắt
+眯|nheo (mắt), lim dim; chợp mắt
 谜|câu đố, bí ẩn
 谜底|lời giải đố
-迷惑|mê hoặc, khó hiểu
+迷惑|bối rối, không hiểu; mê hoặc, đánh lừa
 迷恋|say mê
 弥漫|lan tỏa khắp
-迷失|lạc mất
+迷失|lạc lối, mất phương hướng
 谜团|điều bí ẩn
 迷信|mê tín
 谜语|câu đố
 密布|dày đặc
 秘方|phương thuốc bí truyền
-密封|niêm kín
+密封|đóng kín, bịt kín
 秘诀|bí quyết
 蜜月|tuần trăng mật
 棉花|bông
@@ -2819,10 +2819,10 @@
 苗|mầm, cây non
 苗条|thon thả
 苗头|mầm mống
-瞄准|nhắm trúng
+瞄准|ngắm (bắn); nhắm vào, nhắm tới
 藐视|khinh thường
 渺小|nhỏ nhoi
-庙|miếu
+庙|miếu, đền, chùa
 庙会|hội chùa
 灭绝|tuyệt chủng
 蔑视|miệt thị
@@ -2832,7 +2832,7 @@
 民生|dân sinh
 民事|dân sự
 民意|ý dân
-民营|tư doanh
+民营|tư nhân, dân doanh
 民用|dân dụng
 敏捷|nhanh nhẹn
 敏锐|nhạy bén
@@ -2844,19 +2844,19 @@
 明朗|sáng sủa, rõ ràng
 名利|danh lợi
 明媚|tươi đẹp (nắng xuân)
-名声|thanh danh
+名声|danh tiếng, tiếng tăm
 名言|danh ngôn
 名义|danh nghĩa
 名誉|danh dự
 明智|sáng suốt
-名著|kiệt tác văn học
+名著|tác phẩm nổi tiếng, danh tác
 命2|ra lệnh
-摸索|mò mẫm
+摸索|mò mẫm; tìm tòi
 膜|màng
 磨|mài; hành hạ
 摩擦|ma sát, va chạm
 魔法|ma thuật
-模范|mô phạm, gương mẫu
+模范|tấm gương; gương mẫu
 蘑菇|nấm
 魔鬼|ma quỷ
 磨合|chạy rà; hòa hợp dần
@@ -2885,7 +2885,7 @@
 谋取|mưu lợi, giành lấy
 谋生|mưu sinh
 亩|mẫu (ruộng)
-牡丹|mẫu đơn
+牡丹|hoa mẫu đơn
 拇指|ngón cái
 墓|mộ
 幕|màn, hồi (kịch)
@@ -2895,7 +2895,7 @@
 目瞪口呆|trố mắt há mồm
 墓地|nghĩa địa
 目睹|tận mắt thấy
-幕后|sau màn
+幕后|hậu trường, đằng sau
 木匠|thợ mộc
 募捐|quyên góp
 牧民|dân du mục
@@ -2931,12 +2931,12 @@
 恼羞成怒|thẹn quá hóa giận
 闹事|gây rối
 内存|bộ nhớ (RAM)
-内地|nội địa
+内地|nội địa; Trung Quốc đại lục
 内行|thành thạo; người trong nghề
 内幕|nội tình
 内向|hướng nội
 内需|nhu cầu trong nước
-内在|nội tại
+内在|bên trong, nội tại
 内脏|nội tạng
 嫩|non, mềm
 能耗|mức tiêu thụ năng lượng
@@ -2949,13 +2949,13 @@
 拟定|soạn thảo, dự định
 逆|ngược
 逆境|nghịch cảnh
-匿名|nặc danh
+匿名|ẩn danh, giấu tên; nặc danh
 溺水|đuối nước
 逆行|đi ngược chiều
 黏|dính
 年报|báo cáo năm
 年画|tranh Tết
-年均|bình quân năm
+年均|trung bình hằng năm
 年轮|vòng tuổi (cây)
 年迈|già yếu
 年限|số năm quy định
@@ -2964,7 +2964,7 @@
 念念不忘|nhớ mãi không quên
 念头|ý nghĩ
 娘|mẹ; cô gái
-酿造|ủ, chưng cất
+酿造|ủ, lên men (rượu, giấm, tương)
 鸟巢|tổ chim
 尿|nước tiểu; đi tiểu
 捏|nặn, véo; bịa
@@ -2972,7 +2972,7 @@
 凝固|đông lại
 凝结|ngưng tụ
 宁静|yên tĩnh
-凝聚|kết tụ
+凝聚|ngưng tụ, kết tụ; gắn kết
 凝视|nhìn chăm chú
 拧(nǐng)|vặn
 宁可|thà
@@ -2982,12 +2982,12 @@
 扭曲|méo mó, bóp méo
 扭头|ngoảnh đầu
 扭转|xoay chuyển
-农场|nông trường
+农场|nông trại, trang trại; nông trường
 农历|âm lịch
 农民工|lao động nông thôn lên thành phố
 浓缩|cô đặc
 浓郁|nồng nàn, đậm đà
-浓重|đậm đặc
+浓重|nồng, đậm, nặng (mùi, màu, giọng nói)
 弄虚作假|gian dối
 奴隶|nô lệ
 女方|bên nữ, nhà gái
@@ -3015,8 +3015,8 @@
 盘旋|lượn vòng
 判|phán, xử
 盼|mong ngóng
-判处|tuyên án
-判定|phán định
+判处|xử phạt, kết án (mức án)
+判定|phán đoán, xác định, kết luận
 判决|phán quyết
 叛逆|nổi loạn
 旁人|người ngoài
@@ -3041,7 +3041,7 @@
 烹饪|nấu nướng
 烹调|chế biến món ăn
 棚|lều, giàn
-蓬勃|bừng bừng, phát triển mạnh
+蓬勃|mạnh mẽ, đầy sức sống
 鹏程万里|tiền đồ xán lạn
 澎湃|cuộn trào
 膨胀|phồng lên, bành trướng
@@ -3067,17 +3067,17 @@
 篇幅|độ dài bài viết
 偏见|thành kiến
 偏离|chệch khỏi
-偏旁|thiên bàng, bộ phận của chữ
+偏旁|bộ phận cấu tạo chữ Hán (bên trái, phải...)
 偏僻|hẻo lánh
 偏偏|cứ khăng khăng; oái oăm lại
 偏向|nghiêng về
 偏远|xa xôi hẻo lánh
 片子|phim; tấm phim
-片段|đoạn trích
+片段|đoạn, trích đoạn; mảnh (ký ức)
 漂泊|phiêu bạt
 飘浮|lơ lửng
 漂浮|nổi trên nước
-漂流|trôi dạt
+漂流|trôi dạt; chèo thuyền vượt thác
 飘扬|tung bay
 票房|phòng vé; doanh thu vé
 撇|vứt; nét phẩy
@@ -3089,13 +3089,13 @@
 贫穷|nghèo khổ
 品德|phẩm hạnh
 品位|gu, phẩm vị
-品味|nếm, thưởng thức
+品味|nếm, thưởng thức; gu (thẩm mỹ)
 品行|phẩm hạnh, nết
 聘|mời làm, tuyển
-聘任|bổ nhiệm
+聘任|mời, tuyển vào giữ chức (theo hợp đồng)
 聘用|thuê, tuyển
 屏蔽|chặn, che chắn
-平淡|bình đạm, nhạt
+平淡|bình thường, nhạt nhẽo
 评定|bình xét
 平房|nhà cấp bốn, nhà một tầng
 平和|ôn hòa
@@ -3113,7 +3113,7 @@
 平行|song song
 平庸|tầm thường
 平原|đồng bằng
-屏障|bức bình phong
+屏障|lá chắn, rào chắn
 凭证|chứng từ
 颇|khá, rất
 泼冷水|dội gáo nước lạnh
@@ -3124,13 +3124,13 @@
 破解|giải mã, bẻ khóa
 破旧|cũ nát
 破例|phá lệ
-魄力|khí phách
+魄力|sự quyết đoán, bản lĩnh dám làm
 破裂|rạn vỡ
 破灭|tan vỡ
-迫使|buộc phải
+迫使|ép buộc, khiến (ai) phải
 破碎|vỡ vụn
 扑克|bài tú lơ khơ
-铺路|trải đường
+铺路|trải đường, làm đường; mở đường, tạo điều kiện
 扑面而来|ập vào mặt
 菩萨|Bồ Tát
 谱|bản nhạc; bảng; phổ nhạc
@@ -3154,8 +3154,8 @@
 奇特|kỳ lạ đặc biệt
 齐心协力|đồng tâm hiệp lực
 旗帜|ngọn cờ
-起步|khởi bước
-起草|khởi thảo
+起步|bắt đầu, khởi đầu; xuất phát
+起草|soạn thảo, viết bản nháp
 启程|lên đường
 起程|lên đường
 启迪|khai mở, gợi mở
@@ -3171,7 +3171,7 @@
 乞讨|ăn xin
 企图|mưu toan
 启用|đưa vào sử dụng
-岂有此理|lẽ nào lại thế
+岂有此理|thật vô lý, lẽ nào lại thế
 器材|thiết bị, khí tài
 气愤|tức giận
 气管|khí quản
@@ -3187,11 +3187,11 @@
 弃权|bỏ phiếu trắng, bỏ quyền
 气色|sắc mặt
 气势|khí thế
-气息|hơi thở
+气息|hơi thở; hơi hướng, không khí (thời đại)
 气象|khí tượng
 器械|dụng cụ, khí giới
 气压|áp suất khí
-契约|khế ước
+契约|hợp đồng, giao kèo, khế ước
 器重|coi trọng, tin dùng
 掐|bấu, véo, ngắt
 卡|mắc kẹt; cái kẹp
@@ -3204,7 +3204,7 @@
 千变万化|thiên biến vạn hóa
 牵扯|dính líu
 千方百计|trăm phương ngàn kế
-牵挂|canh cánh lo
+牵挂|lo nghĩ, nhớ mong, bận lòng
 迁就|nhân nhượng
 千军万马|thiên quân vạn mã
 千钧一发|ngàn cân treo sợi tóc
@@ -3221,7 +3221,7 @@
 钱财|tiền tài
 前程|tiền đồ
 虔诚|thành kính
-潜伏|tiềm phục, ẩn náu
+潜伏|ẩn náu, mai phục; ủ bệnh
 前赴后继|lớp trước ngã lớp sau tiến
 潜能|tiềm năng
 前任|người tiền nhiệm; người cũ
@@ -3245,12 +3245,12 @@
 呛(qiāng)|sặc (nước, cơm)
 腔|khoang; giọng
 枪毙|xử bắn
-强盗|cường đạo
+强盗|kẻ cướp, tên cướp
 强加|áp đặt
 强劲|mạnh mẽ
 强势|thế mạnh; áp đảo
 强项|điểm mạnh
-强行|dùng sức ép làm
+强行|cưỡng ép, cố làm bằng được
 强硬|cứng rắn
 强占|chiếm bằng vũ lực
 强制|cưỡng chế
@@ -3268,23 +3268,23 @@
 切磋|trao đổi học hỏi
 切割|cắt
 切换|chuyển đổi
-且|và lại; tạm
+且|vả lại, hơn nữa; tạm
 锲而不舍|kiên trì không bỏ
 切记|nhớ kỹ
 切忌|tuyệt đối tránh
 窃取|đánh cắp
-切身|thiết thân
+切身|liên quan trực tiếp đến bản thân, của chính mình
 惬意|thư thái
 侵犯|xâm phạm
 侵害|xâm hại
 亲和力|sự gần gũi dễ mến
-亲近|thân cận
+亲近|gần gũi, thân thiết; lại gần, làm thân
 侵略|xâm lược
 钦佩|khâm phục
 侵权|xâm phạm quyền
 亲热|thân mật, nồng nhiệt
-亲身|bản thân (trải qua)
-亲生|ruột thịt
+亲身|tự mình, đích thân (trải qua)
+亲生|ruột, đẻ (con đẻ, cha mẹ đẻ)
 亲手|tự tay
 亲眼|tận mắt
 侵占|xâm chiếm
@@ -3297,16 +3297,16 @@
 清澈|trong vắt
 清除|dọn sạch, loại bỏ
 清脆|trong trẻo
-清单|danh sách kê
+清单|danh sách, bảng kê
 倾倒|nghiêng đổ; ngưỡng mộ
 倾家荡产|khuynh gia bại sản
-清静|thanh tĩnh
+清静|yên tĩnh, vắng vẻ
 青睐|ưu ái
 清凉|mát lành
 轻蔑|khinh miệt
 轻视|coi nhẹ
 倾诉|giãi bày
-青铜器|đồ đồng thau cổ
+青铜器|đồ đồng cổ (đồng thiếc)
 轻微|nhẹ, chút ít
 倾销|bán phá giá
 倾斜|nghiêng
@@ -3314,11 +3314,11 @@
 轻型|loại nhẹ
 情报|tình báo
 情不自禁|không kìm được lòng
-情调|tình điệu, không khí
+情调|không khí lãng mạn, phong vị riêng
 情怀|tâm tình, hoài bão
 情结|nỗi vương vấn, phức cảm
-情境|tình cảnh
-情理|tình lý
+情境|tình huống, bối cảnh
+情理|lẽ phải, lẽ thường tình
 情侣|cặp tình nhân
 情人|người tình
 情商|trí tuệ cảm xúc (EQ)
@@ -3342,16 +3342,16 @@
 区区|cỏn con
 曲线|đường cong
 趋于|có xu hướng
-曲折|quanh co, khúc khuỷu
+曲折|quanh co, khúc khuỷu; trắc trở, lắm thăng trầm
 驱逐|trục xuất
-取而代之|thay thế vào chỗ
+取而代之|thế chỗ, thay thế
 取材|lấy chất liệu
 取缔|cấm, dẹp bỏ
 取经|thỉnh kinh; học kinh nghiệm
-取决|quyết định bởi
+取决|phụ thuộc vào, tùy thuộc vào
 取暖|sưởi ấm
 取胜|giành thắng lợi
-取笑|trêu cười
+取笑|chế giễu, trêu chọc
 曲艺|nghệ thuật nói hát dân gian
 去除|loại bỏ
 去处|nơi đến
@@ -3373,10 +3373,10 @@
 全心全意|toàn tâm toàn ý
 权益|quyền lợi
 劝告|khuyên bảo
-劝说|thuyết phục
+劝说|khuyên nhủ, thuyết phục
 劝阻|khuyên can
 缺口|chỗ khuyết, thiếu hụt
-缺失|thiếu sót
+缺失|thiếu hụt, khiếm khuyết
 缺席|vắng mặt
 瘸|què
 确切|xác đáng, chính xác
@@ -3385,7 +3385,7 @@
 确诊|chẩn đoán xác định
 燃放|đốt (pháo)
 燃气|khí đốt
-燃油|dầu đốt
+燃油|nhiên liệu lỏng (xăng, dầu)
 嚷|la lối
 让步|nhượng bộ
 饶|tha
@@ -3405,22 +3405,22 @@
 人道|nhân đạo
 人格|nhân cách
 人间|nhân gian
-人品|nhân phẩm
+人品|phẩm chất, tư cách (con người)
 人气|độ nổi tiếng
 人情|tình người, ân tình
 人权|nhân quyền
 人身|thân thể con người
 人手|nhân lực
 人文|nhân văn
-人性|nhân tính
+人性|bản tính con người, nhân tính
 任性|tùy hứng, bướng
-人选|người được chọn
-人缘儿|quan hệ được lòng người
+人选|người được chọn, ứng viên
+人缘儿|sự được lòng mọi người
 人造|nhân tạo
 人质|con tin
 忍耐|nhẫn nại
-忍心|nhẫn tâm
-任|mặc cho; bổ nhiệm; bất kể
+忍心|nỡ, nỡ lòng; nhẫn tâm
+任|bổ nhiệm; giữ chức; mặc cho; bất kể
 任命|bổ nhiệm
 任期|nhiệm kỳ
 韧性|tính dẻo dai
@@ -3440,7 +3440,7 @@
 容纳|chứa được
 容器|đồ đựng
 融洽|hòa hợp
-容忍|dung thứ
+容忍|chịu đựng, nhẫn nhịn; dung thứ
 荣幸|vinh hạnh
 容许|cho phép
 容颜|dung nhan
@@ -3449,7 +3449,7 @@
 冗长|dài dòng
 揉|dụi, xoa, nhào
 柔和|dịu nhẹ
-如痴如醉|say sưa như mê
+如痴如醉|say mê ngây ngất
 如期|đúng kỳ hạn
 如实|đúng sự thật
 如意|như ý
@@ -3458,7 +3458,7 @@
 乳制品|chế phẩm sữa
 入场|vào cửa
 入场券|vé vào cửa
-入侵|xâm nhập
+入侵|xâm lược; xâm nhập
 入手|bắt tay từ; mua được
 软弱|yếu mềm
 软实力|sức mạnh mềm
@@ -3472,7 +3472,7 @@
 撒|buông, thả; tung
 撒谎|nói dối
 赛|thi đấu
-赛车|đua xe
+赛车|đua xe; xe đua
 赛季|mùa giải
 赛跑|chạy thi
 三番五次|năm lần bảy lượt
@@ -3490,7 +3490,7 @@
 扫兴|mất hứng
 嫂子|chị dâu
 扫帚|cái chổi
-僧人|tăng nhân
+僧人|nhà sư
 纱|sa, vải mỏng
 杀毒|diệt vi-rút
 杀害|sát hại
@@ -3504,7 +3504,7 @@
 煽动|kích động
 山谷|thung lũng
 山岭|dãy núi
-山脉|mạch núi
+山脉|dãy núi
 山寨|sơn trại; hàng nhái
 闪烁|nhấp nháy
 善|thiện; giỏi về
@@ -3514,16 +3514,16 @@
 擅自|tự tiện
 伤脑筋|đau đầu, nan giải
 伤残|thương tật
-商贩|người bán hàng rong
-伤感|thương cảm
+商贩|người buôn bán nhỏ, tiểu thương
+伤感|buồn bã, sầu muộn
 商贾|thương nhân (văn viết)
 伤痕|vết thương, sẹo
 商机|cơ hội kinh doanh
 伤势|tình trạng vết thương
 商讨|thảo luận
-商议|thương nghị
+商议|bàn bạc, thảo luận
 商用|dùng trong thương mại
-赏识|thưởng thức tài năng, coi trọng
+赏识|đánh giá cao, coi trọng (tài năng)
 尚|còn, vẫn
 上半场|hiệp một
 上报|báo lên trên; lên báo
@@ -3558,18 +3558,18 @@
 设定|thiết lập
 设法|tìm cách
 社会主义|chủ nghĩa xã hội
-社交|xã giao
+社交|giao tiếp xã hội, giao du
 涉猎|đọc lướt qua nhiều lĩnh vực
 社团|câu lạc bộ, đoàn thể
 涉嫌|bị tình nghi
-深奥|thâm thúy
+深奥|sâu xa, khó hiểu
 申办|xin đăng cai
 申报|khai báo
-身不由己|thân bất do kỷ
+身不由己|không tự chủ được, không làm theo ý mình được
 深沉|trầm lắng
 深化|đi sâu thêm
-身价|giá trị bản thân
-申领|xin lĩnh
+身价|giá trị, địa vị của một người; giá chuyển nhượng
+申领|xin cấp, làm thủ tục nhận
 深切|sâu sắc tha thiết
 深情|tình cảm sâu nặng
 深情厚谊|tình sâu nghĩa nặng
@@ -3584,25 +3584,25 @@
 呻吟|rên rỉ
 身影|bóng dáng
 深造|học lên cao
-伸张|mở rộng, bênh vực
+伸张|giương cao, bênh vực (chính nghĩa)
 身子|thân thể
 神气|vẻ mặt; oai phong
-神情|thần sắc
-神圣|thần thánh, thiêng liêng
-神态|thần thái
+神情|vẻ mặt, thần sắc
+神圣|thiêng liêng, thần thánh
+神态|vẻ mặt, thần sắc, dáng vẻ
 神仙|thần tiên
 审|xét xử, thẩm tra
 审查|thẩm tra
 审定|thẩm định
 审核|xét duyệt
 审计|kiểm toán
-审理|xét xử (thụ lý)
+审理|xét xử, thẩm tra xử lý (vụ án)
 审判|xét xử
 审批|phê duyệt
 审视|xem xét kỹ
 肾|thận
 渗|thấm, rỉ
-渗透|thẩm thấu
+渗透|thấm vào, thẩm thấu; thâm nhập
 慎重|thận trọng
 生产线|dây chuyền sản xuất
 声称|tuyên bố rằng
@@ -3625,7 +3625,7 @@
 生育|sinh đẻ
 声誉|danh tiếng
 升值|tăng giá trị
-绳子|dây thừng
+绳子|sợi dây, dây thừng
 省略|lược bớt
 省事|đỡ việc
 盛产|sản xuất nhiều
@@ -3660,7 +3660,7 @@
 施行|thi hành
 施压|gây áp lực
 施展|thi thố
-师长|thầy cô, bậc thầy
+师长|thầy cô; sư đoàn trưởng
 师资|đội ngũ giáo viên
 失踪|mất tích
 时隔|cách (bao lâu)
@@ -3670,12 +3670,12 @@
 时好时坏|lúc tốt lúc xấu
 实话实说|có sao nói vậy
 时节|tiết, mùa
-时空|thời không
+时空|không gian và thời gian
 实况|tình hình thực tế, trực tiếp
-时髦|mốt
+时髦|hợp mốt, thời thượng
 时时|luôn luôn
 时事|thời sự
-实事求是|thực sự cầu thị
+实事求是|thực tế, dựa đúng vào sự thật
 食宿|ăn ở
 实体|thực thể
 实物|vật thật
@@ -3692,10 +3692,10 @@
 世代|đời đời; thế hệ
 试点|thí điểm
 是非|thị phi, đúng sai
-世故|sành đời, khéo
+世故|sự từng trải, lối đối nhân xử thế
 嗜好|sở thích, thú
 侍候|hầu hạ
-事迹|sự tích, thành tích
+事迹|việc làm đáng nêu gương, thành tích
 世间|thế gian
 视角|góc nhìn
 适量|lượng vừa phải
@@ -3718,7 +3718,7 @@
 收复|thu hồi (đất)
 收割|gặt
 收据|biên lai
-收敛|thu mình, bớt lại
+收敛|kiềm chế, bớt lại (thái độ, hành vi)
 收留|cưu mang
 收买|mua chuộc
 收视率|tỷ suất người xem
@@ -3729,7 +3729,7 @@
 手册|sổ tay
 首创|sáng tạo đầu tiên
 手动|thủ công, bằng tay
-首付|trả trước đợt đầu
+首付|tiền trả trước, khoản trả đợt đầu
 首府|thủ phủ
 守候|chờ đợi, trông
 守护|bảo vệ, canh giữ
@@ -3744,7 +3744,7 @@
 首席|hàng đầu, trưởng
 守信|giữ chữ tín
 手艺|tay nghề
-手掌|bàn tay
+手掌|lòng bàn tay, bàn tay
 守株待兔|ôm cây đợi thỏ
 受宠若惊|được ưu ái mà ngỡ ngàng
 受挫|bị trở ngại
@@ -3755,11 +3755,11 @@
 受苦|chịu khổ
 受理|thụ lý
 受骗|bị lừa
-授权|trao quyền
+授权|ủy quyền, trao quyền, cấp phép
 受益|được lợi
 受益匪浅|thu lợi không ít
 授予|trao tặng
-受罪|chịu tội, khổ sở
+受罪|chịu khổ, khổ sở, bị hành hạ
 梳|chải (đầu); lược
 舒畅|khoan khoái
 疏导|khơi thông
@@ -3793,7 +3793,7 @@
 耍|chơi, giở trò
 耍赖|ăn vạ, giở trò cùn
 衰减|suy giảm
-摔跤|vật; ngã
+摔跤|ngã; đấu vật
 衰竭|suy kiệt
 衰落|suy tàn
 衰弱|suy nhược
@@ -3815,15 +3815,15 @@
 水晶|pha lê
 水利|thủy lợi
 水龙头|vòi nước
-水落石出|cháy nhà ra mặt chuột, sự thật phơi bày
+水落石出|sự thật phơi bày, sự việc sáng tỏ
 水汽|hơi nước
-水土|đất và nước
+水土|đất và nước; khí hậu, thủy thổ
 水域|vùng nước
 水源|nguồn nước
 水涨船高|nước lên thuyền lên
 水准|trình độ
 睡袋|túi ngủ
-税收|thu thuế
+税收|thuế, tiền thuế (nhà nước thu)
 税务|thuế vụ
 顺差|xuất siêu, thặng dư
 顺畅|trôi chảy
@@ -3831,12 +3831,12 @@
 顺理成章|hợp lẽ tự nhiên
 顺路|tiện đường
 顺其自然|thuận theo tự nhiên
-顺势|thuận thế
-顺手|thuận tay
+顺势|nhân đà, nhân tiện
+顺手|thuận tay, suôn sẻ; tiện tay
 顺心|vừa ý
 顺延|dời theo thứ tự
 顺应|thuận theo
-说不上|không nói được là
+说不上|không nói rõ được; chưa thể coi là
 说谎|nói dối
 说情|nói giúp, xin hộ
 硕果|thành quả lớn
@@ -3854,7 +3854,7 @@
 思索|suy ngẫm
 私下|riêng tư, ngầm
 思绪|dòng suy nghĩ
-私营|tư doanh
+私营|tư nhân
 私有|tư hữu
 私自|tự ý
 死心|hết hy vọng
@@ -3866,7 +3866,7 @@
 四面八方|bốn phương tám hướng
 寺庙|chùa miếu
 似是而非|giống đúng mà lại sai
-四通八达|thông thương bốn ngả
+四通八达|đường sá thông suốt khắp nơi
 肆无忌惮|ngang ngược không kiêng nể
 饲养|chăn nuôi
 四肢|tứ chi
@@ -3892,15 +3892,15 @@
 素材|tư liệu sáng tác
 诉苦|than khổ
 诉求|yêu cầu, nguyện vọng
-素食|đồ chay
+素食|đồ chay; ăn chay
 诉说|kể lể
 诉讼|kiện tụng
-素养|phẩm chất rèn luyện
+素养|trình độ, phẩm chất (được bồi dưỡng)
 诉诸|viện đến
 蒜|tỏi
 算计|tính toán; mưu hại
 算盘|bàn tính
-算数|tính toán; giữ lời
+算数|giữ lời, có hiệu lực; đếm, tính số
 算账|tính sổ
 虽说|tuy rằng
 随处可见|đâu cũng thấy
@@ -3929,7 +3929,7 @@
 胎|thai; lốp
 胎儿|thai nhi
 泰斗|ngôi sao sáng, bậc thầy
-太极|thái cực
+太极|thái cực; thái cực quyền
 太平|thái bình
 态势|tình thế
 贪|tham
@@ -3945,7 +3945,7 @@
 坦白|thẳng thắn; khai thật
 坦诚|thành thật cởi mở
 坦克|xe tăng
-坦然|thản nhiên
+坦然|bình thản, thanh thản
 坦率|thẳng thắn
 坦言|nói thẳng
 毯子|chăn, thảm mỏng
@@ -3997,7 +3997,7 @@
 体谅|thông cảm
 体面|thể diện, đàng hoàng
 体能|thể lực
-体魄|thể phách
+体魄|thể chất, sức vóc
 体态|dáng người
 体贴|chu đáo, ân cần
 体制|thể chế
@@ -4005,33 +4005,33 @@
 剃|cạo
 替补|dự bị
 替换|thay thế
-天长地久|thiên trường địa cửu
+天长地久|bền lâu mãi mãi (thường nói về tình yêu)
 天敌|thiên địch
 天地|trời đất
 天鹅|thiên nga
 天分|thiên phú
-天赋|thiên phú
+天赋|năng khiếu, tài năng bẩm sinh; trời phú
 天花板|trần nhà
 添加剂|chất phụ gia
 天经地义|lẽ hiển nhiên
 天伦之乐|niềm vui sum họp gia đình
-天平|cái cân
+天平|cân đĩa, cân thăng bằng
 天桥|cầu vượt đi bộ
 天生|bẩm sinh
-天使|thiên sứ
+天使|thiên thần, thiên sứ
 天堂|thiên đường
 天线|ăng-ten
-天性|thiên tính
+天性|bản tính trời sinh
 填补|lấp, bù
 填充|lấp đầy
 田间|ngoài đồng
 甜美|ngọt ngào
 甜蜜|ngọt ngào hạnh phúc
 田野|đồng ruộng
-田园|điền viên
+田园|đồng quê, điền viên
 舔|liếm
 挑剔|kén chọn, xét nét
-调和|điều hòa, trộn đều
+调和|hài hòa; hòa giải; pha trộn đều
 调剂|điều chỉnh, thay đổi không khí
 调解|hòa giải
 调侃|trêu đùa
@@ -4041,7 +4041,7 @@
 条理|mạch lạc, thứ tự
 调料|gia vị
 调试|chạy thử hiệu chỉnh
-条约|điều ước
+条约|hiệp ước, điều ước quốc tế
 挑|khều; khiêu khích
 挑拨|khích bác, chia rẽ
 挑衅|khiêu khích
@@ -4049,7 +4049,7 @@
 跳动|đập, nhảy
 跳伞|nhảy dù
 眺望|nhìn ra xa
-跳跃|nhảy vọt
+跳跃|nhảy, bật nhảy
 贴切|sát, đúng (cách dùng từ)
 铁|sắt; chắc như đinh
 帖子|bài đăng
@@ -4078,11 +4078,11 @@
 同等|ngang nhau
 同感|cùng cảm nghĩ
 同伙|đồng bọn
-同盟|đồng minh
+同盟|liên minh, đồng minh
 同期|cùng kỳ
 同仁|đồng nghiệp
 同志|đồng chí
-同舟共济|cùng hội cùng thuyền
+同舟共济|cùng nhau vượt qua khó khăn
 捅|chọc, đâm
 筒|ống
 统筹|trù tính chung
@@ -4092,11 +4092,11 @@
 偷窥|nhìn trộm
 偷懒|lười, trốn việc
 投奔|đến nương nhờ
-投放|đưa ra (thị trường)
+投放|tung ra (thị trường), đăng (quảng cáo); bỏ vào, thả
 投稿|gửi bài
 头号|số một
 投机|đầu cơ; hợp ý
-投射|ném; chiếu
+投射|chiếu, rọi (ánh sáng, ánh mắt); ném, phóng
 投身|dấn thân
 头条|tin trang nhất
 头头是道|nói đâu ra đấy
@@ -4104,7 +4104,7 @@
 投降|đầu hàng
 投掷|ném
 透彻|thấu đáo
-透气|thoáng khí
+透气|thoáng khí; hít thở không khí, cho thoáng
 透支|thấu chi; vắt kiệt
 凸|lồi
 秃|trọc, trụi
@@ -4117,7 +4117,7 @@
 徒步|đi bộ
 徒劳|uổng công
 屠杀|tàn sát
-图形|đồ hình
+图形|hình vẽ, hình dạng, đồ họa
 图纸|bản vẽ
 吐槽|than phiền, cà khịa
 土生土长|sinh ra và lớn lên tại chỗ
@@ -4135,7 +4135,7 @@
 推卸|đùn đẩy
 推选|bầu chọn
 推移|trôi đi, chuyển dời
-颓废|suy đồi, sa sút
+颓废|chán chường, sa sút tinh thần; suy đồi
 退步|thụt lùi
 退化|thoái hóa
 退回|trả lại; quay lại
@@ -4150,7 +4150,7 @@
 脱节|tách rời, lệch nhịp
 脱口而出|buột miệng nói
 拖累|làm liên lụy
-脱离|thoát ly
+脱离|thoát khỏi, tách rời
 脱落|rụng, bong
 拖欠|nợ dây dưa
 脱身|thoát thân
@@ -4158,7 +4158,7 @@
 驮|thồ, cõng
 妥|ổn thỏa
 妥当|ổn thỏa
-妥善|thỏa đáng
+妥善|ổn thỏa, chu đáo
 妥协|thỏa hiệp
 椭圆|hình bầu dục
 拓宽|mở rộng
@@ -4171,12 +4171,12 @@
 瓦解|tan rã
 歪曲|xuyên tạc
 外币|ngoại tệ
-外行|người ngoài nghề
+外行|không thạo, không rành; người ngoài nghề
 外号|biệt danh
 外汇|ngoại hối
 外籍|quốc tịch nước ngoài
 外贸|ngoại thương
-外貌|ngoại mạo
+外貌|ngoại hình, vẻ bề ngoài
 外向|hướng ngoại
 外星人|người ngoài hành tinh
 外援|ngoại viện; ngoại binh
@@ -4193,11 +4193,11 @@
 玩意儿|đồ chơi; thứ, món
 丸子|viên (thịt, thuốc)
 挽|kéo, khoác tay; vãn hồi
-挽回|vãn hồi
+挽回|cứu vãn, lấy lại
 挽救|cứu vãn
 晚年|tuổi già
 晚期|giai đoạn cuối
-惋惜|thương tiếc, tiếc nuối
+惋惜|tiếc nuối, lấy làm tiếc
 晚霞|ráng chiều
 万分|vô cùng
 万能|vạn năng
@@ -4216,7 +4216,7 @@
 旺|thịnh, mạnh
 旺季|mùa cao điểm
 旺盛|dồi dào, mạnh
-妄想|vọng tưởng
+妄想|ảo tưởng, mong điều viển vông
 望远镜|ống nhòm, kính viễn vọng
 微|hơi, nhỏ
 微波炉|lò vi sóng
@@ -4230,7 +4230,7 @@
 微弱|yếu ớt
 威慑|răn đe
 微生物|vi sinh vật
-威望|uy vọng
+威望|uy tín, danh vọng
 微微|khe khẽ, hơi
 威信|uy tín
 微型|cỡ siêu nhỏ
@@ -4248,7 +4248,7 @@
 尾气|khí thải xe
 尾声|đoạn kết
 萎缩|teo lại, co hẹp
-委婉|uyển chuyển, nói giảm
+委婉|khéo léo, tế nhị (lời nói)
 委员|ủy viên
 委员会|ủy ban
 伪造|làm giả
@@ -4256,7 +4256,7 @@
 味精|mì chính
 畏惧|sợ sệt
 蔚蓝|xanh thẳm
-慰劳|úy lạo
+慰劳|thăm hỏi động viên, khao (người vất vả)
 未免|có phần hơi, không khỏi
 卫视|truyền hình vệ tinh
 畏缩|co rụt sợ sệt
@@ -4272,9 +4272,9 @@
 温室|nhà kính
 温习|ôn tập
 温馨|ấm cúng
-瘟疫|ôn dịch
+瘟疫|dịch bệnh
 文|văn; bài văn
-文盲|mù chữ
+文盲|người mù chữ
 文凭|bằng cấp
 文人|văn nhân
 文雅|nho nhã
@@ -4300,11 +4300,11 @@
 呜咽|nức nở
 乌云|mây đen
 无比|vô cùng
-无边无际|vô biên
-无不|không ai không
+无边无际|mênh mông, không bờ bến
+无不|không ai (gì) là không, đều
 无偿|không công, miễn phí
 无耻|vô liêm sỉ
-无从|không biết từ đâu mà
+无从|không có cách nào, không biết bắt đầu từ đâu
 无敌|vô địch
 无动于衷|dửng dưng
 无非|chẳng qua là
@@ -4323,8 +4323,8 @@
 无理|vô lý
 无论如何|dù thế nào
 无能|bất tài
-无能为力|không giúp gì được
-无情|vô tình
+无能为力|bất lực, không làm gì được
+无情|tàn nhẫn, lạnh lùng, không có tình cảm
 无穷|vô cùng tận
 无私|vô tư, không vụ lợi
 无所事事|ăn không ngồi rồi
@@ -4334,13 +4334,13 @@
 无线|không dây
 无形|vô hình
 无须|không cần
-无意|vô ý
+无意|không có ý định; vô tình, không cố ý
 无忧无虑|vô lo vô nghĩ
 无缘|không có duyên
-无知|vô tri, không hiểu biết
+无知|thiếu hiểu biết, ngu dốt
 捂|bịt, che
 舞|múa; vung
-五官|ngũ quan
+五官|các nét trên khuôn mặt, ngũ quan
 五花八门|đủ kiểu đủ loại
 五湖四海|ngũ hồ tứ hải, khắp nơi
 武力|vũ lực
@@ -4353,9 +4353,9 @@
 误导|gây hiểu lầm
 务工|đi làm thuê
 物力|vật lực
-物流|hậu cần, logistics
-物美价廉|ngon bổ rẻ
-误区|ngộ nhận
+物流|logistics, vận chuyển và giao nhận hàng
+物美价廉|hàng tốt giá rẻ
+误区|quan niệm sai lầm, chỗ dễ hiểu sai
 物色|tìm chọn
 务实|thực tế, thiết thực
 物证|vật chứng
@@ -4411,14 +4411,14 @@
 下达|truyền xuống
 下跌|sụt giảm
 吓唬|dọa nạt
-下滑|trượt xuống
+下滑|trượt xuống; sụt giảm
 下级|cấp dưới
 下令|ra lệnh
 下落|tung tích
 吓人|đáng sợ
 下手|ra tay
-下属|thuộc hạ
-下台|xuống đài, mất chức
+下属|cấp dưới
+下台|mất chức, từ chức; xuống sân khấu
 下调|điều chỉnh giảm
 下行|đi xuống
 下意识|theo phản xạ, vô thức
@@ -4427,7 +4427,7 @@
 掀|vén, lật
 先锋|tiên phong
 仙鹤|hạc
-鲜活|tươi sống
+鲜活|tươi sống; sống động
 先例|tiền lệ
 鲜美|tươi ngon
 仙女|tiên nữ
@@ -4439,7 +4439,7 @@
 闲话|chuyện phiếm, lời ra tiếng vào
 衔接|nối tiếp
 嫌弃|chê bỏ
-嫌疑|hiềm nghi
+嫌疑|sự tình nghi, nghi vấn
 闲置|để không
 显而易见|hiển nhiên dễ thấy
 显赫|hiển hách
@@ -4454,7 +4454,7 @@
 馅|nhân (bánh)
 献|dâng, hiến
 现成|có sẵn
-限定|hạn định
+限定|giới hạn, quy định (phạm vi, số lượng)
 宪法|hiến pháp
 陷害|hãm hại
 陷阱|cạm bẫy
@@ -4466,7 +4466,7 @@
 相辅相成|bổ trợ lẫn nhau
 相继|lần lượt
 相近|gần giống
-香料|hương liệu
+香料|gia vị, hương liệu
 镶嵌|khảm
 乡亲|bà con cùng quê
 相识|quen nhau
@@ -4480,9 +4480,9 @@
 详尽|tường tận
 享|hưởng
 想方设法|tìm đủ mọi cách
-响亮|vang dội
+响亮|vang, to rõ
 响应|hưởng ứng
-享用|hưởng dùng
+享用|thưởng thức, hưởng thụ, dùng
 享有|được hưởng
 巷|ngõ, hẻm
 向导|người dẫn đường
@@ -4497,9 +4497,9 @@
 销毁|tiêu hủy
 消磨|mài mòn; giết thời gian
 消遣|tiêu khiển
-潇洒|phóng khoáng, tiêu sái
-萧条|tiêu điều
-嚣张|ngang tàng
+潇洒|phóng khoáng, phong độ
+萧条|tiêu điều; suy thoái, đình trệ
+嚣张|ngông cuồng, hống hách
 小菜一碟|chuyện nhỏ
 小丑|chú hề
 小费|tiền boa
@@ -4510,7 +4510,7 @@
 小提琴|vĩ cầm
 小心翼翼|hết sức cẩn thận
 效仿|noi theo, bắt chước
-孝敬|hiếu kính
+孝敬|hiếu thảo, kính trọng (cha mẹ); biếu
 效力|hiệu lực; phục vụ
 孝顺|hiếu thảo
 肖像|chân dung
@@ -4519,11 +4519,11 @@
 挟持|khống chế, bắt giữ
 协定|hiệp định
 邪恶|tà ác
-协商|hiệp thương
+协商|bàn bạc, thương lượng
 携手|chung tay
-协同|hiệp đồng
+协同|phối hợp, hiệp lực
 协作|cộng tác
-写照|bức họa phản ánh
+写照|hình ảnh phản ánh chân thực; khắc họa
 泄|xả, rò rỉ
 泻|chảy xiết; tiêu chảy
 卸|dỡ, tháo
@@ -4537,11 +4537,11 @@
 心安理得|lòng dạ thanh thản
 心病|tâm bệnh, nỗi lo thầm
 心肠|tấm lòng
-新潮|tân thời
+新潮|hợp thời, sành điệu; trào lưu mới
 新陈代谢|trao đổi chất
 薪酬|lương thưởng
 新春|tân xuân
-心得|tâm đắc, điều rút ra
+心得|điều rút ra, kinh nghiệm thu được
 心甘情愿|cam tâm tình nguyện
 心慌|hồi hộp hoang mang
 心急如焚|lòng nóng như lửa
@@ -4551,23 +4551,23 @@
 辛勤|cần cù
 心声|tiếng lòng
 新生|học sinh mới; tái sinh
-心事|tâm sự
+心事|nỗi niềm, điều lo nghĩ trong lòng
 新式|kiểu mới
 新手|lính mới
-心思|tâm tư
+心思|tâm tư, ý nghĩ; tâm trí, hứng thú
 心酸|xót xa
 辛酸|chua xót, cay đắng
 欣慰|vui mừng yên lòng
 欣喜|mừng vui
 心想事成|muốn gì được nấy
 欣欣向荣|phát triển phồn vinh
-心胸|tấm lòng, bụng dạ
+心胸|lòng dạ, độ lượng (rộng hay hẹp)
 心血|tâm huyết
-心眼儿|lòng dạ; để ý
+心眼儿|lòng dạ; sự tinh ý, khôn khéo
 心意|tấm lòng thành
 信贷|tín dụng
 信件|thư từ
-信仰|tín ngưỡng
+信仰|tín ngưỡng, niềm tin; tin theo
 信誉|uy tín
 腥|tanh
 兴奋剂|chất kích thích, doping
@@ -4604,7 +4604,7 @@
 凶恶|hung ác
 凶狠|hung dữ
 胸怀|tấm lòng, hoài bão
-凶猛|hung mãnh
+凶猛|hung dữ, dữ tợn; dữ dội
 凶手|hung thủ
 胸膛|lồng ngực
 汹涌|cuồn cuộn
@@ -4620,23 +4620,23 @@
 休眠|ngủ đông
 休想|đừng hòng
 休养|nghỉ dưỡng
-修养|tu dưỡng
+修养|phẩm cách, sự có giáo dục; trình độ
 修正|chỉnh sửa
 绣|thêu
 锈|gỉ sét
 嗅|ngửi
 嗅觉|khứu giác
-秀丽|thanh tú
+秀丽|tươi đẹp (phong cảnh); thanh tú
 秀美|đẹp thanh nhã
 袖手旁观|khoanh tay đứng nhìn
 袖珍|bỏ túi, cỡ nhỏ
 须|phải, cần
-虚|hư, yếu; rỗng
+虚|trống rỗng; yếu; không có thật
 虚构|hư cấu
 虚幻|hư ảo
 虚假|giả dối
 虚拟|ảo, giả lập
-虚荣|hư vinh
+虚荣|thói háo danh; ham hư vinh
 虚弱|yếu ớt
 虚伪|giả tạo
 须知|điều cần biết
@@ -4647,7 +4647,7 @@
 续|nối tiếp
 絮叨|lải nhải
 续航|hành trình liên tục, thời lượng pin
-酗酒|nghiện rượu
+酗酒|uống rượu vô độ, nghiện rượu
 序列|dãy, chuỗi
 畜牧|chăn nuôi
 序幕|màn mở đầu
@@ -4655,19 +4655,19 @@
 序言|lời tựa
 宣称|tuyên bố, xưng
 宣读|đọc trước công chúng
-宣告|tuyên cáo
+宣告|tuyên bố
 喧哗|ồn ào
 喧闹|huyên náo
 宣誓|tuyên thệ
 宣泄|trút bỏ (cảm xúc)
 宣言|tuyên ngôn
-宣扬|tuyên dương, truyền bá
+宣扬|tuyên truyền, truyền bá; rêu rao
 玄|huyền bí, khó tin
 悬|treo lơ lửng
 悬挂|treo
-玄机|huyền cơ
+玄机|điều bí ẩn sâu xa
 旋律|giai điệu
-悬念|hồi hộp, nút thắt truyện
+悬念|sự hồi hộp chờ đợi, tình tiết gay cấn (phim, truyện)
 悬殊|chênh lệch lớn
 旋涡|xoáy nước
 悬崖|vách đá
@@ -4682,7 +4682,7 @@
 学识|học thức
 学士|cử nhân
 学说|học thuyết
-穴位|huyệt vị
+穴位|huyệt, huyệt đạo (trên cơ thể)
 学业|việc học
 学子|học trò, sĩ tử
 雪山|núi tuyết
@@ -4692,9 +4692,9 @@
 熏|hun, xông
 熏陶|hun đúc
 勋章|huân chương
-旬|mười ngày (tuần trăng)
+旬|tuần mười ngày (thượng, trung, hạ tuần); mười tuổi
 寻|tìm
-寻常|tầm thường, bình thường
+寻常|bình thường, thông thường
 巡回|lưu động, vòng quanh
 巡逻|tuần tra
 寻觅|tìm kiếm
@@ -4702,7 +4702,7 @@
 循序渐进|tuần tự tiến dần
 训|dạy bảo, mắng
 驯|thuần hóa
-迅猛|nhanh mạnh
+迅猛|nhanh và mạnh, như vũ bão
 逊色|thua kém
 押|cầm cố; áp giải
 压倒|áp đảo
@@ -4711,8 +4711,8 @@
 丫头|con bé; a hoàn
 压抑|đè nén
 压榨|bóc lột; ép
-压制|trấn áp
-压轴|tiết mục áp chót, đinh
+压制|chèn ép, đàn áp; kìm nén
+压轴|diễn tiết mục đinh cuối chương trình; tiết mục đinh
 芽|mầm
 哑|câm, khản
 揠苗助长|nhổ mạ cho mau lớn (nóng vội hỏng việc)
@@ -4726,9 +4726,9 @@
 延缓|trì hoãn
 严谨|chặt chẽ, nghiêm cẩn
 严峻|nghiêm trọng, gay go
-言论|ngôn luận
+言论|lời phát biểu, ý kiến; ngôn luận
 严密|chặt chẽ kín kẽ
-岩石|nham thạch, đá
+岩石|đá, nham thạch (địa chất)
 沿途|dọc đường
 阎王|Diêm Vương
 延误|chậm trễ
@@ -4739,8 +4739,8 @@
 掩耳盗铃|bịt tai trộm chuông (tự dối mình)
 掩盖|che đậy
 眼红|ghen tị
-掩护|yểm hộ
-演化|diễn hóa
+掩护|yểm trợ, che chắn
+演化|tiến hóa, biến đổi dần
 演技|kỹ năng diễn xuất
 眼界|tầm hiểu biết
 演练|diễn tập
@@ -4754,7 +4754,7 @@
 眼下|trước mắt, hiện nay
 演绎|diễn dịch; thể hiện
 咽|nuốt
-验|kiểm nghiệm
+验|kiểm tra, xét nghiệm
 厌烦|chán ngán
 厌倦|chán chường
 艳丽|rực rỡ
@@ -4768,10 +4768,10 @@
 阳性|dương tính
 洋溢|tràn trề
 养活|nuôi sống
-养生|dưỡng sinh
+养生|giữ gìn sức khỏe, dưỡng sinh
 仰望|ngước nhìn
 养育|nuôi dạy
-养殖|nuôi trồng (thủy sản)
+养殖|chăn nuôi, nuôi trồng (gia súc, thủy sản)
 样本|mẫu
 样品|hàng mẫu
 邀|mời
@@ -4788,7 +4788,7 @@
 要害|chỗ hiểm, yếu hại
 要好|thân thiết
 要紧|quan trọng
-要领|yếu lĩnh
+要领|điểm cốt yếu, điểm mấu chốt
 要命|chết người, kinh khủng
 要强|hiếu thắng, có chí
 耀眼|chói lóa
@@ -4796,7 +4796,7 @@
 野餐|dã ngoại ăn ngoài trời
 野蛮|dã man
 野兽|dã thú
-野心|dã tâm
+野心|tham vọng, dã tâm
 夜班|ca đêm
 业绩|thành tích kinh doanh
 液晶|tinh thể lỏng, LCD
@@ -4809,15 +4809,15 @@
 依附|dựa dẫm
 衣裳|quần áo
 依托|nương tựa, dựa vào
-医务|y vụ
-一线|tuyến đầu
+医务|y tế, công tác y tế
+一线|tuyến đầu; một tia (hy vọng)
 依依不舍|bịn rịn không rời
 依照|chiếu theo
 仪表|dáng vẻ; đồng hồ đo
 一并|gộp chung
 疑点|điểm nghi vấn
 一动不动|bất động
-一度|có một dạo
+一度|từng có lúc, có một dạo; một lần
 一概|nhất loạt
 一概而论|vơ đũa cả nắm
 一晃|thoáng cái
@@ -4827,14 +4827,14 @@
 遗留|để lại
 遗漏|bỏ sót
 疑虑|băn khoăn nghi ngại
-一面|một mặt; vừa
+一面|một mặt, một phía; vừa (... vừa ...)
 一目了然|nhìn là thấy ngay
 遗弃|bỏ rơi
 怡然自得|ung dung tự tại
 宜人|dễ chịu
 遗失|đánh mất
 一事无成|chẳng nên việc gì
-遗体|di thể
+遗体|thi hài, di hài
 遗忘|quên lãng
 一味|một mực
 遗物|di vật
@@ -4856,7 +4856,7 @@
 义工|tình nguyện viên
 一鼓作气|làm một mạch
 一经|một khi đã
-一举|một lần hành động
+一举|một hành động; chỉ một lần là (thành công)
 一举两得|một công đôi việc
 一举一动|nhất cử nhất động
 异口同声|đồng thanh
@@ -4864,7 +4864,7 @@
 一揽子|trọn gói
 屹立|đứng sừng sững
 毅力|nghị lực
-一连|liền một mạch
+一连|liên tiếp, liền
 一连串|một chuỗi
 意料|dự liệu
 一毛不拔|vắt cổ chày ra nước
@@ -4874,18 +4874,18 @@
 毅然|kiên quyết
 一如既往|trước sau như một
 一声不吭|không nói một tiếng
-一手|một tay
+一手|ngón nghề, tài nghệ; một tay (tự mình làm)
 一丝不苟|cẩn thận từng li
 一塌糊涂|rối tung, be bét
-议题|đề tài nghị luận
-一体|nhất thể
+议题|chủ đề thảo luận, vấn đề đưa ra bàn
+一体|một khối thống nhất
 一头|một đầu; lao đầu
-意图|ý đồ
+意图|ý định, ý đồ; có ý định
 亿万|hàng trăm triệu
 意味|ý vị, hàm ý
 一无所有|trắng tay
 一无所知|không biết gì
-意向|ý hướng
+意向|ý định, dự định
 意想不到|không ngờ tới
 异想天开|nghĩ viển vông
 一心|một lòng
@@ -4901,7 +4901,7 @@
 意愿|nguyện vọng
 抑郁症|bệnh trầm cảm
 一早|từ sáng sớm
-一针见血|nói trúng tim đen
+一针见血|nói trúng điểm cốt yếu
 意志|ý chí
 阴暗|tối tăm
 因地制宜|tùy nơi mà làm cho hợp
@@ -4915,25 +4915,25 @@
 银幕|màn ảnh
 瘾|cơn nghiện
 隐蔽|ẩn nấp, kín
-隐含|hàm ẩn
+隐含|ngầm chứa, ẩn chứa
 隐患|mối nguy tiềm ẩn
 引荐|tiến cử
 引经据典|trích dẫn kinh điển
 引领|dẫn dắt
 隐瞒|giấu giếm
 引擎|động cơ
-隐情|nỗi niềm khó nói
+隐情|uẩn khúc, chuyện khó nói
 引人入胜|hấp dẫn cuốn hút
 引人注目|thu hút sự chú ý
 隐形|tàng hình
 隐性|lặn, tiềm ẩn
 引用|trích dẫn
 引诱|dụ dỗ
-隐约|thấp thoáng
+隐约|lờ mờ, thấp thoáng, loáng thoáng
 印章|con dấu
 印证|kiểm chứng, xác nhận
 鹰|đại bàng, chim ưng
-英俊|anh tuấn
+英俊|đẹp trai, khôi ngô
 英明|anh minh
 英勇|anh dũng
 应有尽有|không thiếu thứ gì
@@ -4943,7 +4943,7 @@
 营救|giải cứu
 盈利|lãi, có lời
 营利|mưu lợi nhuận
-迎面|ngay trước mặt
+迎面|từ phía trước mặt tới, ngược chiều
 营销|tiếp thị
 营造|xây dựng, tạo nên
 影像|hình ảnh
@@ -4965,7 +4965,7 @@
 用意|dụng ý
 忧愁|ưu sầu
 忧虑|lo âu
-优胜劣汰|mạnh thắng yếu thua
+优胜劣汰|tốt thì tồn tại, kém bị đào thải
 悠闲|nhàn nhã
 优雅|tao nhã
 忧郁|u sầu
@@ -4975,8 +4975,8 @@
 油画|tranh sơn dầu
 油腻|nhiều dầu mỡ
 油漆|sơn
-尤为|đặc biệt là
-游行|diễu hành
+尤为|đặc biệt, càng
+游行|diễu hành; tuần hành, biểu tình
 犹豫不决|do dự không quyết
 邮政|bưu chính
 由衷|tự đáy lòng
@@ -5016,7 +5016,7 @@
 愈|càng
 预备|chuẩn bị
 预感|linh cảm
-预告|báo trước
+预告|báo trước; thông báo trước, đoạn giới thiệu (phim)
 愈合|lành (vết thương)
 愈加|càng thêm
 预见|thấy trước
@@ -5035,21 +5035,21 @@
 寓意|ngụ ý
 预兆|điềm báo
 冤|oan
-冤枉|oan uổng
+冤枉|oan uổng; đổ oan
 渊源|ngọn nguồn
 原创|nguyên tác, tự sáng tác
 缘分|duyên phận
 原告|nguyên đơn
-缘故|duyên cớ
-元老|nguyên lão
+缘故|nguyên nhân, lý do
+元老|bậc lão thành, người kỳ cựu
 园区|khu (công nghệ…)
 源泉|nguồn suối, cội nguồn
 元首|nguyên thủ
 源头|đầu nguồn
 原型|nguyên mẫu
 源源不断|không ngừng tuôn đến
-源远流长|nguồn xa dòng dài
-原汁原味|nguyên chất nguyên vị
+源远流长|có lịch sử lâu đời, bắt nguồn từ xa xưa
+原汁原味|giữ nguyên hương vị gốc; nguyên bản
 援助|viện trợ
 原装|nguyên đai nguyên kiện
 远见|nhìn xa trông rộng
@@ -5067,7 +5067,7 @@
 岳父|bố vợ
 越过|vượt qua
 阅览|đọc (sách báo)
-阅历|từng trải
+阅历|từng trải; vốn sống, kinh nghiệm sống
 岳母|mẹ vợ
 乐谱|bản nhạc, nhạc phổ
 晕头转向|quay cuồng đầu óc
@@ -5079,7 +5079,7 @@
 蕴含|hàm chứa
 运河|kênh đào
 酝酿|ấp ủ; ủ rượu
-运算|phép tính
+运算|tính toán, làm phép tính
 韵味|ý vị, dư vị
 孕育|thai nghén, nuôi dưỡng
 运转|quay, vận hành
@@ -5105,7 +5105,7 @@
 暂且|tạm thời
 赞叹|trầm trồ
 赞许|tán thành khen ngợi
-赞扬|biểu dương
+赞扬|khen ngợi, biểu dương
 赞助|tài trợ
 葬|chôn cất
 葬礼|tang lễ
@@ -5145,23 +5145,23 @@
 债务|nợ nần
 沾|dính, thấm
 占卜|bói toán
-沾光|thơm lây
+沾光|được nhờ, hưởng lây, thơm lây
 瞻仰|chiêm ngưỡng
 斩|chém
 盏|ngọn, chén (đèn, trà)
 斩钉截铁|chắc như đinh đóng cột
-展望|triển vọng, nhìn về phía trước
+展望|nhìn về tương lai, dự báo triển vọng; nhìn ra xa
 辗转|trằn trọc; lòng vòng
 蘸|chấm
 战场|chiến trường
 绽放|nở rộ
 站立|đứng
-占领|chiếm lĩnh
+占领|chiếm đóng, đánh chiếm; chiếm lĩnh (thị trường)
 战略|chiến lược
 战士|chiến sĩ
 战术|chiến thuật
 战役|chiến dịch
-占用|chiếm dụng
+占用|chiếm, sử dụng (thời gian, chỗ)
 战友|chiến hữu
 章程|điều lệ
 张灯结彩|treo đèn kết hoa
@@ -5194,7 +5194,7 @@
 照射|chiếu rọi
 肇事|gây tai nạn, gây chuyện
 兆头|điềm
-照样|vẫn như cũ
+照样|vẫn cứ, vẫn như thường; làm theo mẫu
 照耀|chiếu sáng
 遮|che
 遮挡|che chắn
@@ -5205,7 +5205,7 @@
 哲理|triết lý
 折磨|giày vò
 折射|khúc xạ; phản ánh
-珍藏|cất giữ quý
+珍藏|cất giữ trân trọng, sưu tầm; đồ sưu tầm quý
 侦查|điều tra (hình sự)
 针锋相对|đối chọi gay gắt
 针灸|châm cứu
@@ -5223,31 +5223,31 @@
 枕|gối đầu
 诊所|phòng khám
 震|rung, chấn động
-震荡|chấn động
+震荡|rung chuyển; biến động, dao động mạnh
 阵地|trận địa
-镇定|trấn tĩnh
+镇定|bình tĩnh; trấn tĩnh
 振动|rung động
 震动|rung chuyển
-振奋|phấn chấn
+振奋|phấn chấn; làm phấn chấn, cổ vũ
 震撼|rung động lòng người
 镇静|bình tĩnh, an thần
 震惊|chấn động, kinh ngạc
 阵容|đội hình
 振兴|chấn hưng
-阵营|phe, trận doanh
+阵营|phe, phe phái
 振作|phấn chấn lên
 征|đánh dẹp; trưng thu
 蒸|hấp
-争辩|tranh biện
+争辩|tranh cãi, tranh luận
 争端|tranh chấp
 蒸发|bay hơi
 争分夺秒|tranh thủ từng giây
 征服|chinh phục
 争光|làm rạng danh
-征集|trưng tập, thu thập
+征集|thu thập, kêu gọi đóng góp; trưng tập
 症结|mấu chốt vấn đề
-争气|phấn đấu cho nên người
-征收|trưng thu
+争气|cố gắng vươn lên, không chịu thua kém
+征收|thu (thuế, phí); trưng thu
 争相|tranh nhau
 争先恐后|chen nhau lên trước
 正月|tháng Giêng
@@ -5257,9 +5257,9 @@
 整合|tích hợp
 整洁|gọn gàng sạch sẽ
 拯救|cứu vớt
-整数|số nguyên
+整数|số nguyên; số tròn, số chẵn
 整治|chấn chỉnh
-正版|bản chính thức
+正版|bản chính hãng, có bản quyền
 正当|chính đáng
 政党|chính đảng
 正经|đứng đắn
@@ -5280,7 +5280,7 @@
 知觉|tri giác
 支流|nhánh sông
 芝麻|vừng
-支配|chi phối
+支配|chi phối, điều khiển; phân bổ (tiền, thời gian)
 支票|séc
 知识分子|trí thức
 肢体|chân tay, cơ thể
@@ -5303,19 +5303,19 @@
 执意|khăng khăng
 执照|giấy phép
 直至|cho đến
-执着|kiên trì, chấp trước
+执着|kiên trì theo đuổi, cố chấp
 纸币|tiền giấy
-指标|chỉ tiêu
+指标|chỉ tiêu; chỉ số
 止步|dừng bước
 指点|chỉ bảo
 只管|cứ việc
 指甲|móng tay
 指教|chỉ giáo
 指控|cáo buộc
-指令|chỉ lệnh
-指南|chỉ nam, cẩm nang
+指令|mệnh lệnh, chỉ thị; câu lệnh (máy tính)
+指南|sách hướng dẫn, cẩm nang
 纸上谈兵|bàn việc binh trên giấy
-指手画脚|khoa chân múa tay, chỉ trỏ
+指手画脚|khoa chân múa tay; chỉ trỏ, phê phán bừa
 指数|chỉ số
 指望|trông mong
 指纹|vân tay
@@ -5325,7 +5325,7 @@
 致|gửi tới; gây ra
 置|đặt; sắm
 治安|trị an
-制裁|chế tài, trừng phạt
+制裁|trừng phạt, xử phạt
 致辞|đọc diễn văn
 至此|đến đây
 质地|chất liệu
@@ -5346,14 +5346,14 @@
 窒息|ngạt thở
 志向|chí hướng
 治愈|chữa khỏi
-志愿|chí nguyện, tình nguyện
-制约|chế ước, ràng buộc
+志愿|nguyện vọng; tình nguyện
+制约|ràng buộc, hạn chế, kìm hãm
 制止|ngăn chặn
 钟|chuông; đồng hồ
 忠诚|trung thành
 终端|thiết bị đầu cuối
 忠告|lời khuyên chân thành
-终极|tối hậu
+终极|cuối cùng, tối thượng
 终结|chấm dứt
 终究|rốt cuộc
 中立|trung lập
@@ -5366,7 +5366,7 @@
 中叶|giữa (thế kỷ)
 中庸|trung dung
 忠于|trung thành với
-忠贞|trung trinh
+忠贞|trung thành, chung thủy
 中止|ngừng giữa chừng
 终止|chấm dứt
 肿瘤|khối u
@@ -5395,13 +5395,13 @@
 逐年|từng năm
 逐一|từng cái một
 拄|chống (gậy)
-主编|tổng biên tập
+主编|tổng biên tập; chủ biên
 主打|chủ lực
 嘱咐|căn dặn
 主力|chủ lực
 主权|chủ quyền
 主人公|nhân vật chính
-主体|chủ thể
+主体|phần chính, bộ phận chủ yếu; chủ thể
 主题曲|ca khúc chủ đề
 嘱托|gửi gắm, dặn dò
 主页|trang chủ
@@ -5415,7 +5415,7 @@
 住处|chỗ ở
 注定|đã định sẵn
 住户|hộ dân
-助力|trợ lực
+助力|hỗ trợ, tiếp sức; sự trợ giúp
 注射|tiêm
 注视|nhìn chăm chú
 注释|chú thích
@@ -5430,7 +5430,7 @@
 拽|kéo, lôi
 专长|chuyên môn sở trường
 专程|đi riêng vì việc này
-专柜|quầy chuyên bán
+专柜|quầy chuyên bán một loại hàng, quầy chính hãng
 专辑|album nhạc
 专栏|chuyên mục
 专卖|chuyên bán
@@ -5444,10 +5444,10 @@
 转化|chuyển hóa
 转机2|bước chuyển tốt
 转型|chuyển đổi mô hình
-转眼|chớp mắt
+转眼|thoáng cái, trong chớp mắt
 转载|đăng lại
-转折|bước ngoặt
-转折点|điểm ngoặt
+转折|chuyển hướng, xoay chuyển; bước ngoặt
+转折点|bước ngoặt
 传|truyện, tiểu sử
 传记|truyện ký, tiểu sử
 撰写|biên soạn, viết
@@ -5478,11 +5478,11 @@
 坠|rơi; vật treo
 坠落|rơi
 准许|cho phép
-准则|chuẩn tắc
+准则|chuẩn mực, nguyên tắc
 拙劣|vụng về kém cỏi
 捉迷藏|trốn tìm
 着力|tập trung sức
-着落|nơi chốn, tung tích
+着落|tung tích; chỗ trông cậy, nguồn bảo đảm
 酌情|tùy tình hình
 灼热|nóng bỏng
 着实|quả thật
@@ -5494,14 +5494,14 @@
 茁壮|khỏe mạnh, tươi tốt
 兹|nay, này (công văn)
 资本主义|chủ nghĩa tư bản
-资历|thâm niên
+资历|thâm niên và kinh nghiệm công tác
 滋润|tươi mát, dưỡng ẩm
 资深|thâm niên cao
 滋生|nảy sinh
-姿态|tư thái, tư thế
+姿态|tư thế, dáng vẻ; thái độ
 滋味|mùi vị, cảm giác
 资讯|thông tin
-资质|tư chất, năng lực pháp lý
+资质|năng lực, tư cách (được chứng nhận); tư chất
 资助|tài trợ
 籽|hạt
 子弹|viên đạn
@@ -5531,7 +5531,7 @@
 自行|tự mình
 字眼|câu chữ
 自以为是|tự cho mình là đúng
-自在|tự tại
+自在|thoải mái, tự do tự tại
 自责|tự trách
 自治区|khu tự trị
 自主|tự chủ
@@ -5543,7 +5543,7 @@
 宗旨|tôn chỉ
 总额|tổng số tiền
 总而言之|tóm lại
-总和|tổng cộng
+总和|tổng, tổng số
 纵观|nhìn tổng quát
 纵横|dọc ngang
 纵然|cho dù
@@ -5578,9 +5578,9 @@
 嘴唇|môi
 罪犯|tội phạm
 罪魁祸首|thủ phạm chính
-尊贵|tôn quý
+尊贵|cao quý
 遵循|tuân theo
-尊严|tôn nghiêm
+尊严|phẩm giá, lòng tự trọng; sự tôn nghiêm
 遵照|làm theo
 琢磨|ngẫm nghĩ
 左顾右盼|nhìn trước ngó sau

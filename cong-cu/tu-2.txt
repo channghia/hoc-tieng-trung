@@ -16,7 +16,7 @@
 个子|vóc dáng, chiều cao|🦒 📏|Bạn đứng cạnh hươu cao cổ để đo chiều cao, thước dài không đủ.
 自己|tự mình, bản thân|🪞 👃|Bạn soi gương rồi chỉ vào mũi mình: chữ 自 vốn vẽ cái mũi, người Trung chỉ mũi để nói "chính tôi".
 生日|sinh nhật|🎂 ☀️|Mặt trời đội mũ sinh nhật, thổi một hơi tắt cả rừng nến. 生 (sinh) + 日 (ngày).
-爱好|sở thích|💖 🎨|Trái tim tự cầm cọ vẽ, vẽ mãi không chịu ăn cơm. 好 ở đây đọc hào, thanh 4: ham thích.
+爱好|thích, yêu thích; sở thích|💖 🎨|Trái tim tự cầm cọ vẽ, vẽ mãi không chịu ăn cơm. 好 ở đây đọc hào, thanh 4: ham thích.
 # 2|Cơ thể và sức khỏe
 身体|cơ thể, sức khỏe|💪 🌳|Cơ thể bạn mọc rễ như cây: chữ 体 là người (亻) cạnh gốc (本).
 头|đầu|🗿 💥|Cái đầu đá khổng lồ gật một cái làm rung cả đảo.
@@ -88,7 +88,7 @@
 过来|qua đây|👋 🐶|Con chó béo bơi qua sông chỉ vì bạn gọi "qua đây".
 过去1|đi qua đó|🌉 🚶|Cây cầu cong lưng đẩy bạn sang bờ bên kia.
 起来|dậy, đứng lên|⏰ 🛏️|Chiếc giường hất bạn lên trần nhà để đánh thức.
-过(guò)|đi qua, trải qua|🚸 🦆|Đàn vịt nắm tay nhau qua đường, xe tải cũng phải dừng.
+过(guò)|đi qua, trải qua; đón (sinh nhật, lễ Tết)|🚸 🦆|Đàn vịt nắm tay nhau qua đường, xe tải cũng phải dừng.
 过(guo)|từng (đặt sau động từ: đã từng làm)|✅ 👣|Mỗi nơi từng đến, bàn chân bạn đóng một con dấu "đã qua".
 # 6|Vị trí, phương hướng
 左|bên trái|👈 🔨|Tay trái cầm dụng cụ thợ: trong chữ 左 có 工 (thợ).
@@ -165,7 +165,7 @@
 绿色|màu xanh lá|🟩 🐸|Con ếch xanh hắt hơi, cả thành phố hóa xanh lá.
 高|cao|🏯 🦒|Hươu cao cổ gõ cửa sổ tầng mười. Chữ 高 vẽ tòa lầu cao.
 长(cháng)|dài|🐍 📏|Con rắn dài đến mức đầu đi học rồi mà đuôi vẫn ngủ ở nhà.
-快|nhanh|⚡ 🐆|Con báo chạy nhanh đến mức vằn bị bỏ lại phía sau.
+快|nhanh; sắp|⚡ 🐆|Con báo chạy nhanh đến mức vằn bị bỏ lại phía sau.
 慢|chậm|🐢 🐌|Ốc sên cưỡi rùa, la lên: "Chậm thôi!" Bên trái chữ là 忄 (tim).
 坏|hỏng; xấu|🔧 💥|Chiếc xe vừa nổ máy đã rã thành đống đất: 坏 có 土 (đất).
 错|sai|❌ 🙈|Dấu gạch chéo đỏ to như chiếc kéo đuổi theo bài làm của bạn.

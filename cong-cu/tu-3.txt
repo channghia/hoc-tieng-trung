@@ -118,7 +118,7 @@
 还(huán)|trả lại|↩️ 📚
 收|nhận, thu|📥
 收到|nhận được|📬
-需要|cần|🧩
+需要|cần; nhu cầu|🧩
 加|cộng, thêm|➕
 一共|tổng cộng|➕ 🧮
 # 7|Quần áo, đồ dùng
@@ -224,7 +224,7 @@
 变化|sự thay đổi|🔄 🌦️
 环境|môi trường|🌍 🌱
 越|càng|📈
-更|càng, hơn nữa|⬆️
+更|càng, hơn|⬆️
 极|cực kỳ|🔝
 挺|khá, rất|👍
 # 12|Thiên nhiên, động vật
@@ -261,8 +261,8 @@
 周末|cuối tuần|📅 🎉
 平时|ngày thường|📅
 最近|gần đây, dạo này|📆
-以前|trước đây|⏪
-以后|sau này|⏩
+以前|trước đây; trước khi|⏪
+以后|sau này; sau khi|⏩
 后来|về sau|⏭️
 后天|ngày kia|📅 ⏩
 后年|năm sau nữa|🗓️ ⏩
@@ -299,7 +299,7 @@
 懂得|hiểu được|💡
 了解|hiểu rõ, tìm hiểu|🔎 💡
 明白|hiểu; rõ ràng|💡 ✨
-清楚|rõ ràng|🔍 ✨
+清楚|rõ ràng; hiểu rõ, biết rõ|🔍 ✨
 认得|nhận ra, biết|👀 ✅
 忘记|quên|🫥
 词典|từ điển|📖 🔤
@@ -345,7 +345,7 @@
 号码|số (điện thoại, phòng)|🔢 ☎️
 邮件|thư (điện tử), bưu phẩm|📧
 邮箱|hòm thư|📮
-信|thư; tin|✉️
+信|thư; tin tưởng, tin|✉️
 封|lượng từ cho thư; niêm phong|✉️ 🔒
 发|gửi, phát|📤
 网站|trang web|🌐 🖥️
@@ -368,7 +368,7 @@
 体育馆|nhà thi đấu|🏟️
 图书馆|thư viện|🏛️ 📚
 球场|sân bóng|🏟️ ⚽
-比赛|trận đấu, cuộc thi|🏆
+比赛|thi đấu; trận đấu, cuộc thi|🏆
 羽毛球|cầu lông|🏸
 网球|quần vợt|🎾
 运动会|đại hội thể thao|🏅 🏟️
@@ -428,7 +428,7 @@
 遇到|gặp phải|🚧 😮
 遇见|gặp (tình cờ)|👋 😮
 # 21|Động từ hay dùng
-把|đưa... (câu chữ 把); lượng từ cho vật có cán|🤲 ➡️
+把|đem, lấy (câu chữ 把); lượng từ cho vật có cán|🤲 ➡️
 被|bị, được|😵 👈
 放|đặt, để; thả|📥 🪁
 丢|mất, vứt|❓ 🔑
@@ -476,7 +476,7 @@
 常用|thường dùng|🔧 🔁
 一般|bình thường, nói chung|😐
 一直|cứ, luôn; thẳng|➡️ ➡️
-一边|một bên; vừa (làm)|🍜 📱
+一边|vừa... (vừa...); một bên|🍜 📱
 一样|giống nhau|👯 🟰
 不同|khác nhau|🍎 🍐
 一块儿|cùng nhau|🧑‍🤝‍🧑
@@ -508,7 +508,7 @@
 名单|danh sách tên|📋 📛
 不见|không thấy, biến mất|🫥 👀
 不行|không được|❌
-可|có thể; nhưng|👌 ↩️
+可|nhưng; có thể|👌 ↩️
 # 25|Nối câu
 如果|nếu|🤔 ➡️
 的话|nếu... (đặt cuối vế)|💭 ➡️

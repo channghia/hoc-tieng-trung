@@ -41,7 +41,7 @@
 先生|ông, ngài (gọi nam giới)
 女士|bà, quý cô (gọi nữ giới)
 呢|thì sao? (hỏi lại); đang (cuối câu)
-的|của
+的|của; (nối phần bổ nghĩa với danh từ: 新的书 sách mới)
 男朋友|bạn trai
 女朋友|bạn gái
 汉语|tiếng Hán, tiếng Trung
@@ -152,7 +152,7 @@
 买|mua
 卖|bán
 钱|tiền
-块|đồng (tiền, nói)
+块|đồng (tiền, nói); miếng, cục
 元|đồng (tiền, viết)
 贵|đắt
 便宜|rẻ
@@ -310,5 +310,5 @@
 问题|câu hỏi, vấn đề
 知道|biết (thông tin)
 给|cho, đưa
-找|tìm
+找|tìm; trả lại (tiền thừa)
 对|đúng; với, đối với

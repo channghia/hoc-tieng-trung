@@ -13,7 +13,7 @@ Mở: https://channghia.github.io/hoc-tieng-trung/
 - HSK2 trở lên: `cap/hsk<cấp>.js` tạo bằng `node cong-cu/tao-cap.js`, app chỉ tải cấp đang học. Nguồn soạn tay trong `cong-cu/`: `tu-2.txt`, `tu-3.txt` (bài, nghĩa, hình, cảnh), `nghia-sua.txt` (nghĩa HSK4 trở lên), `ngu-phap-*.txt` (ngữ pháp), `giong.txt` (chữ dễ nhầm). Sửa `nghia-sua.txt` thì chạy `loc-tu-dien.js` trước (xem chú thích đầu tệp).
 - Kinh sách: `kinh/*.js` tạo bằng `node cong-cu/tao-kinh.js` từ `cong-cu/kinh/*.txt` (chữ Hán, nghĩa, chú giải; cách ghi ở đầu tệp mã). Thêm `--soat` để in bảng chữ nhiều âm mà soát. Giao diện trong `kinh.js`.
 
-Nguồn từ vựng và ngữ pháp: đề cương HSK 3.0 (2025), bản số hoá [hsk-2025-data](https://github.com/chelsea6502/hsk-2025-data). Khoảng 320 nghĩa HSK7–9 lấy từ [CVDICT](https://github.com/ph0ngp/CVDICT) (CC BY-SA 4.0), còn lại soạn riêng.
+Nguồn từ vựng và ngữ pháp: đề cương HSK 3.0 (2025), bản số hoá [hsk-2025-data](https://github.com/chelsea6502/hsk-2025-data). Khoảng 280 nghĩa HSK7–9 lấy từ [CVDICT](https://github.com/ph0ngp/CVDICT) (CC BY-SA 4.0), còn lại soạn riêng. Nghĩa cả 11.000 từ đã đối chiếu với một bản dịch độc lập (mô hình Gemini) ngày 29/12/2026; chưa có người bản ngữ duyệt.
 
 Nguồn: hình emoji [Twemoji](https://github.com/jdecked/twemoji) (CC-BY 4.0); thứ tự nét [Hanzi Writer](https://github.com/chanind/hanzi-writer) (MIT) với dữ liệu [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data) từ Make Me a Hanzi (Arphic Public License, `lib/net/ARPHICPL.TXT`).
 
